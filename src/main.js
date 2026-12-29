@@ -5,7 +5,7 @@ import './style/share.css';
 import gsap from 'gsap';
 import { colours } from './palette.js';
 import { toHex } from './colour.js';
-import { asset } from './assets.js';
+import { asset, file } from './assets.js';
 import { places, index, named, flags, farParts, isCountry } from './data/places.js';
 import { state, set, watch, surprise } from './state.js';
 import { h, icon, flag } from './ui/dom.js';
@@ -62,11 +62,11 @@ function extras() {
 
 function region() {
   const [s, say, dock, bar, side] = ['stage', 'say', 'dock', 'bar', 'side'].map((id) => $(id).getBoundingClientRect());
-  const wide = say.top > 90, flat = state.mode === 'table' || state.mode === 'fill';
-  const x = wide ? Math.max(say.right - s.left + 12, s.width * 0.36) : 8, y = wide ? Math.max(12, bar.height * 0.35) : say.bottom - s.top + 4;
+  const wide = say.width < s.width * 0.7, flat = state.mode === 'table' || state.mode === 'fill';
+  const x = wide ? Math.max(say.right - s.left + 12, s.width * 0.36) : 8, y = wide ? (s.height < 500 ? bar.height : Math.max(12, bar.height * 0.35)) : say.bottom - s.top + (flat ? 12 : 4);
   $('stage').style.setProperty('--words', wide ? null : `${say.bottom - s.top}px`);
   // Pieces on the table keep clear of the buttons on the right; a globe may pass behind them.
-  return { x, y, w: s.width - x - (!wide ? 8 : flat ? s.right - side.left + 12 : s.width * 0.02), h: Math.max(180, (wide ? dock : side).top - s.top - y - 10) };
+  return { x, y, w: s.width - x - (!wide ? 8 : flat ? s.right - side.left + 12 : s.width * 0.02), h: Math.max(120, (wide ? dock : side).top - s.top - y - 10) };
 }
 
 function size() {
@@ -93,10 +93,10 @@ function paint() {
   put(w.uLandRamp.value, p.land); put(w.uHeat.value, p.heat);
   w.uSocket.value[0].fromArray(p.none); w.uSocket.value[1].fromArray(p.a[8]); w.uSocket.value[2].fromArray(p.b[8]); w.uPair.value[0].fromArray(p.a[2]); w.uPair.value[1].fromArray(p.b[3]);
   stage.groundUniforms.uShadowInk.value.fromArray(p.ink); stage.groundUniforms.uShadowAlpha.value = night ? 0.5 : 0.3;
-  w.uCityOn.value = 0;
+  gsap.killTweensOf(w.uCityOn); w.uCityOn.value = 0; // also when the lights are just coming on
   if (night) {
-    city ??= stage.texture(asset('geo/city-4k.webp'), true);
-    city.then((t) => { if (state.theme !== 'night') return; w.uCity.value = t; gsap.to(w.uCityOn, { value: 1, duration: 0.8, onUpdate: () => stage.invalidate() }); });
+    city ??= stage.texture(file('geo/city-4k.webp'), true);
+    city.then((t) => { if (state.theme !== 'night') return; w.uCity.value = t; gsap.to(w.uCityOn, { value: 1, duration: 0.8, onUpdate: () => stage.invalidate() }); }, () => { city = null; });
   }
   director.setPaint(p);
   stage.invalidate();
@@ -182,7 +182,7 @@ $('zoom').append(
   h('button', { type: 'button', 'aria-label': 'Zoom out', title: 'Zoom out', onclick: () => director?.zoomTo(1.47) }, icon('minus')),
   h('button', { type: 'button', 'aria-label': 'Back to the start', title: 'Back to the start', onclick: () => { director?.reset(); if (state.mode === 'fill') startFill(); } }, icon('reset')));
 $('quick').append(
-  h('button', { type: 'button', class: 'button', onclick: () => { const [a, b] = surprise(); set({ a, b }); } }, icon('dice'), 'Show me another pair'),
+  h('button', { type: 'button', class: 'button', 'aria-label': 'Show me another pair', onclick: () => { const [a, b] = surprise(); set({ a, b }); } }, icon('dice'), h('span', {}, 'Show me another pair')),
   h('button', { type: 'button', class: 'button plain', 'aria-label': 'Swap the two places', onclick: () => set({ a: state.b, b: state.a }) }, icon('swap'), h('span', {}, 'Swap')));
 const units = h('button', { type: 'button', onclick: () => set({ units: state.units === 'km' ? 'mi' : 'km' }) });
 const theme = h('button', { type: 'button', onclick: () => set({ theme: state.theme === 'day' ? 'night' : 'day' }) });

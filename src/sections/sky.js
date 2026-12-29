@@ -126,7 +126,7 @@ const HOURS = [
   [20, [0.6, 0.13, 249], [0.76, 0.09, 237], [0.91, 0.04, 225], [0.45, 0.05, 90], [0.985, 0.01, 95], [0.78, 0.022, 250]],
   [50, [0.575, 0.14, 251], [0.725, 0.11, 242], [0.885, 0.05, 228], [0.4, 0.04, 95], [0.99, 0.006, 95], [0.8, 0.02, 248]]
 ];
-const GREY = { top: 0.72, mid: 0.8, low: 0.86 };
+const GREY = { top: 0.72, mid: 0.8, low: 0.86 }, RAD = Math.PI / 180;
 const srgb = (c) => { const h = toHex(oklch(...c)); return [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255); };
 const between = (a, b, t) => { let d = b[2] - a[2]; if (d > 180) d -= 360; if (d < -180) d += 360; return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + d * t]; };
 
@@ -156,12 +156,15 @@ export function createSky(canvas, { still = false } = {}) {
   const where = (n) => gl.getUniformLocation(program, n), uTime = where('uTime');
   let scale = 1, frame = 0, last = 0, clock = 20, ready = [false, false];
 
-  function set(slot, { height, side, moon, cloud, rain, snow, fog, wind, storm, seed }) {
+  /** `room`: the part of the sky beside the writing, where the sun and the moon may stand. */
+  function set(slot, { sun, moon, room, cloud, rain, snow, fog, wind, storm, seed }) {
+    const { height } = sun;
     const t = tones(height, cloud), one = (n, ...v) => gl[`uniform${v.length}f`](where(`${n}[${slot}]`), ...v);
     for (const [n, c] of [['uTop', t.top], ['uMid', t.mid], ['uLow', t.low], ['uGlow', t.glow], ['uLit', t.lit], ['uDark', t.dark]]) one(n, ...srgb(c).map((v) => (n === 'uGlow' ? v * Math.max(0, Math.min(1, (height + 14) / 12)) : v)));
-    const x = (a) => 0.5 + Math.max(-0.62, Math.min(0.62, a / 200)), y = (h) => 0.03 + (h / 90) * 1.05;
-    one('uSun', x(side), y(height), height > -2 ? 1 : 0, Math.max(0, Math.min(1, (height + 8) / 14)));
-    one('uMoon', x(moon.side), y(moon.height), moon.waxing ? moon.full : -moon.full, moon.height > -2 ? Math.max(0.25, Math.min(1, (6 - height) / 14)) : 0);
+    // East on the left, west on the right, and straight up in the middle.
+    const x = (o) => room.from + (room.to - room.from) * (0.5 + 0.5 * Math.cos(o.height * RAD) * Math.sin(o.side * RAD)), y = (o) => 0.03 + (o.height / 90) * (room.top - 0.03);
+    one('uSun', x(sun), y(sun), height > -2 ? 1 : 0, Math.max(0, Math.min(1, (height + 8) / 14)));
+    one('uMoon', x(moon), y(moon), moon.waxing ? moon.full : -moon.full, moon.height > -2 ? Math.max(0.25, Math.min(1, (6 - height) / 14)) : 0);
     one('uAir', cloud, rain, snow, fog);
     one('uMove', wind, storm ? 1 : 0, Math.max(0, Math.min(1, (-height - 5) / 9)), seed);
     ready[slot] = true;

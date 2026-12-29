@@ -26,7 +26,7 @@ export function drawHeadline(h1) {
   const word = Math.max(...[a, b].flatMap((c) => named(c).split(' ').map((w) => w.length))), lines = [a, b].filter((c) => named(c).length > 17).length;
   h1.style.setProperty('--fit-s', Math.min(word > 13 ? 0.86 : 1, lines > 1 ? 0.76 : lines ? 0.86 : 1));
   const pick = (slot, code, start) => h('button', { type: 'button', class: `pick ${slot}`, 'data-pick': slot, 'aria-haspopup': 'dialog', title: `Change ${named(code)}` }, named(code, start), icon('down'));
-  h1.replaceChildren(pick('a', a, true), h('span', { class: 'link' }, lead, strong ? h('b', {}, strong) : null, tail), pick('b', b, false));
+  h1.replaceChildren(pick('a', a, true), ' ', h('span', { class: 'link' }, lead, strong ? h('b', {}, strong) : null, tail), ' ', pick('b', b, false));
 }
 
 const factor = (code) => mercatorArea(index[code].centre[1] * RAD);

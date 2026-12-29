@@ -5,7 +5,7 @@ import {
   LinearFilter, LinearMipmapLinearFilter, Matrix4, Mesh, NearestFilter, NoColorSpace, OneFactor, OneMinusSrcAlphaFactor, OrthographicCamera, PerspectiveCamera, RGBAFormat, RepeatWrapping,
   Scene, ShaderMaterial, Texture, UnsignedIntType, Vector2, Vector3, Vector4, Matrix3, WebGLRenderTarget, WebGLRenderer
 } from 'three';
-import { asset } from '../assets.js';
+import { file } from '../assets.js';
 import { unpack } from '../unpack.js';
 import * as glsl from './shaders.js';
 import { EARTH_KM, RAD, clamp, origin, placement, surface, normal, unproject, unitVector, lonLat, pieceUnit, applyColumns, wrapPi } from './projection.js';
@@ -22,6 +22,7 @@ export class Stage {
     this.canvas = canvas;
     this.lite = lite;
     this.renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance', preserveDrawingBuffer: false });
+    this.renderer.debug.checkShaderErrors = Boolean(import.meta.env?.DEV); // the shaders' logs are for development: Firefox fills the console with harmless notes
     this.renderer.setClearColor(0x000000, 0);
     this.renderer.autoClear = false;
     this.scene = new Scene();
@@ -59,9 +60,9 @@ export class Stage {
 
   async load() {
     const [world, land, sea] = await Promise.all([
-      fetch(asset('geo/world.bin')).then(unpack),
-      this.texture(asset(`geo/land-${this.lite ? '2k' : '4k'}.webp`), true),
-      this.texture(asset('geo/sea-2k.webp'), true)
+      file('geo/world.bin').then(unpack),
+      this.texture(file(`geo/land-${this.lite ? '2k' : '4k'}.webp`), true),
+      this.texture(file('geo/sea-2k.webp'), true)
     ]);
     this.land = land;
     this.codes = world.header.codes;
@@ -74,9 +75,10 @@ export class Stage {
     this.invalidate();
   }
 
-  async texture(url, wrap = false, mips = true) {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`${url}: ${res.status}`);
+  /** A picture for the graphics card. `from` is a Response, or the promise of one. */
+  async texture(from, wrap = false, mips = true) {
+    const res = await from;
+    if (!res.ok) throw new Error(`${res.url}: ${res.status}`);
     const image = await createImageBitmap(await res.blob(), { imageOrientation: 'flipY', colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
     const t = new Texture(image);
     t.flipY = false;
@@ -148,8 +150,8 @@ export class Stage {
   /** Loads a place as a movable piece. `slot` 0 or 1. */
   async loadPiece(code, meta) {
     const [data, heights] = await Promise.all([
-      fetch(asset(`geo/p/${code}.bin`)).then(unpack),
-      this.texture(asset(`geo/h/${code}.webp`))
+      file(`geo/p/${code}.bin`).then(unpack),
+      this.texture(file(`geo/h/${code}.webp`))
     ]);
     return { code, meta, data, heights };
   }

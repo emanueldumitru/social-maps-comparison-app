@@ -9,7 +9,9 @@ function filesVersion() {
   return sum.digest('hex').slice(0, 10);
 }
 
-/** Starts the downloads of the 3D engine and the world's outlines with the page, not after the first script has run. */
+/** Starts the downloads of the 3D engine and the world's outlines with the page, not after the first script has run.
+    The outlines start in a script: Safari doesn't give a <link rel="preload"> that is still on its way to fetch(),
+    and loads the file a second time. src/assets.js picks them up. */
 const early = {
   name: 'early',
   transformIndexHtml: {
@@ -19,7 +21,7 @@ const early = {
       const world = bundle ? ['geo/world.bin', 'geo/sea-2k.webp'] : [];
       return [
         ...chunks.map((c) => ({ tag: 'link', attrs: { rel: 'modulepreload', crossorigin: true, href: `./${c.fileName}` }, injectTo: 'head' })),
-        ...world.map((file) => ({ tag: 'link', attrs: { rel: 'preload', as: 'fetch', crossorigin: true, href: `./${file}?v=${filesVersion()}` }, injectTo: 'head' }))
+        ...(world.length ? [{ tag: 'script', children: `window.early={};for(const f of ${JSON.stringify(world)})(early[f]=fetch('./'+f+'?v=${filesVersion()}')).catch(()=>{})`, injectTo: 'head-prepend' }] : [])
       ];
     }
   }

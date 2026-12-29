@@ -49,7 +49,7 @@ export function createColumns({ director, onText }) {
     const how = m.id === 'high' ? 'Each country is as tall as its highest mountain.' : bulk(m) ? `Tall means dense: each column holds ${m.unit === '$' ? 'the country’s whole economy' : 'the country’s people'}, so its volume is the total.` : 'The taller the column, the higher the figure.';
     const unit = bulk(m) ? (m.unit === '$' ? '$ per km²' : u === 'mi' ? 'people per mi²' : 'people per km²') : m.unit === 'years' ? 'years' : '';
     const legend = h('span', { class: 'legend' }, h('i', { class: 'heat' }), h('span', {}, h('b', {}, per(back(0))), h('b', {}, per(back(0.5))), h('b', {}, per(back(1)))), unit ? h('em', {}, unit) : null);
-    return [...rich(`${both} ${how}`), legend];
+    return [h('span', { class: 'twice' }, rich(both), ' '), ...rich(how), legend];
   }
 
   const select = () => {

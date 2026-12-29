@@ -32,7 +32,7 @@ export function createLabels(root, stage, director) {
       if (!s) continue;
       if (name.textContent !== places[code].name) name.textContent = places[code].name;
       const f = director.mode === 'map' ? director.stretch(slot) : 1;
-      const text = rise ? director.notes?.[slot] ?? '' : f > 1.04 ? `drawn ${times(f)}× too large` : '';
+      const text = rise ? director.notes?.[slot] ?? '' : f > 1.04 ? `${stage.width < 900 ? '' : 'drawn '}${times(f)}× too large` : '';
       if (note.textContent !== text) note.textContent = text;
       turn.hidden = !(director.mode === 'table' || (director.mode === 'globe' && !director.busy && director.touched)) || s.size < 26;
       const w = el.offsetWidth, tall = el.offsetHeight;
@@ -47,6 +47,7 @@ export function createLabels(root, stage, director) {
       boxes.push({ x, y, w, h: tall });
       const stem = Math.max(0, s.y - y - tall - (s.size < 40 || rise ? 0 : s.h * 0.5));
       el.style.setProperty('--stem', `${Math.min(stem, 90)}px`);
+      el.style.setProperty('--at', `${Math.round(Math.max(9, Math.min(w - 9, s.x - x)))}px`); // the stem points at the piece, also where the edge of the screen pushed the name aside
       el.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
       const seen = s.facing > (rise ? -0.12 : 0.06) && !(fill && slot === director.guest);
       el.style.opacity = seen ? 1 : 0;

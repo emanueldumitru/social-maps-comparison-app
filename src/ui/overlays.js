@@ -34,8 +34,7 @@ export function createOverlays({ stage, root, buttons, note, reduced }) {
         const head = await fetch(earthUrl());
         if (!head.ok) throw new Error(String(head.status));
         skinDay = head.headers.get('x-day') ?? '';
-        const url = URL.createObjectURL(await head.blob());
-        skin = await stage.texture(url, true); URL.revokeObjectURL(url);
+        skin = await stage.texture(head, true);
         stage.shared.uSkin.value = skin;
       } finally { bs.satellite.removeAttribute('aria-busy'); }
     }

@@ -46,13 +46,20 @@ export function createNow({ stage, reduced }) {
   try { sky = createSky(canvas, { still: reduced }); } catch (error) { console.warn(error); }
   if (!sky) pair.classList.add('plain');
 
+  /** The sun and the moon stand beside the writing, never behind it. In parts of the sky's width and height. */
+  const range = document.createRange(), extent = (node) => { range.selectNodeContents(node); return range.getBoundingClientRect(); };
+  const room = ({ el: half, city, clock, words, facts }) => {
+    const b = half.getBoundingClientRect(), high = Math.max(1, facts.getBoundingClientRect().top - b.top), gap = high * 0.08, to = b.width - gap;
+    return { from: Math.min(to, Math.max(extent(clock).right, extent(words).right) - b.left + gap) / b.width, to: to / b.width, top: 1 - (extent(city).bottom - b.top + gap) / high };
+  };
+
   const layout = () => {
     if (!sky) return;
     const o = pair.getBoundingClientRect();
     sky.layout(halves.map(({ el: half, facts }) => { const b = half.getBoundingClientRect(); return { x: b.left - o.left, y: b.top - o.top, w: b.width, h: facts.getBoundingClientRect().top - b.top + 2 }; }), window.devicePixelRatio || 1);
     if (sky.ready) sky.draw();
   };
-  new ResizeObserver(layout).observe(pair);
+  new ResizeObserver(() => { if (halves[0].clock.textContent) moment(); layout(); }).observe(pair);
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && sky?.ready) sky.start(); else sky?.stop(); }).observe(pair);
 
   function moment() {
@@ -60,7 +67,7 @@ export function createNow({ stage, reduced }) {
     codes.forEach((code, i) => {
       const w = data[code], x = halves[i], cloud = w ? w.cloud / 100 : 0.25, { sun, moon } = at[i];
       x.clock.textContent = hhmm(times[i]); x.clock.setAttribute('datetime', new Date(t).toISOString());
-      sky?.set(i, { height: sun.height, side: sun.side, moon, cloud, rain: RAIN[w?.code] ?? 0, snow: SNOW[w?.code] ?? 0, fog: w?.code === 45 || w?.code === 48 ? 1 : 0, wind: Math.max(-1, Math.min(1, ((w?.wind ?? 8) / 45) * (w && w.from < 180 ? -1 : 1))), storm: w?.code >= 95, seed: (code.charCodeAt(0) * 7 + code.charCodeAt(1) * 3 + code.charCodeAt(2)) % 97 / 97 });
+      sky?.set(i, { sun, moon, room: room(x), cloud, rain: RAIN[w?.code] ?? 0, snow: SNOW[w?.code] ?? 0, fog: w?.code === 45 || w?.code === 48 ? 1 : 0, wind: Math.max(-1, Math.min(1, ((w?.wind ?? 8) / 45) * (w && w.from < 180 ? -1 : 1))), storm: w?.code >= 95, seed: (code.charCodeAt(0) * 7 + code.charCodeAt(1) * 3 + code.charCodeAt(2)) % 97 / 97 });
       const c = tones(sun.height, cloud);
       x.el.classList.toggle('bright', writing(c, cloud) === 'dark');
       x.el.style.setProperty('--dim', String(Math.max(0.7, Math.min(1, 0.76 + (sun.height + 8) / 50))));

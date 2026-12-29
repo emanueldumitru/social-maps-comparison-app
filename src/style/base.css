@@ -33,7 +33,8 @@
   --raise: 0 1px 1px oklch(0.3 0.06 250 / 0.12), 0 6px 18px -6px oklch(0.3 0.06 250 / 0.28);
   --edge: 0 -1px 0 oklch(1 0 0 / 0.7), 0 -14px 22px -14px oklch(0.3 0.06 250 / 0.28);
   --font: Geologica, 'Segoe UI', system-ui, -apple-system, 'Noto Sans', sans-serif;
-  --page: clamp(1.1rem, 4vw, 4.5rem);
+  /* The page's margin. A sideways iPhone hides more than that behind its camera. */
+  --page: max(clamp(1.1rem, 4vw, 4.5rem), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
   --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
 }
 
@@ -176,7 +177,7 @@ canvas { display: block; }
 .tag { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 0.45rem; white-space: nowrap; font-weight: 640; font-size: 0.92rem; line-height: 1; padding: 0.42rem 0.6rem; border-radius: 6px; background: var(--own); color: var(--on); box-shadow: var(--raise); will-change: transform; transition: opacity 0.25s; }
 .tag small { font-size: 0.86rem; font-weight: 500; opacity: 0.92; }
 .tag small:empty { display: none; }
-.tag i { position: absolute; left: 50%; top: 100%; width: 2px; margin-left: -1px; height: var(--stem, 0); background: var(--own); transform-origin: top; }
+.tag i { position: absolute; left: var(--at, 50%); top: 100%; width: 2px; margin-left: -1px; height: var(--stem, 0); background: var(--own); transform-origin: top; }
 .tag .turn { pointer-events: auto; cursor: ew-resize; touch-action: none; margin: -0.42rem -0.6rem -0.42rem 0; padding: 0.42rem 0.55rem; border-left: 1px solid color-mix(in oklch, var(--on) 35%, transparent); display: grid; place-items: center; }
 .tag .turn svg { width: 16px; height: 16px; }
 .hover { position: absolute; left: 0; top: 0; padding: 0.42rem 0.62rem; border-radius: 6px; background: var(--ink); color: var(--snow); font-size: 0.9rem; font-weight: 600; line-height: 1.15; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 0.14s; z-index: 3; }
@@ -206,9 +207,12 @@ canvas { display: block; }
 .pickbox select { appearance: none; min-height: 44px; padding: 0 2.5rem 0 1rem; border: 0; border-radius: 10px; background: var(--snow); font-weight: 600; cursor: pointer; max-width: 100%; }
 .pickbox svg { position: absolute; right: 0.85rem; width: 14px; height: 14px; pointer-events: none; }
 
-@media (max-width: 1180px) { .jump { display: none; } .bar.on .tools { margin-left: auto; } }
+/* The two names go first: the rest of the bar makes room for them. */
+@media (min-width: 1240px) and (max-width: 1539px), (max-width: 860px) { .bar.on .mark span { display: none; } .jump a { padding: 0 0.5rem; } }
+@media (min-width: 1240px) and (max-width: 1319px), (max-width: 760px) { .bar.on .tools button span { display: none; } }
+@media (max-width: 1239px) { .jump { display: none; } .bar.on .tools { margin-left: auto; } }
 @media (max-width: 900px), (max-aspect-ratio: 1/1) {
-  .hero { height: 100svh; min-height: 640px; }
+  .hero { height: 100svh; min-height: 600px; }
   /* A large globe rises out of a haze under the words, so they stay easy to read. */
   .hero:not([data-view='map']) #stage { mask-image: linear-gradient(rgb(0 0 0 / 0.16) calc(var(--words, 0px) - 5.5rem), #000 calc(var(--words, 0px) + 1.5rem)); }
   .say { top: 4.4rem; width: auto; right: var(--page); }
@@ -224,10 +228,63 @@ canvas { display: block; }
   .side { bottom: calc(clamp(0.9rem, 3vh, 1.9rem) + 76px); }
   .note { right: var(--page); bottom: calc(clamp(0.9rem, 3vh, 1.9rem) + 138px); max-width: 80%; }
 }
-@media (max-width: 560px) { .bar { gap: 0.5rem; } .bar .duo .flag { display: none; } .bar.on .mark span { display: none; }
+@media (max-width: 680px) { .bar .duo .flag { display: none; } }
+@media (max-width: 560px) { .bar { gap: 0.5rem; } .bar.on .mark span { display: none; }
   /* Down the page the two names need the room: units and theme wait at the top. */
   .bar.on .tools button:not(.pass) { display: none; } .quick .button { padding: 0 0.85rem; } .tools button { padding: 0 0.5rem; } .tools button span { display: none; } }
+/* A phone's browser leaves the page two thirds of the screen, and the picture needs most of that. Outside the globe
+   the headline runs on, the legend takes one row, and the two buttons stand beside the view's own controls. */
+@media (max-width: 560px), (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  .hero:not([data-view='globe']) .say { display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 0.6rem; }
+  .hero:not([data-view='globe']) :is(.say h1, .fact) { flex: 1 0 100%; }
+  .hero:not([data-view='globe']) .say h1 { font-size: calc(clamp(1.55rem, 7.3vw, 2.4rem) * max(var(--fit-s, 1), 0.86)); line-height: 1.06; }
+  .hero:not([data-view='globe']) .say h1 .link { display: inline; }
+  .extra { flex: 1 1 12rem; row-gap: 0; }
+  .extra .pickbox { flex: 1; }
+  .extra select { width: 100%; text-overflow: ellipsis; }
+  .switch button { padding: 0 0.6rem; font-size: 0.92rem; white-space: nowrap; }
+  .extra:not(:empty) + .quick { flex: none; flex-wrap: nowrap; }
+  .extra:not(:empty) + .quick .button { width: 46px; padding: 0; justify-content: center; }
+  .extra:not(:empty) + .quick .button span { display: none; }
+  .legend { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.6rem; }
+  .legend > span { display: contents; }
+  .legend .heat { order: 1; flex: 1; }
+  .legend b:nth-child(2) { display: none; }
+  .legend b:last-child { order: 2; }
+  .legend em { order: 3; }
+}
+/* The labels in the picture say these numbers too. */
+@media (max-width: 560px) and (max-height: 760px), (max-height: 500px) and (min-aspect-ratio: 1/1) { .fact .twice { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+@media (max-width: 560px) and (max-height: 620px) {
+  .hero { min-height: 540px; }
+  .fact { font-size: 0.95rem; line-height: 1.4; }
+  .dock { bottom: 0.5rem; }
+  .dock button { min-height: 48px; }
+  .side { bottom: calc(0.5rem + 65px); }
+  .hero[data-view='globe'] .say h1 { font-size: calc(clamp(1.55rem, 7.6vw, 2.4rem) * max(var(--fit-s, 1), 0.86)); line-height: 1.06; }
+  .hero[data-view='globe'] .say h1 .link { display: inline; }
+}
 @media (max-width: 380px) { .quick { gap: 0.4rem; } .quick .button { padding: 0 0.7rem; font-size: 0.95rem; } .quick .button.plain { width: 46px; justify-content: center; padding: 0; } .quick .plain span { display: none; } .dock { width: calc(100vw - 1rem); } .dock button { min-width: 0; flex: 1 1 auto; padding-inline: 0.1rem; font-size: 0.72rem; } }
+/* A phone on its side: the words on the left, the picture on the right, all of it on one screen. */
+@media (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  .bar { padding-block: 0.25rem; }
+  .hero { min-height: 300px; }
+  .hero:not([data-view='map']) #stage { mask-image: none; }
+  .hero[data-view] .say { top: 3.6rem; right: auto; width: 44vw; }
+  .hero[data-view='map'] .say { margin: 0 0 0 -0.7rem; padding: 0.55rem 0.7rem 0.6rem; border-radius: 14px; width: 48vw; }
+  .hero[data-view] .say h1 { font-size: calc(clamp(1.35rem, 3.4vw, 1.9rem) * max(var(--fit-s, 1), 0.86)); line-height: 1.06; }
+  .hero[data-view] .say h1 .link { display: inline; }
+  .hero[data-view] .fact { margin-top: 0.45rem; font-size: 0.9rem; line-height: 1.38; }
+  .extra, .quick { margin-top: 0.4rem; }
+  .extra { flex-basis: 10rem; }
+  .hero[data-view] .quick .button { width: 46px; padding: 0; justify-content: center; }
+  .hero[data-view] .quick .button span { display: none; }
+  .dock { left: calc(var(--page) - 5px); translate: none; }
+  .dock, .side, .note { bottom: calc(0.4rem + env(safe-area-inset-bottom, 0px)); }
+  .dock button { flex-direction: column; gap: 0.1rem; min-width: 58px; min-height: 46px; padding: 0.25rem 0.35rem; justify-content: center; font-size: 0.75rem; }
+  .stack { grid-auto-flow: row; }
+  .note { right: calc(var(--page) + 118px); max-width: 40%; }
+}
 /* A short screen: the two stacks of buttons stand next to each other. */
 @media (max-height: 720px) { .side { grid-auto-flow: column; align-items: end; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } html { scroll-behavior: auto; } }

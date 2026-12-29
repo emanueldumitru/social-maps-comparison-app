@@ -1,7 +1,7 @@
 // A place as a flat drawing: its outline as an SVG path, and its skyline, which is
 // the highest ground in every column of the map, as if you looked at it from the south.
 import { index } from './places.js';
-import { asset } from '../assets.js';
+import { file } from '../assets.js';
 import { unpack } from '../unpack.js';
 import { LAYERS, LAYER_STEPS, fromLayer } from '../layers.js';
 
@@ -32,7 +32,7 @@ const size = (r) => { let s = 0; for (let i = 0; i < r.length; i++) { const [x, 
 
 /** { d, box, rings }: the outline in km, y down, without the far parts. Specks too small to see are left out. */
 export const outline = (code) => keep(shapes, code, async () => {
-  const pack = await unpack(await fetch(asset(`geo/p/${code}.bin`)));
+  const pack = await unpack(await file(`geo/p/${code}.bin`));
   const all = rings(pack, pack.header.unit, false), [x0, y0, x1, y1] = index[code].box, span = Math.max(x1 - x0, y1 - y0);
   const large = all.filter((r) => size(r) > (span / 260) ** 2).sort((a, b) => size(b) - size(a)), step = span / 420;
   const d = large.map((r) => { let last = r[0], s = `M${r[0][0].toFixed(1)} ${(-r[0][1]).toFixed(1)}`; for (const p of r) if (Math.hypot(p[0] - last[0], p[1] - last[1]) > step) { s += `L${p[0].toFixed(1)} ${(-p[1]).toFixed(1)}`; last = p; } return `${s}Z`; }).join('');
@@ -42,7 +42,7 @@ export const outline = (code) => keep(shapes, code, async () => {
 /** { km, step, from, heights[], top: { x, m } }: metres above (or below) the sea for every column. */
 export const skyline = (code) => keep(skylines, code, async () => {
   const { relief, box, kind } = index[code], levels = LAYERS[relief.layers], down = kind === 'ocean';
-  const [shape, blob] = await Promise.all([outline(code), fetch(asset(`geo/h/${code}.webp`)).then((r) => r.blob())]);
+  const [shape, blob] = await Promise.all([outline(code), file(`geo/h/${code}.webp`).then((r) => r.blob())]);
   const image = await createImageBitmap(blob, { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
   const n = Math.min(900, image.width), canvas = Object.assign(document.createElement('canvas'), { width: n, height: n }), ctx = canvas.getContext('2d', { willReadFrequently: true });
   const k = n / (2 * relief.half), at = ([x, y]) => [(x + relief.half) * k, (relief.half - y) * k];
