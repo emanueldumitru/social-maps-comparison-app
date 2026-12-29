@@ -2,7 +2,7 @@
 import { h, rich } from '../ui/dom.js';
 import { places, index, named, isWater, farParts } from '../data/places.js';
 import { skyline } from '../data/shape.js';
-import { num, height, distance, times } from '../data/format.js';
+import { num, height, distance, over } from '../data/format.js';
 import { unitVector, placement, RAD, EARTH_KM } from '../stage/projection.js';
 import { state } from '../state.js';
 import { A, B, own } from './words.js';
@@ -72,7 +72,7 @@ export function createHeights() {
     else if (wet[0] !== wet[1]) { const s = wet[0] ? 0 : 1, r = hi[s][1] / hi[1 - s][1]; title.replaceChildren(name(1 - s), r > 1.03 ? ' would disappear in ' : ' would still stick out of ', own(codes[s], codes), ' at its deepest'); } else {
       const top = hi[0][1] >= hi[1][1] ? 0 : 1, r = hi[top][1] / hi[1 - top][1], w = wet[0] ? 'deep' : 'high';
       if (hi[0][0] === hi[1][0]) title.replaceChildren('Both reach their highest point on ', name(0));
-      else title.replaceChildren(name(top), r < 1.03 ? ` is about as ${w} as ` : r < 1.95 ? ` is ${num((r - 1) * 100)}% ${w === 'deep' ? 'deeper' : 'higher'} than ` : ` is ${times(r)} times as ${w} as `, name(1 - top));
+      else title.replaceChildren(name(top), r < 1.03 ? ` is about as ${w} as ` : r < 1.95 ? ` is ${num((r - 1) * 100)}% ${w === 'deep' ? 'deeper' : 'higher'} than ` : ` is ${over(r)} as ${w} as `, name(1 - top));
     }
     const say = codes.map((c, i) => (hi[i] ? `**${hi[i][0]}** in ${named(c)}: ${height(hi[i][1], u)}${wet[i] ? ' below the surface' : ''}` : null)).filter(Boolean).join('. ');
     const away = codes.map((c, i) => (data.tops[i]?.beyond ? ` ${data.tops[i].beyond[0]} lies in the part that is left out here (${farParts(c)}), so the drawing shows ${data.tops[i].name}.` : '')).join('');

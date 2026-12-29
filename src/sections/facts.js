@@ -2,19 +2,22 @@
 import { h, flag, rich } from '../ui/dom.js';
 import { places, index, named, isWater, isCountry } from '../data/places.js';
 import { loadWorld, loadBrief, live } from '../data/live.js';
-import { words, num, times, areaWords, height, distance, day } from '../data/format.js';
+import { words, num, over, areaWords, height, distance, day } from '../data/format.js';
 import { state, set } from '../state.js';
 import { own } from './words.js';
 
 const list = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`);
 const small = (s) => s.replace(/^[A-Z](?=[a-z])/, (c) => c); // currencies keep the capital of their country
 
+/** Neighbours only through a part that lies elsewhere. */
+const VIA = { 'BRA,FRA': 'in French Guiana', 'FRA,SUR': 'in French Guiana', 'ESP,MAR': 'at Ceuta and Melilla', 'POL,RUS': 'at Kaliningrad', 'LTU,RUS': 'at Kaliningrad', 'AZE,TUR': 'at Nakhchivan', 'EGY,PSE': 'at Gaza' };
+
 /** What they have in common, in one line. */
 function common(codes) {
   const [a, b] = codes.map((c) => places[c]), A_ = own(codes[0], codes, true), B_ = own(codes[1], codes);
   // Seas: how much water that is. Continents: who belongs to them.
   const wet = codes.map(isWater), sea = wet.indexOf(true), big = codes.findIndex((c) => places[c].kind === 'continent');
-  if (wet[0] && wet[1]) { const more = a.volume >= b.volume ? 0 : 1, r = places[codes[more]].volume / places[codes[1 - more]].volume; return [own(codes[more], codes, true), r < 1.1 ? ' holds about as much water as ' : ` holds ${times(r)} times as much water as `, own(codes[1 - more], codes)]; }
+  if (wet[0] && wet[1]) { const more = a.volume >= b.volume ? 0 : 1, r = places[codes[more]].volume / places[codes[1 - more]].volume; return [own(codes[more], codes, true), r < 1.1 ? ' holds about as much water as ' : ` holds ${over(r)} as much water as `, own(codes[1 - more], codes)]; }
   if (sea >= 0) { const km = places[codes[sea]].volume / places[codes[1 - sea]].area; return [own(codes[sea], codes, true), ' could cover ', own(codes[1 - sea], codes), ` with ${km >= 9.95 ? distance(Math.round(km), state.units) : height(km * 1000 >= 100 ? Math.round(km * 100) * 10 : Math.round(km * 1000), state.units)} of water`]; }
   if (big >= 0) {
     const n = (c) => places[c].members?.length ?? 0, union = (c) => c === 'EUU';
@@ -24,9 +27,14 @@ function common(codes) {
     return ['A little about ', own(codes[0], codes), ' and ', own(codes[1], codes)];
   }
   const touch = a.borders?.includes(codes[1]), tongue = (a.languages ?? []).filter((l) => b.languages?.includes(l));
-  if (touch && tongue.length) return [A_, ' and ', B_, ` share a border and speak ${list(tongue.slice(0, 2))}`];
-  if (touch) return [A_, ' and ', B_, ' share a border, but no official language'];
-  if (tongue.length) return [A_, ' and ', B_, ` both use ${list(tongue.slice(0, 2))}, without sharing a border`];
+  const pair = [...codes].sort().join(), where = VIA[pair];
+  if (pair === 'CAN,GRL') return [A_, ' and ', B_, ' agreed on a border across Hans Island in 2022']; // signed; whether it is in force yet is not published
+  const border = ` share a border${where ? ` ${where}` : ''}`;
+  // Two places speak a language when it is the only official one of both. Otherwise it is one they have in common.
+  const speak = a.languages?.length === 1 && b.languages?.length === 1, shared = tongue.length > 2 ? `${num(tongue.length)} official languages` : `${tongue.length > 1 ? 'two official languages' : 'an official language'}, ${list(tongue)}`;
+  if (touch && tongue.length) return [A_, ' and ', B_, speak ? `${border} and speak ${tongue[0]}` : `${border} and ${shared}`];
+  if (touch) return [A_, ' and ', B_, `${border}, but no official language`];
+  if (tongue.length) return [A_, ' and ', B_, speak ? ` both speak ${tongue[0]}, without sharing a border` : ` share ${shared}, but no border`];
   return [A_, ' and ', B_, ' share neither a border nor an official language'];
 }
 

@@ -19,6 +19,7 @@ test('the headline reads well whichever way round', () => {
   assert.equal(sentence('USA', 'ROU'), 'The United States is 41 times the size of Romania');
   assert.equal(sentence('ROU', 'MEDS'), 'Romania fits 12 times into the Mediterranean Sea');
   assert.equal(sentence('POL', 'ITA'), 'Poland is a little larger than Italy');
+  assert.equal(sentence('CHE', 'AUT'), 'Switzerland fits twice inside Austria');
   assert.equal(sentence('VAT', 'RUS').includes('million times'), true);
   const some = ['ROU', 'USA', 'VAT', 'EUU', 'PACO', 'ATA', 'VCT'];
   for (const a of Object.keys(places)) for (const b of some) if (a !== b) for (const s of [sentence(a, b), sentence(b, a)]) assert.doesNotMatch(s, /undefined|NaN|null|Infinity| {2}|\b(\d+) times\b.*\b\1 times\b/, s);

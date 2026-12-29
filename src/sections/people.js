@@ -50,7 +50,7 @@ export function createPeople() {
     const codes = [state.a, state.b], share = codes.map((c) => live.ages?.share[c]), w = width.ages;
     const ok = share.every(Boolean);
     ageKeys.replaceChildren(ok ? legend(codes) : '');
-    if (!ok || !w) { agesBox.replaceChildren(h('p', { class: 'missing' }, 'Nobody publishes ages for both of these places.')); ageNote.textContent = ''; return; }
+    if (!ok || !w) { agesBox.replaceChildren(h('p', { class: 'missing' }, 'The World Bank has no ages for at least one of these places.')); ageNote.textContent = ''; return; }
     const row = 17, gap = 2, mid = 52, tall = AGES.length * (row + gap), side = (w - mid) / 2, max = Math.max(...share.flat()), k = linear(0, max, 0, side - 34);
     const parts = AGES.flatMap((age, i) => {
       const y = (AGES.length - 1 - i) * (row + gap), v = share.map((s) => s[i]), len = v.map(k), rr = 4;
@@ -100,7 +100,7 @@ export function createPeople() {
   const pace = (code) => {
     const p = figure('SP.POP.TOTL', code)?.v, g = figure('SP.POP.GROW', code)?.v; if (!p || g === undefined || Math.abs(g) < 0.01) return null;
     const s = 31557600 / Math.abs((p * g) / 100), n = Math.max(1, Math.round(s < 90 ? s : s < 5400 ? s / 60 : s < 129600 ? s / 3600 : s / 86400)), w = s < 90 ? 'second' : s < 5400 ? 'minute' : s < 129600 ? 'hour' : 'day';
-    return `${g > 0 ? 'gains' : 'loses'} one person ${s < 1.5 ? 'more than once a second' : `every ${n === 1 ? '' : `${n} `}${w}${n === 1 ? '' : 's'}`}`;
+    return `${g > 0 ? 'gains' : 'loses'} ${s < 1.5 ? (s < 0.67 ? `${Math.round(1 / s)} people a second` : 'about one person a second') : `one person every ${n === 1 ? '' : `${n} `}${w}${n === 1 ? '' : 's'}`}`;
   };
 
   async function draw(changed) {

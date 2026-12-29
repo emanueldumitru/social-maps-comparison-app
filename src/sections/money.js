@@ -12,6 +12,9 @@ const PERSON = 'M5 4.300a2.300 2.300 0 1 0-.01 0zM1.400 12.200C1.400 8 2.300 5.5
 /** Money in a currency: '9,968 lei' stays '9,968 RON', so that nobody has to guess the symbol. */
 const cash = (v, code) => `${num(v)}\u00a0${code}`;
 
+/** The year of a figure, where it is old enough to matter. */
+const since = (id, code) => { const y = figure(id, code)?.year; return y < live.metrics[id].year - 2 ? ` (${y})` : ''; };
+
 export function createMoney() {
   const title = h('h2', { id: 'money-h' }), lead = h('p', { class: 'lead' }), worth = h('figure', { class: 'worth' }), wages = h('figure', { class: 'wages' }), rate = h('div', { class: 'rate' });
   const el = h('section', { class: 'sheet money', id: 'money', 'aria-labelledby': 'money-h' }, h('div', { class: 'wrap' }, title, lead, worth, h('div', { class: 'split' }, wages, rate)));
@@ -26,7 +29,7 @@ export function createMoney() {
     const S = ['a', 'b'];
     worth.replaceChildren(
       h('div', { class: 'scales' }, rows(1, S[rich_]), h('span', { class: 'equals' }, '='), rows(n, S[1 - rich_])),
-      h('figcaption', {}, ...rich(`Economic output per person: **$${num(v[rich_])}** in ${named(codes[rich_])}, **$${num(v[1 - rich_])}** in ${named(codes[1 - rich_])}.${r > 120 ? ' Only 120 of them fit here.' : ''}`)));
+      h('figcaption', {}, ...rich(`Economic output per person: **$${num(v[rich_])}** in ${named(codes[rich_])}${since('NY.GDP.PCAP.CD', codes[rich_])}, **$${num(v[1 - rich_])}** in ${named(codes[1 - rich_])}${since('NY.GDP.PCAP.CD', codes[1 - rich_])}.${r > 120 ? ' Only 120 of them fit here.' : ''}`)));
     return { rich_, r };
   }
 
@@ -38,7 +41,7 @@ export function createMoney() {
       const w = list[i], side = i ? 'b' : 'a', c = places[code].currencies?.[0]?.code ?? '';
       if (!w) return h('div', { class: `slip ${side} none` }, h('h4', {}, places[code].name), h('p', {}, Object.values(live.pay ?? {}).some((x) => x.from === 'OECD') ? 'Neither the OECD nor Eurostat follows wages here.' : 'The OECD’s table of wages can’t be reached right now.'));
       const net = (w.net / w.gross) * 100, social = w.social ?? 0, tax = Math.max(0, 100 - net - social), usd = live.rates?.usd[c] ? w.net / 12 / live.rates.usd[c] : null;
-      const part = (k, v, text) => h('span', { class: k, style: { width: `${v}%` }, title: `${text}: ${pct(v)}` }, v > 9 ? h('b', {}, pct(v, 0)) : null);
+      const part = (k, v, text) => (v < 0.05 ? null : h('span', { class: k, style: { width: `${v}%` }, title: `${text}: ${pct(v)}` }, v > 9 ? h('b', {}, pct(v, 0)) : null));
       return h('div', { class: `slip ${side}` }, h('h4', {}, places[code].name),
         h('div', { class: 'bar_' }, part('net', net, 'Paid out'), part('tax', tax, 'Income tax'), part('social', social, 'Social security')),
         h('p', {}, ...rich(w.net >= w.gross ? `Paid **${cash(Math.round(w.gross / 12), c)}** a month${usd && c !== 'USD' ? `, about $${num(Math.round(usd / 10) * 10)}` : ''}. The OECD counts no income tax and no social security on a wage of this size.` : `Paid **${cash(Math.round(w.gross / 12), c)}** a month before tax, of which **${cash(Math.round(w.net / 12), c)}** arrive${usd && c !== 'USD' ? `, about $${num(Math.round(usd / 10) * 10)}` : ''}. ${pct(tax, 0)} goes to income tax, ${pct(social, 0)} to social security.`)));
@@ -58,8 +61,8 @@ export function createMoney() {
       }
     }
     const tax = codes.map((c) => live.corporate?.[c]);
-    if (tax.some(Boolean)) bits.push(h('div', {}, h('h3', {}, 'Tax on company profits'), h('dl', { class: 'two' }, codes.map((c, i) => h('div', { class: i ? 'b' : 'a' }, h('dt', {}, places[c].name), h('dd', {}, tax[i] ? pct(tax[i].rate, tax[i].rate % 1 ? 1 : 0) : 'not listed'))))));
-    const pace = [['imf:NGDP_RPCH', 'Growth in'], ['imf:PCPIPCH', 'Inflation in'], ['imf:GGXWDG_NGDP', 'Public debt, share of GDP in']].map(([id, name]) => { const f = codes.map((c) => figure(id, c)), year = Math.max(...f.map((x) => x?.year ?? 0)); return f.some(Boolean) ? h('div', {}, h('h3', {}, `${name} ${year}`), h('dl', { class: 'two' }, codes.map((c, i) => h('div', { class: i ? 'b' : 'a' }, h('dt', {}, places[c].name), h('dd', {}, f[i] ? [pct(f[i].v, id.endsWith('GDP') ? 0 : 1), f[i].year < year ? h('small', {}, ` in ${f[i].year}`) : null] : 'not listed'))))) : null; });
+    if (tax.some(Boolean)) bits.push(h('div', {}, h('h3', {}, 'Tax on company profits'), h('dl', { class: 'two' }, codes.map((c, i) => h('div', { class: i ? 'b' : 'a' }, h('dt', {}, places[c].name), h('dd', { class: tax[i] ? null : 'none' }, tax[i] ? pct(tax[i].rate, tax[i].rate % 1 ? 1 : 0) : 'not listed'))))));
+    const pace = [['imf:NGDP_RPCH', 'Growth in'], ['imf:PCPIPCH', 'Inflation in'], ['imf:GGXWDG_NGDP', 'Public debt, share of GDP in']].map(([id, name]) => { const f = codes.map((c) => figure(id, c)), year = Math.max(...f.map((x) => x?.year ?? 0)); return f.some(Boolean) ? h('div', {}, h('h3', {}, `${name} ${year}`), h('dl', { class: 'two' }, codes.map((c, i) => h('div', { class: i ? 'b' : 'a' }, h('dt', {}, places[c].name), h('dd', { class: f[i] ? null : 'none' }, f[i] ? [pct(f[i].v, id.endsWith('GDP') ? 0 : 1), f[i].year < year ? h('small', {}, ` in ${f[i].year}`) : null] : 'not listed'))))) : null; });
     rate.replaceChildren(...bits, ...pace.filter(Boolean));
   }
 
@@ -73,11 +76,17 @@ export function createMoney() {
       worth.hidden = false;
       const { rich_, r } = people(codes, v), R = codes[rich_], P = codes[1 - rich_];
       if (r < 1.08) title.replaceChildren('People in ', own(codes[0], codes), ' and ', own(codes[1], codes), ' produce about the same');
-      else if (r < 2.4) title.replaceChildren('One person in ', own(R, codes), ` produces ${fold(r)} much as one in `, own(P, codes));
+      else if (r < 9.5 && Math.abs(r - Math.round(r)) / r > 0.06) title.replaceChildren(
+        // Whole people only where the figure is close to a whole number.
+        'One person in ', own(R, codes), r < 1.45 ? ` produces ${num((r - 1) * 100)}% more than one in ` : ` produces ${fold(r)} much as one in `, own(P, codes));
       else title.replaceChildren('One person in ', own(R, codes), ` produces as much as ${times(Math.round(r))} in `, own(P, codes));
       const l = codes.map((c) => figure('NY.GDP.PCAP.PP.CD', c)?.v), k = l.every(Boolean) ? l[rich_] / l[1 - rich_] : null, g = codes.map((c) => figure('NY.GDP.MKTP.CD', c)?.v);
-      lead.replaceChildren(...rich(`${k ? (k > 1.05 ? `Prices differ, though. Counted in what money buys at home, the gap is **${num(k, 1)}\u00a0to\u00a01**.` : 'Prices differ, though: counted in what money buys at home, there is **hardly any gap**.') : ''} ${g.every(Boolean) ? `The whole economy: **$${words(g[0])}** and **$${words(g[1])}** a year.` : ''}`));
-    } else { worth.hidden = true; title.textContent = 'Money'; const c = codes.filter((_, i) => !v[i]).map((x) => named(x)).join(' and '); lead.textContent = `Nobody publishes the size of the economy of ${c}.`; }
+      const home = 'ounted in what money buys at home, ', to = (x) => `**${num(x, 1)}\u00a0to\u00a01**`;
+      const even = r < 1.08, ahead = (c, x) => `Prices differ, though: c${home}it is ${named(c)} that is ahead, ${to(x)}. `;
+      const prices = !k ? '' : k < 0.95 ? ahead(P, 1 / k) : even ? (k > 1.08 ? ahead(R, k) : '') : k <= 1.05 ? `Prices differ, though: c${home}there is **hardly any gap**. `
+        : Math.abs(k / r - 1) < 0.08 ? `C${home}the gap is about the same. ` : k > r ? `C${home}the gap is even wider: ${to(k)}. ` : `Prices differ, though: c${home}the gap is ${to(k)}. `;
+      lead.replaceChildren(...rich(`${prices}${g.every(Boolean) ? `The whole economy: **$${words(g[0])}**${since('NY.GDP.MKTP.CD', codes[0])} and **$${words(g[1])}**${since('NY.GDP.MKTP.CD', codes[1])} a year.` : ''}`));
+    } else { worth.hidden = true; const gone = codes.filter((_, i) => !v[i]); title.replaceChildren(gone[1] ? 'There are no figures for the economies of ' : 'There’s no figure for the economy of ', own(gone[0], codes), ...(gone[1] ? [' and ', own(gone[1], codes)] : [])); lead.textContent = `Neither the World Bank nor the IMF publishes ${gone[1] ? 'any' : 'one'}.`; }
     slips(codes); exchange(codes);
   }
   return { el, draw, name: 'Money' };

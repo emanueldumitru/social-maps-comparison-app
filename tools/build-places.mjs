@@ -155,7 +155,8 @@ for (const code of codes) {
       currencies: Object.entries(c.currencies ?? {}).map(([k, v]) => ({ code: k, name: MONEY_NAME[k] ?? v.name, symbol: v.symbol })).sort((x, y) => (y.code === MONEY_FIRST[code]) - (x.code === MONEY_FIRST[code])).slice(0, code === 'ZWE' ? 1 : 9),
       people: peopleOf[code],
       dial: DIAL[code] ? DIAL[code] : c.idd?.root ? (c.idd.suffixes.length === 1 ? c.idd.root + c.idd.suffixes[0] : c.idd.root) : null, tld: c.tld?.[0] ?? null, demonym: c.demonyms?.eng?.m || null,
-      borders: (c.borders ?? []).map((b) => (b === 'UNK' ? 'XKX' : b)).filter((b) => geo[b]), landlocked: c.landlocked, eu: inEU(code) || undefined, wiki: wiki[g.wikidata] ?? c.name.common
+      borders: [...(c.borders ?? []).map((b) => (b === 'UNK' ? 'XKX' : b === 'GUF' ? 'FRA' : b)), ...(code === 'FRA' ? ['BRA', 'SUR'] : [])].filter((b) => geo[b]), // French Guiana belongs to France here
+      landlocked: c.landlocked, eu: inEU(code) || undefined, wiki: wiki[g.wikidata] ?? c.name.common
     });
     if (capName) {
       const list = capAt[code] ?? [];

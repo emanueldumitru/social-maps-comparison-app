@@ -1,5 +1,6 @@
 // Turns stored rows into what the page shows: the latest value of every figure for
-// every place, gaps filled from the IMF, and continents added up from their members.
+// every place, gaps and old figures filled from the IMF, and continents added up from
+// their members.
 import { METRICS, isBank } from '../shared/metrics.js';
 
 const FALLBACK = { LP: 'imf:LP', NGDPD: 'imf:NGDPD', NGDPDPC: 'imf:NGDPDPC', PPPPC: 'imf:PPPPC' };
@@ -9,9 +10,14 @@ export function latest(store, metric, places) {
   const out = {};
   for (const r of store.latest(metric.id)) out[r.place] = [r.value, r.year];
   if (!metric.imf) return out;
-  // The IMF looks ahead: take its figure for the year that the others have, not its newest forecast.
+  // Where the World Bank has nothing, or is more than two years behind, the IMF fills in. It also looks
+  // ahead: take its figure for the year that the others have, not its newest forecast.
   const usual = usualYear(out) || Infinity;
-  for (const { place } of store.latest(FALLBACK[metric.imf])) if (!out[place] && places[place]) { const all = store.series(FALLBACK[metric.imf], place), r = all.findLast((x) => x.year <= usual) ?? all[0]; out[place] = [r.value, r.year, 1]; }
+  for (const { place } of store.latest(FALLBACK[metric.imf])) {
+    const own = out[place]; if (!places[place] || (own && own[1] >= usual - 2)) continue;
+    const all = store.series(FALLBACK[metric.imf], place), r = all.findLast((x) => x.year <= usual) ?? (own ? null : all[0]);
+    if (r && r.year > (own?.[1] ?? 0)) out[place] = [r.value, r.year, 1];
+  }
   return out;
 }
 /** The year that most places have. */
@@ -69,9 +75,12 @@ export function world(store, places) {
 /** The history of one figure for some places: { ROU: [[1960, 18406905], …] } */
 export function history(store, metric, codes, places) {
   const line = (id, c) => store.series(id, c).map((r) => [r.year, r.value]);
-  const out = {};
+  const out = {}, now = metric.imf ? latest(store, metric, places) : {};
   for (const c of codes) {
-    if (!places[c].members) { const own = line(metric.id, c); out[c] = own.length > 1 || !metric.imf ? own : line(FALLBACK[metric.imf], c); continue; }
+    if (!places[c].members) {
+      const own = line(metric.id, c), last = own.at(-1)?.[0] ?? 0;
+      out[c] = now[c]?.[2] === 1 ? [...own, ...line(FALLBACK[metric.imf], c).filter(([y]) => y > last && y <= now[c][1])] : own; continue;
+    }
     const need = Array.isArray(metric.sum) ? metric.sum.filter((x) => x !== 'area') : [metric.id];
     if (!metric.sum || metric.still) { out[c] = []; continue; }
     const byYear = {};

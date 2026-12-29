@@ -2,7 +2,7 @@
 // each other.
 import { h, icon, rich } from './dom.js';
 import { places, named, farParts, isWater } from '../data/places.js';
-import { areaWords, times, num, pct } from '../data/format.js';
+import { areaWords, times, over, num, pct } from '../data/format.js';
 import { mercatorArea, RAD } from '../stage/projection.js';
 import { index } from '../data/places.js';
 import { state } from '../state.js';
@@ -10,11 +10,11 @@ import { state } from '../state.js';
 /** The words between the two names. */
 export function relation(a, b) {
   const x = places[a].area, y = places[b].area, r = y / x;
-  if (r >= 1.95) return ['fits ', `${times(r)} times`, isWater(b) ? ' into' : ' inside'];
+  if (r >= 1.95) return ['fits ', over(r), isWater(b) ? ' into' : ' inside'];
   if (r >= 1.08) return ['covers ', pct((x / y) * 100, 0), ' of'];
   if (r > 0.97 && r < 1.03) return ['is as large as', '', ''];
   if (r >= 0.92) return ['is almost as large as', '', ''].map((s, i) => (i === 0 && r < 1 ? 'is a little larger than' : s));
-  return ['is ', `${times(x / y)} times`, ' the size of'];
+  return ['is ', over(x / y), ' the size of'];
 }
 export const sentence = (a, b) => `${named(a, true)} ${relation(a, b).join('')} ${named(b)}`.replace(/\s+/g, ' ');
 

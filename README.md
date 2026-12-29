@@ -65,7 +65,7 @@ All of it is public, free and needs no key.
 | Source | Used for | Asked again | Licence |
 | --- | --- | --- | --- |
 | World Bank, World Development Indicators | People, life, land, most of the money figures | weekly | CC BY 4.0 |
-| IMF, World Economic Outlook (SDMX) | The current year's growth, inflation, debt; Taiwan | weekly | free with attribution |
+| IMF, World Economic Outlook (SDMX) | The current year's growth, inflation, debt; Taiwan, and where the World Bank is more than two years behind | weekly | free with attribution |
 | UNDP's Human Development Index, via Our World in Data | Human development | monthly | CC BY 4.0 |
 | OECD, Taxing Wages, through DB.nomics | What is left of a wage | every two weeks | CC BY 4.0 |
 | OECD, corporate tax rates (SDMX; DB.nomics if that fails) | Company tax | every two weeks | CC BY 4.0 |

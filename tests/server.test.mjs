@@ -8,7 +8,7 @@ import path from 'node:path';
 import { create } from '../server/index.mjs';
 import { openStore } from '../server/db.mjs';
 import { documents } from '../server/sources.mjs';
-import { latest } from '../server/figures.mjs';
+import { latest, history } from '../server/figures.mjs';
 import { METRICS } from '../shared/metrics.js';
 import { places } from './help.mjs';
 
@@ -47,10 +47,15 @@ test('a release brings newer figures along, and leaves newer ones in the store a
   assert.equal(value(w, 'NY.GDP.MKTP.CD', 'ROU'), 7); assert.equal(w.leaders.ROU.state.name, 'Somebody New');
 });
 
-test('a place that only the IMF covers is shown for the same year as the others', () => {
-  const rows = { 'SP.POP.TOTL': [['ROU', 2025, 19e6], ['FRA', 2025, 68e6]], 'imf:LP': [['TWN', 2024, 23.4e6], ['TWN', 2025, 23.3e6], ['TWN', 2027, 23.1e6], ['ROU', 2027, 18e6]] };
+test('the IMF fills gaps and replaces old figures, for the same year as the others', () => {
+  const rows = {
+    'SP.POP.TOTL': [['ROU', 2025, 19e6], ['FRA', 2025, 68e6], ['YEM', 2017, 30e6], ['YEM', 2018, 31e6], ['CUB', 2020, 11e6], ['ITA', 2023, 59e6]],
+    'imf:LP': [['TWN', 2024, 23.4e6], ['TWN', 2025, 23.3e6], ['TWN', 2027, 23.1e6], ['ROU', 2027, 18e6], ['YEM', 2018, 1], ['YEM', 2025, 41e6], ['YEM', 2026, 42e6], ['ITA', 2025, 58e6]]
+  };
   const store = { latest: (id) => Object.values(Object.fromEntries(rows[id].map(([place, year, value]) => [place, { place, year, value }]))), series: (id, place) => rows[id].filter((r) => r[0] === place).map(([, year, value]) => ({ year, value })) };
-  assert.deepEqual(latest(store, METRICS.find((m) => m.id === 'SP.POP.TOTL'), places), { ROU: [19e6, 2025], FRA: [68e6, 2025], TWN: [23.3e6, 2025, 1] });
+  const people = METRICS.find((m) => m.id === 'SP.POP.TOTL');
+  assert.deepEqual(latest(store, people, places), { ROU: [19e6, 2025], FRA: [68e6, 2025], TWN: [23.3e6, 2025, 1], YEM: [41e6, 2025, 1], CUB: [11e6, 2020], ITA: [59e6, 2023] });
+  assert.deepEqual(history(store, people, ['YEM', 'TWN', 'ITA'], places), { YEM: [[2017, 30e6], [2018, 31e6], [2025, 41e6]], TWN: [[2024, 23.4e6], [2025, 23.3e6]], ITA: [[2023, 59e6]] }, 'and the line to it is drawn from the same figures');
 });
 
 test('wages come from one year, the last one that is complete', async (t) => {

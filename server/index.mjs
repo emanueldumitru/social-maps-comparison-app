@@ -24,7 +24,7 @@ export function create({ dataDir, log = (m) => console.log(`terra-scale: ${m}`),
   const ids = Object.fromEntries(Object.entries(geo).filter(([, g]) => g.wikidata).map(([c, g]) => [c, g.wikidata]));
   const store = openStore(dataDir);
   const planted = plantSeed(store, path.join(HERE, 'seed.json.gz'));
-  if (planted) log(`filled an empty store with ${planted} sets of figures`);
+  if (planted) log(`took ${planted} sets of figures from the seed`);
   const sync = createSync(store, { places, ids, log, fetchers, now });
 
   let ready = null; // the big answer, packed once per change
