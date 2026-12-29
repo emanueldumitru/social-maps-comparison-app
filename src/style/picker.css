@@ -1,0 +1,28 @@
+.picker { width: min(33rem, 100vw - 1.5rem); height: min(46rem, 100dvh - 3rem); max-width: none; max-height: none; padding: 0; border: 0; border-radius: 20px; background: var(--sheet-snow); color: var(--ink); box-shadow: 0 30px 80px -20px oklch(0.2 0.06 255 / 0.55); overflow: hidden; }
+.picker::backdrop { background: color-mix(in oklch, var(--ink) 38%, transparent); }
+:root[data-theme='night'] .picker::backdrop { background: oklch(0.1 0.03 260 / 0.66); }
+.picker[open] { animation: rise-in 0.28s var(--ease); }
+@keyframes rise-in { from { transform: translateY(16px); opacity: 0; } }
+.picker .inside { height: 100%; display: flex; flex-direction: column; }
+.picker header { display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 0.9rem 0.7rem 1.4rem; }
+.picker h2 { font-size: 1.42rem; }
+.picker .x { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; }
+.picker .x:hover { background: var(--soft); }
+.picker .x svg { width: 22px; }
+.picker .box { display: flex; align-items: center; gap: 0.7rem; margin: 0 1.2rem 0.7rem; padding: 0 0.95rem; min-height: 52px; border-radius: 12px; border: 2px solid var(--own); background: var(--snow); }
+.picker .box svg { width: 21px; flex: none; color: var(--ink-3); }
+.picker input { flex: 1; min-width: 0; border: 0; background: none; outline: 0; font-size: 1.1rem; min-height: 48px; }
+.picker input::placeholder { color: var(--ink-3); opacity: 1; }
+.picker .none { padding: 1rem 1.5rem; color: var(--ink-2); }
+.found { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 0 0.7rem 1rem; }
+.found h3 { font-size: 0.95rem; font-weight: 650; letter-spacing: -0.01em; color: var(--ink-2); padding: 0.95rem 0.7rem 0.4rem; position: sticky; top: 0; background: var(--sheet-snow); z-index: 1; }
+.found [role='option'] { display: flex; align-items: center; gap: 0.8rem; min-height: 46px; padding: 0.35rem 0.7rem; border-radius: 10px; cursor: pointer; }
+.found [role='option'].on { background: var(--own-wash); }
+.found [role='option'][aria-selected='true'] .n { font-weight: 700; }
+.found [role='option'][aria-disabled] { cursor: default; opacity: 0.62; }
+.found .n { flex: 1; min-width: 0; line-height: 1.2; }
+.found .n small { color: var(--ink-3); font-size: 0.86rem; margin-left: 0.55rem; font-weight: 400; }
+.found .v { color: var(--ink-3); font-size: 0.92rem; white-space: nowrap; }
+.ideas [role='option'] { gap: 0.4rem; }
+.ideas .n { margin-left: 0.45rem; }
+@media (max-width: 560px) { .picker { width: 100vw; height: 100dvh; border-radius: 0; margin: 0; } }

@@ -1,14 +1,35 @@
 {
-  "name": "terra-scale-3d-studio",
-  "version": "3.0.0",
-  "description": "TERRA // SCALE — 3D WebGL Global Surface, Population, Biosphere & Mini-Wikipedia Comparison Studio (Three.js + GSAP + 1:1 Lambert Equal-Area)",
+  "name": "terra-scale",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Terra Scale: lift any country, continent or ocean off the globe and lay it over another at its true size, with live, sourced data for both.",
   "type": "module",
-  "main": "server.mjs",
-  "scripts": {
-    "start": "node server.mjs",
-    "test": "node --test tests/app.test.mjs"
-  },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "node server/dev.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "build": "vite build",
+    "release": "node tools/release.mjs",
+    "assets:geo": "node tools/build-geo.mjs",
+    "assets:relief": "node tools/build-relief.mjs",
+    "assets:places": "node tools/build-places.mjs",
+    "assets:flags": "node tools/build-flags.mjs",
+    "assets:city": "node tools/build-city.mjs",
+    "seed": "node tools/build-seed.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geologica": "^6.0.1",
+    "cdt2d": "^1.0.0",
+    "clipper-lib": "^6.4.2",
+    "flag-icons": "^7.10.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
   }
 }

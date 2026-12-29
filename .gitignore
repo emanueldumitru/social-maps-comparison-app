@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+.playwright-cli/
+.DS_Store
+*.db
+*.db-shm
+*.db-wal
+/var/

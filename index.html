@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Terra Scale: lay any country on any other, at true size</title>
+  <meta name="description" content="Pick two places and see how they really compare. Carry one across a 3D relief globe at true size, unroll the map that distorts it, and read live weather, people, money and mountains side by side.">
+  <meta name="theme-color" content="#cdebf2">
+  <meta property="og:title" content="Terra Scale: lay any country on any other, at true size">
+  <meta property="og:description" content="Pick two places and see how they really compare: true size on a 3D relief globe, with live figures from open data.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.dataset.theme=(function(){try{var t=localStorage.getItem('terra-scale:theme')}catch(e){}return t==='day'||t==='night'?t:matchMedia('(prefers-color-scheme: dark)').matches?'night':'day'})()</script>
+</head>
+<body>
+  <a class="skip" href="#now">Skip to the figures</a>
+  <header class="bar" id="bar">
+    <a class="mark" href="./" aria-label="Terra Scale, start page">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 17 22 9l21 2 13 9.500-1.500 22-12 12.500-22 .5L8 46z" fill="var(--b)"/><path d="m23 27 10-5 10.500 3.300 3.300 9-6.600 8.200-11.500-.5L22 36z" fill="var(--a)"/></svg>
+      <span>Terra Scale</span>
+    </a>
+    <div class="duo" id="duo"></div>
+    <nav class="jump" aria-label="Sections" id="jump"></nav>
+    <div class="tools" id="tools"></div>
+  </header>
+  <main>
+    <section class="hero" id="top" aria-labelledby="h1">
+      <canvas id="stage" tabindex="0" role="application" aria-describedby="stage-help"></canvas>
+      <p class="hush" id="stage-help">Arrow keys move the smaller place, Shift and arrow keys the larger one. Square brackets turn it, plus and minus zoom, zero goes back to the start.</p>
+      <div class="tags" id="tags" aria-hidden="true"></div>
+      <div class="say" id="say">
+        <h1 id="h1"></h1>
+        <p class="fact" id="fact" aria-live="polite"></p>
+        <div class="extra" id="extra"></div>
+        <div class="quick" id="quick"></div>
+      </div>
+      <div class="dock" id="dock" role="radiogroup" aria-label="View"></div>
+      <div class="side" id="side">
+        <div class="stack" id="layers" role="group" aria-label="Layers"></div>
+        <div class="stack zoom" id="zoom" role="group" aria-label="Zoom"></div>
+      </div>
+      <p class="note" id="note" role="status"></p>
+    </section>
+    <div id="sections"></div>
+  </main>
+  <noscript><p class="plain">Terra Scale draws its globe in the browser and needs JavaScript.</p></noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

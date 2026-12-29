@@ -1,0 +1,9276 @@
+{
+ "ABW": {
+  "kind": "country",
+  "centre": [
+   -69.9742,
+   12.5169
+  ],
+  "area": 170.42,
+  "main": 1,
+  "box": [
+   -9.58,
+   -11.04,
+   10.57,
+   12.81
+  ],
+  "full": [
+   -9.58,
+   -11.04,
+   10.57,
+   12.81
+  ],
+  "bevel": 0.1312,
+  "bytes": 864,
+  "tris": 123,
+  "name": "Aruba",
+  "label": [
+   -69.973,
+   12.517
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Country",
+  "wikidata": "Q21203",
+  "iso2": "AW",
+  "relief": {
+   "half": 13.19,
+   "layers": "low"
+  }
+ },
+ "AFG": {
+  "kind": "country",
+  "centre": [
+   65.9297,
+   33.8198
+  ],
+  "area": 642392.78,
+  "main": 1,
+  "box": [
+   -503.08,
+   -491.27,
+   792.21,
+   528.44
+  ],
+  "full": [
+   -503.08,
+   -491.27,
+   792.21,
+   528.44
+  ],
+  "bevel": 7.1241,
+  "bytes": 15666,
+  "tris": 4791,
+  "name": "Afghanistan",
+  "label": [
+   66.497,
+   34.164
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q889",
+  "iso2": "AF",
+  "relief": {
+   "half": 815.98,
+   "layers": "high"
+  }
+ },
+ "AFR": {
+  "kind": "continent",
+  "centre": [
+   18.732,
+   6.4769
+  ],
+  "area": 29985414.96,
+  "main": 1,
+  "box": [
+   -4576.1,
+   -5766.4,
+   4104.56,
+   3406.46
+  ],
+  "full": [
+   -4576.1,
+   -5766.4,
+   4104.56,
+   3406.46
+  ],
+  "bevel": 14,
+  "bytes": 34290,
+  "tris": 11382,
+  "relief": {
+   "half": 5939.39,
+   "layers": "high"
+  }
+ },
+ "AGO": {
+  "kind": "country",
+  "centre": [
+   17.5313,
+   -12.2694
+  ],
+  "area": 1249440.6,
+  "main": 1,
+  "box": [
+   -624.9,
+   -642.78,
+   711.39,
+   871.38
+  ],
+  "full": [
+   -624.9,
+   -642.78,
+   711.39,
+   871.38
+  ],
+  "bevel": 8.3279,
+  "bytes": 15628,
+  "tris": 4792,
+  "name": "Angola",
+  "label": [
+   17.984,
+   -12.183
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q916",
+  "iso2": "AO",
+  "relief": {
+   "half": 897.52,
+   "layers": "high"
+  }
+ },
+ "AIA": {
+  "kind": "country",
+  "centre": [
+   -63.0592,
+   18.2302
+  ],
+  "area": 87.7,
+  "main": 1,
+  "box": [
+   -38.96,
+   -6.79,
+   14.09,
+   41.31
+  ],
+  "full": [
+   -38.96,
+   -6.79,
+   14.09,
+   41.31
+  ],
+  "bevel": 0.2918,
+  "bytes": 1530,
+  "tris": 269,
+  "name": "Anguilla",
+  "label": [
+   -63.026,
+   18.243
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q25228",
+  "iso2": "AI",
+  "relief": {
+   "half": 42.55,
+   "layers": "low"
+  }
+ },
+ "ALB": {
+  "kind": "country",
+  "centre": [
+   20.0558,
+   41.1349
+  ],
+  "area": 28298.43,
+  "main": 1,
+  "box": [
+   -64.87,
+   -166.54,
+   82.76,
+   169.07
+  ],
+  "full": [
+   -64.87,
+   -166.54,
+   82.76,
+   169.07
+  ],
+  "bevel": 1.8458,
+  "bytes": 8808,
+  "tris": 2262,
+  "name": "Albania",
+  "label": [
+   20.114,
+   40.655
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q222",
+  "iso2": "AL",
+  "relief": {
+   "half": 174.14,
+   "layers": "high"
+  }
+ },
+ "AND": {
+  "kind": "country",
+  "centre": [
+   1.5763,
+   42.5452
+  ],
+  "area": 469.4,
+  "main": 1,
+  "box": [
+   -13.43,
+   -12.84,
+   17.23,
+   12.24
+  ],
+  "full": [
+   -13.43,
+   -12.84,
+   17.23,
+   12.24
+  ],
+  "bevel": 0.1687,
+  "bytes": 9811,
+  "tris": 2672,
+  "name": "Andorra",
+  "label": [
+   1.539,
+   42.548
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q228",
+  "iso2": "AD",
+  "relief": {
+   "half": 17.75,
+   "layers": "high"
+  }
+ },
+ "ARCO": {
+  "kind": "ocean",
+  "centre": [
+   0,
+   90
+  ],
+  "area": 12747034.61,
+  "main": 1,
+  "box": [
+   -4204.53,
+   -2622.2,
+   2228.2,
+   2628.12
+  ],
+  "full": [
+   -4204.53,
+   -2622.2,
+   2228.2,
+   2628.12
+  ],
+  "bevel": 14,
+  "bytes": 67087,
+  "tris": 22192,
+  "relief": {
+   "half": 4330.67,
+   "layers": "sea"
+  }
+ },
+ "ARE": {
+  "kind": "country",
+  "centre": [
+   54.2962,
+   23.9078
+  ],
+  "area": 71246.88,
+  "main": 1,
+  "box": [
+   -276.41,
+   -142.86,
+   210.36,
+   242.18
+  ],
+  "full": [
+   -276.41,
+   -142.86,
+   210.36,
+   242.18
+  ],
+  "bevel": 2.6772,
+  "bytes": 11301,
+  "tris": 3039,
+  "name": "United Arab Emirates",
+  "label": [
+   54.547,
+   23.466
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q878",
+  "iso2": "AE",
+  "relief": {
+   "half": 284.7,
+   "layers": "mid"
+  }
+ },
+ "ARG": {
+  "kind": "country",
+  "centre": [
+   -64.7596,
+   -34.6891
+  ],
+  "area": 2783121.08,
+  "main": 1,
+  "box": [
+   -634.93,
+   -2253.4,
+   1106.61,
+   1430.62
+  ],
+  "full": [
+   -634.93,
+   -2253.4,
+   1106.61,
+   1430.62
+  ],
+  "bevel": 14,
+  "bytes": 22529,
+  "tris": 6963,
+  "name": "Argentina",
+  "label": [
+   -64.173,
+   -33.501
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q414",
+  "iso2": "AR",
+  "relief": {
+   "half": 2321,
+   "layers": "high"
+  }
+ },
+ "ARM": {
+  "kind": "country",
+  "centre": [
+   44.9408,
+   40.2868
+  ],
+  "area": 29555.04,
+  "main": 1,
+  "box": [
+   -126.09,
+   -157.54,
+   143.16,
+   111.6
+  ],
+  "full": [
+   -126.09,
+   -157.54,
+   143.16,
+   111.6
+  ],
+  "bevel": 1.4809,
+  "bytes": 7816,
+  "tris": 1921,
+  "name": "Armenia",
+  "label": [
+   44.801,
+   40.459
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q399",
+  "iso2": "AM",
+  "relief": {
+   "half": 162.27,
+   "layers": "high"
+  }
+ },
+ "ASI": {
+  "kind": "continent",
+  "centre": [
+   90.2322,
+   43.4485
+  ],
+  "area": 44071843.43,
+  "main": 1,
+  "box": [
+   -5056.42,
+   -5334.56,
+   5940.47,
+   5113.25
+  ],
+  "full": [
+   -5056.42,
+   -5334.56,
+   5940.47,
+   5113.25
+  ],
+  "bevel": 14,
+  "bytes": 98262,
+  "tris": 34610,
+  "relief": {
+   "half": 6118.68,
+   "layers": "high"
+  }
+ },
+ "ASM": {
+  "kind": "country",
+  "centre": [
+   -170.399,
+   -14.2552
+  ],
+  "area": 180.96,
+  "main": 1,
+  "box": [
+   -75.06,
+   -32.04,
+   240.94,
+   356.1
+  ],
+  "full": [
+   -75.06,
+   -32.04,
+   240.94,
+   356.1
+  ],
+  "bevel": 2.1348,
+  "bytes": 1316,
+  "tris": 244,
+  "name": "American Samoa",
+  "label": [
+   -170.747,
+   -14.327
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Dependency",
+  "wikidata": "Q16641",
+  "iso2": "AS",
+  "relief": {
+   "half": 366.78,
+   "layers": "mid"
+  }
+ },
+ "ATA": {
+  "kind": "country",
+  "centre": [
+   0,
+   -90
+  ],
+  "area": 12258316.51,
+  "main": 1,
+  "box": [
+   -2647.49,
+   -2497.95,
+   2680.17,
+   2300.21
+  ],
+  "full": [
+   -2647.49,
+   -2497.95,
+   2680.17,
+   2300.21
+  ],
+  "bevel": 14,
+  "bytes": 71403,
+  "tris": 24589,
+  "name": "Antarctica",
+  "label": [
+   35.885,
+   -79.843
+  ],
+  "continent": "Antarctica",
+  "un": "Antarctica",
+  "type": "Indeterminate",
+  "wikidata": "Q51",
+  "iso2": "AQ",
+  "relief": {
+   "half": 2760.58,
+   "layers": "high"
+  }
+ },
+ "ATG": {
+  "kind": "country",
+  "centre": [
+   -61.7922,
+   17.2837
+  ],
+  "area": 453.33,
+  "main": 1,
+  "box": [
+   -59.15,
+   -39.03,
+   13.24,
+   49.37
+  ],
+  "full": [
+   -59.15,
+   -39.03,
+   13.24,
+   49.37
+  ],
+  "bevel": 0.4862,
+  "bytes": 2625,
+  "tris": 558,
+  "name": "Antigua and Barbuda",
+  "label": [
+   -61.791,
+   17.352
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q781",
+  "iso2": "AG",
+  "relief": {
+   "half": 60.92,
+   "layers": "low"
+  }
+ },
+ "ATLO": {
+  "kind": "ocean",
+  "centre": [
+   -30.8694,
+   1.1261
+  ],
+  "area": 84057285.17,
+  "main": 1,
+  "box": [
+   -6567.3,
+   -6938.49,
+   4781.2,
+   8061.94
+  ],
+  "full": [
+   -6567.3,
+   -6938.49,
+   4781.2,
+   8061.94
+  ],
+  "bevel": 14,
+  "bytes": 38676,
+  "tris": 13674,
+  "relief": {
+   "half": 8303.8,
+   "layers": "sea"
+  }
+ },
+ "AUS": {
+  "kind": "country",
+  "centre": [
+   134.3015,
+   -25.7677
+  ],
+  "area": 7706041.9,
+  "main": 1,
+  "box": [
+   -2126.03,
+   -2035.98,
+   2321.8,
+   1809.07
+  ],
+  "full": [
+   -4006.27,
+   -3380.54,
+   2321.8,
+   1809.07
+  ],
+  "bevel": 14,
+  "bytes": 43095,
+  "tris": 15005,
+  "name": "Australia",
+  "label": [
+   134.05,
+   -24.13
+  ],
+  "continent": "Oceania",
+  "un": "Australia and New Zealand",
+  "type": "Country",
+  "wikidata": "Q408",
+  "iso2": "AU",
+  "relief": {
+   "half": 2391.45,
+   "layers": "mid"
+  }
+ },
+ "AUT": {
+  "kind": "country",
+  "centre": [
+   14.1146,
+   47.5924
+  ],
+  "area": 83755.9,
+  "main": 1,
+  "box": [
+   -346.38,
+   -134.87,
+   225.63,
+   157.98
+  ],
+  "full": [
+   -346.38,
+   -134.87,
+   225.63,
+   157.98
+  ],
+  "bevel": 3.1461,
+  "bytes": 13390,
+  "tris": 3804,
+  "name": "Austria",
+  "label": [
+   14.131,
+   47.519
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q40",
+  "iso2": "AT",
+  "relief": {
+   "half": 356.77,
+   "layers": "high"
+  }
+ },
+ "AZE": {
+  "kind": "country",
+  "centre": [
+   47.543,
+   40.2876
+  ],
+  "area": 86152.87,
+  "main": 1,
+  "box": [
+   -236.79,
+   -210.09,
+   261.32,
+   178.81
+  ],
+  "full": [
+   -236.79,
+   -210.09,
+   261.32,
+   178.81
+  ],
+  "bevel": 2.7396,
+  "bytes": 14378,
+  "tris": 3885,
+  "name": "Azerbaijan",
+  "label": [
+   47.211,
+   40.402
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q227",
+  "iso2": "AZ",
+  "relief": {
+   "half": 269.16,
+   "layers": "high"
+  }
+ },
+ "BDI": {
+  "kind": "country",
+  "centre": [
+   29.8752,
+   -3.3572
+  ],
+  "area": 27161.4,
+  "main": 1,
+  "box": [
+   -98.66,
+   -122.99,
+   106.45,
+   117.21
+  ],
+  "full": [
+   -98.66,
+   -122.99,
+   106.45,
+   117.21
+  ],
+  "bevel": 1.3211,
+  "bytes": 5910,
+  "tris": 1400,
+  "name": "Burundi",
+  "label": [
+   29.917,
+   -3.333
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q967",
+  "iso2": "BI",
+  "relief": {
+   "half": 126.68,
+   "layers": "high"
+  }
+ },
+ "BEL": {
+  "kind": "country",
+  "centre": [
+   4.6472,
+   50.6367
+  ],
+  "area": 30561.53,
+  "main": 1,
+  "box": [
+   -148.43,
+   -126.59,
+   122.64,
+   95.58
+  ],
+  "full": [
+   -148.43,
+   -126.59,
+   122.64,
+   95.58
+  ],
+  "bevel": 1.4908,
+  "bytes": 10524,
+  "tris": 2767,
+  "name": "Belgium",
+  "label": [
+   4.8,
+   50.785
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q31",
+  "iso2": "BE",
+  "relief": {
+   "half": 152.88,
+   "layers": "mid"
+  }
+ },
+ "BEN": {
+  "kind": "country",
+  "centre": [
+   2.3275,
+   9.635
+  ],
+  "area": 116589.8,
+  "main": 1,
+  "box": [
+   -171.44,
+   -380.28,
+   165.03,
+   307.39
+  ],
+  "full": [
+   -171.44,
+   -380.28,
+   165.03,
+   307.39
+  ],
+  "bevel": 3.7822,
+  "bytes": 8393,
+  "tris": 2215,
+  "name": "Benin",
+  "label": [
+   2.352,
+   10.325
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q962",
+  "iso2": "BJ",
+  "relief": {
+   "half": 391.69,
+   "layers": "mid"
+  }
+ },
+ "BFA": {
+  "kind": "country",
+  "centre": [
+   -1.7621,
+   12.2707
+  ],
+  "area": 273827.14,
+  "main": 1,
+  "box": [
+   -411.21,
+   -319.88,
+   451.69,
+   312.69
+  ],
+  "full": [
+   -411.21,
+   -319.88,
+   451.69,
+   312.69
+  ],
+  "bevel": 4.746,
+  "bytes": 13013,
+  "tris": 3640,
+  "name": "Burkina Faso",
+  "label": [
+   -1.364,
+   12.673
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q965",
+  "iso2": "BF",
+  "relief": {
+   "half": 465.24,
+   "layers": "mid"
+  }
+ },
+ "BGD": {
+  "kind": "country",
+  "centre": [
+   90.251,
+   23.8389
+  ],
+  "area": 137217.43,
+  "main": 1,
+  "box": [
+   -225.28,
+   -343.15,
+   247.84,
+   310.86
+  ],
+  "full": [
+   -225.28,
+   -343.15,
+   247.84,
+   310.86
+  ],
+  "bevel": 3.5971,
+  "bytes": 27702,
+  "tris": 8448,
+  "name": "Bangladesh",
+  "label": [
+   89.685,
+   24.215
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q902",
+  "iso2": "BD",
+  "relief": {
+   "half": 353.44,
+   "layers": "high"
+  }
+ },
+ "BGR": {
+  "kind": "country",
+  "centre": [
+   25.2111,
+   42.7708
+  ],
+  "area": 112569.09,
+  "main": 1,
+  "box": [
+   -235.61,
+   -170.43,
+   273.36,
+   165.09
+  ],
+  "full": [
+   -235.61,
+   -170.43,
+   273.36,
+   165.09
+  ],
+  "bevel": 2.7993,
+  "bytes": 12179,
+  "tris": 3316,
+  "name": "Bulgaria",
+  "label": [
+   25.157,
+   42.509
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q219",
+  "iso2": "BG",
+  "relief": {
+   "half": 281.56,
+   "layers": "high"
+  }
+ },
+ "BHR": {
+  "kind": "country",
+  "centre": [
+   50.5637,
+   26.05
+  ],
+  "area": 762.87,
+  "main": 1,
+  "box": [
+   -19.06,
+   -53.15,
+   25.97,
+   31.3
+  ],
+  "full": [
+   -19.06,
+   -53.15,
+   25.97,
+   31.3
+  ],
+  "bevel": 0.4645,
+  "bytes": 30414,
+  "tris": 10300,
+  "name": "Bahrain",
+  "label": [
+   50.555,
+   26.056
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q398",
+  "iso2": "BH",
+  "relief": {
+   "half": 54.74,
+   "layers": "low"
+  }
+ },
+ "BHS": {
+  "kind": "country",
+  "centre": [
+   -76.5117,
+   24.2141
+  ],
+  "area": 12632,
+  "main": 1,
+  "box": [
+   -314.11,
+   -364.12,
+   387.26,
+   302.46
+  ],
+  "full": [
+   -314.11,
+   -364.12,
+   387.26,
+   302.46
+  ],
+  "bevel": 3.8575,
+  "bytes": 17478,
+  "tris": 5124,
+  "name": "The Bahamas",
+  "label": [
+   -77.147,
+   26.402
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q778",
+  "iso2": "BS",
+  "relief": {
+   "half": 398.88,
+   "layers": "low"
+  }
+ },
+ "BIH": {
+  "kind": "country",
+  "centre": [
+   17.7795,
+   44.1687
+  ],
+  "area": 51721.47,
+  "main": 1,
+  "box": [
+   -162.78,
+   -178.74,
+   147.02,
+   124.43
+  ],
+  "full": [
+   -162.78,
+   -178.74,
+   147.02,
+   124.43
+  ],
+  "bevel": 1.7039,
+  "bytes": 10068,
+  "tris": 2626,
+  "name": "Bosnia and Herzegovina",
+  "label": [
+   18.068,
+   44.091
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q225",
+  "iso2": "BA",
+  "relief": {
+   "half": 184.1,
+   "layers": "high"
+  }
+ },
+ "BLKS": {
+  "kind": "ocean",
+  "centre": [
+   34.2015,
+   43.2833
+  ],
+  "area": 421422.26,
+  "main": 1,
+  "box": [
+   -550.22,
+   -253.55,
+   625.25,
+   439.61
+  ],
+  "full": [
+   -550.22,
+   -253.55,
+   625.25,
+   439.61
+  ],
+  "bevel": 6.4651,
+  "bytes": 5833,
+  "tris": 1406,
+  "relief": {
+   "half": 644.01,
+   "layers": "sea"
+  }
+ },
+ "BLM": {
+  "kind": "country",
+  "centre": [
+   -62.8314,
+   17.9038
+  ],
+  "area": 19.64,
+  "main": 1,
+  "box": [
+   -12.24,
+   -3.51,
+   4.47,
+   7.81
+  ],
+  "full": [
+   -12.24,
+   -3.51,
+   4.47,
+   7.81
+  ],
+  "bevel": 0.0919,
+  "bytes": 9445,
+  "tris": 2481,
+  "name": "Saint Barthélemy",
+  "label": [
+   -62.833,
+   17.902
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q25362",
+  "iso2": "BL",
+  "relief": {
+   "half": 12.61,
+   "layers": "low"
+  }
+ },
+ "BLR": {
+  "kind": "country",
+  "centre": [
+   28.0163,
+   53.5201
+  ],
+  "area": 206631.77,
+  "main": 1,
+  "box": [
+   -329.65,
+   -250.96,
+   311.89,
+   293.17
+  ],
+  "full": [
+   -329.65,
+   -250.96,
+   311.89,
+   293.17
+  ],
+  "bevel": 3.5285,
+  "bytes": 15342,
+  "tris": 4353,
+  "name": "Belarus",
+  "label": [
+   28.418,
+   53.822
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q184",
+  "iso2": "BY",
+  "relief": {
+   "half": 339.54,
+   "layers": "low"
+  }
+ },
+ "BLZ": {
+  "kind": "country",
+  "centre": [
+   -88.6948,
+   17.2063
+  ],
+  "area": 22373.23,
+  "main": 1,
+  "box": [
+   -57.93,
+   -147.5,
+   96.68,
+   142.84
+  ],
+  "full": [
+   -57.93,
+   -147.5,
+   96.68,
+   142.84
+  ],
+  "bevel": 1.5969,
+  "bytes": 7839,
+  "tris": 1970,
+  "name": "Belize",
+  "label": [
+   -88.713,
+   17.202
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q242",
+  "iso2": "BZ",
+  "relief": {
+   "half": 151.93,
+   "layers": "mid"
+  }
+ },
+ "BMU": {
+  "kind": "country",
+  "centre": [
+   -64.7702,
+   32.3064
+  ],
+  "area": 51.87,
+  "main": 1,
+  "box": [
+   -10.92,
+   -6.54,
+   11.53,
+   9.39
+  ],
+  "full": [
+   -10.92,
+   -6.54,
+   11.53,
+   9.39
+  ],
+  "bevel": 0.1235,
+  "bytes": 33154,
+  "tris": 10506,
+  "name": "Bermuda",
+  "label": [
+   -64.764,
+   32.297
+  ],
+  "continent": "North America",
+  "un": "Northern America",
+  "type": "Dependency",
+  "wikidata": "Q23635",
+  "iso2": "BM",
+  "relief": {
+   "half": 11.88,
+   "layers": "low"
+  }
+ },
+ "BOL": {
+  "kind": "country",
+  "centre": [
+   -64.6978,
+   -16.6806
+  ],
+  "area": 1090456.27,
+  "main": 1,
+  "box": [
+   -533.21,
+   -693.31,
+   763.29,
+   777.83
+  ],
+  "full": [
+   -533.21,
+   -693.31,
+   763.29,
+   777.83
+  ],
+  "bevel": 8.0913,
+  "bytes": 15214,
+  "tris": 4566,
+  "name": "Bolivia",
+  "label": [
+   -64.593,
+   -16.666
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q750",
+  "iso2": "BO",
+  "relief": {
+   "half": 801.16,
+   "layers": "high"
+  }
+ },
+ "BRA": {
+  "kind": "country",
+  "centre": [
+   -53.2161,
+   -10.6346
+  ],
+  "area": 8504689.55,
+  "main": 1,
+  "box": [
+   -2280.41,
+   -2552.09,
+   2301.65,
+   1757
+  ],
+  "full": [
+   -2280.41,
+   -2552.09,
+   2647.75,
+   1757
+  ],
+  "bevel": 14,
+  "bytes": 37957,
+  "tris": 12573,
+  "name": "Brazil",
+  "label": [
+   -49.559,
+   -12.099
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q155",
+  "iso2": "BR",
+  "relief": {
+   "half": 2628.65,
+   "layers": "high"
+  }
+ },
+ "BRB": {
+  "kind": "country",
+  "centre": [
+   -59.5612,
+   13.181
+  ],
+  "area": 445.91,
+  "main": 1,
+  "box": [
+   -10.06,
+   -14.44,
+   14.54,
+   18.18
+  ],
+  "full": [
+   -10.06,
+   -14.44,
+   14.54,
+   18.18
+  ],
+  "bevel": 0.1794,
+  "bytes": 1034,
+  "tris": 164,
+  "name": "Barbados",
+  "label": [
+   -59.569,
+   13.164
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q244",
+  "iso2": "BB",
+  "relief": {
+   "half": 18.73,
+   "layers": "low"
+  }
+ },
+ "BRN": {
+  "kind": "country",
+  "centre": [
+   114.7272,
+   4.5165
+  ],
+  "area": 5741.87,
+  "main": 1,
+  "box": [
+   -80.73,
+   -55.58,
+   70.25,
+   60.13
+  ],
+  "full": [
+   -80.73,
+   -55.58,
+   70.25,
+   60.13
+  ],
+  "bevel": 0.8304,
+  "bytes": 3455,
+  "tris": 742,
+  "name": "Brunei",
+  "label": [
+   114.552,
+   4.448
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q921",
+  "iso2": "BN",
+  "relief": {
+   "half": 83.15,
+   "layers": "mid"
+  }
+ },
+ "BTN": {
+  "kind": "country",
+  "centre": [
+   90.407,
+   27.4225
+  ],
+  "area": 40487.57,
+  "main": 1,
+  "box": [
+   -165.91,
+   -80.62,
+   166.22,
+   104.08
+  ],
+  "full": [
+   -165.91,
+   -80.62,
+   166.22,
+   104.08
+  ],
+  "bevel": 1.8267,
+  "bytes": 6075,
+  "tris": 1471,
+  "name": "Bhutan",
+  "label": [
+   90.04,
+   27.537
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q917",
+  "iso2": "BT",
+  "relief": {
+   "half": 171.21,
+   "layers": "high"
+  }
+ },
+ "BWA": {
+  "kind": "country",
+  "centre": [
+   23.8091,
+   -22.1669
+  ],
+  "area": 580514.74,
+  "main": 1,
+  "box": [
+   -394.84,
+   -528.57,
+   570.19,
+   486.88
+  ],
+  "full": [
+   -394.84,
+   -528.57,
+   570.19,
+   486.88
+  ],
+  "bevel": 5.585,
+  "bytes": 11431,
+  "tris": 3264,
+  "name": "Botswana",
+  "label": [
+   24.179,
+   -22.103
+  ],
+  "continent": "Africa",
+  "un": "Southern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q963",
+  "iso2": "BW",
+  "relief": {
+   "half": 587.3,
+   "layers": "high"
+  }
+ },
+ "CAF": {
+  "kind": "country",
+  "centre": [
+   20.4583,
+   6.5702
+  ],
+  "area": 620644.22,
+  "main": 1,
+  "box": [
+   -671,
+   -480.1,
+   773.01,
+   493.07
+  ],
+  "full": [
+   -671,
+   -480.1,
+   773.01,
+   493.07
+  ],
+  "bevel": 7.9421,
+  "bytes": 16620,
+  "tris": 4909,
+  "name": "Central African Republic",
+  "label": [
+   20.907,
+   6.99
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q929",
+  "iso2": "CF",
+  "relief": {
+   "half": 796.2,
+   "layers": "mid"
+  }
+ },
+ "CAN": {
+  "kind": "country",
+  "centre": [
+   -96.5027,
+   60.4274
+  ],
+  "area": 9894498.61,
+  "main": 1,
+  "box": [
+   -2289.14,
+   -1960.2,
+   3101.68,
+   2595.76
+  ],
+  "full": [
+   -2289.14,
+   -1960.2,
+   3101.68,
+   2595.76
+  ],
+  "bevel": 14,
+  "bytes": 84315,
+  "tris": 28346,
+  "name": "Canada",
+  "label": [
+   -101.911,
+   60.324
+  ],
+  "continent": "North America",
+  "un": "Northern America",
+  "type": "Sovereign country",
+  "wikidata": "Q16",
+  "iso2": "CA",
+  "relief": {
+   "half": 3194.73,
+   "layers": "high"
+  }
+ },
+ "CARS": {
+  "kind": "ocean",
+  "centre": [
+   -74.2918,
+   15.4334
+  ],
+  "area": 2838896.09,
+  "main": 1,
+  "box": [
+   -1481.48,
+   -769.18,
+   1630.18,
+   825.26
+  ],
+  "full": [
+   -1481.48,
+   -769.18,
+   1630.18,
+   825.26
+  ],
+  "bevel": 14,
+  "bytes": 15736,
+  "tris": 4180,
+  "relief": {
+   "half": 1679.09,
+   "layers": "sea"
+  }
+ },
+ "CHE": {
+  "kind": "country",
+  "centre": [
+   8.2129,
+   46.7999
+  ],
+  "area": 41326.33,
+  "main": 1,
+  "box": [
+   -173.76,
+   -108.58,
+   172.17,
+   111.39
+  ],
+  "full": [
+   -173.76,
+   -108.58,
+   172.17,
+   111.39
+  ],
+  "bevel": 1.9026,
+  "bytes": 11713,
+  "tris": 3098,
+  "name": "Switzerland",
+  "label": [
+   7.464,
+   46.719
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q39",
+  "iso2": "CH",
+  "relief": {
+   "half": 178.97,
+   "layers": "high"
+  }
+ },
+ "CHL": {
+  "kind": "country",
+  "centre": [
+   -71.0319,
+   -36.0867
+  ],
+  "area": 736362.02,
+  "main": 0.9996,
+  "box": [
+   -358.21,
+   -2199.42,
+   413.81,
+   2055.84
+  ],
+  "full": [
+   -3680.01,
+   -2199.42,
+   413.81,
+   2055.84
+  ],
+  "bevel": 14,
+  "bytes": 47353,
+  "tris": 17147,
+  "name": "Chile",
+  "label": [
+   -72.319,
+   -38.152
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q298",
+  "iso2": "CL",
+  "relief": {
+   "half": 2265.4,
+   "layers": "high"
+  }
+ },
+ "CHN": {
+  "kind": "country",
+  "centre": [
+   103.3948,
+   36.702
+  ],
+  "area": 9373426.94,
+  "main": 1,
+  "box": [
+   -2515.21,
+   -2032.86,
+   2288.62,
+   2024.26
+  ],
+  "full": [
+   -2515.21,
+   -2032.86,
+   2288.62,
+   2024.26
+  ],
+  "bevel": 14,
+  "bytes": 43052,
+  "tris": 14438,
+  "name": "People's Republic of China",
+  "label": [
+   106.337,
+   32.498
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Country",
+  "wikidata": "Q148",
+  "iso2": "CN",
+  "relief": {
+   "half": 2590.67,
+   "layers": "high"
+  }
+ },
+ "CIV": {
+  "kind": "country",
+  "centre": [
+   -5.5689,
+   7.6254
+  ],
+  "area": 322038.24,
+  "main": 1,
+  "box": [
+   -336.93,
+   -364.41,
+   337.01,
+   344.85
+  ],
+  "full": [
+   -336.93,
+   -364.41,
+   337.01,
+   344.85
+  ],
+  "bevel": 3.9009,
+  "bytes": 19041,
+  "tris": 5676,
+  "name": "Ivory Coast",
+  "label": [
+   -5.569,
+   7.491
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1008",
+  "iso2": "CI",
+  "relief": {
+   "half": 375.34,
+   "layers": "mid"
+  }
+ },
+ "CMR": {
+  "kind": "country",
+  "centre": [
+   12.7314,
+   5.6835
+  ],
+  "area": 466331.67,
+  "main": 1,
+  "box": [
+   -468.38,
+   -447.02,
+   386.38,
+   822.37
+  ],
+  "full": [
+   -468.38,
+   -447.02,
+   386.38,
+   822.37
+  ],
+  "bevel": 6.9816,
+  "bytes": 14986,
+  "tris": 4426,
+  "name": "Cameroon",
+  "label": [
+   12.473,
+   4.585
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1009",
+  "iso2": "CM",
+  "relief": {
+   "half": 847.04,
+   "layers": "mid"
+  }
+ },
+ "COD": {
+  "kind": "country",
+  "centre": [
+   23.6389,
+   -2.8682
+  ],
+  "area": 2335421.85,
+  "main": 1,
+  "box": [
+   -1262.63,
+   -1179.32,
+   849.29,
+   915.8
+  ],
+  "full": [
+   -1262.63,
+   -1179.32,
+   849.29,
+   915.8
+  ],
+  "bevel": 11.6155,
+  "bytes": 20682,
+  "tris": 6606,
+  "name": "Democratic Republic of the Congo",
+  "label": [
+   23.459,
+   -1.858
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q974",
+  "iso2": "CD",
+  "relief": {
+   "half": 1300.51,
+   "layers": "high"
+  }
+ },
+ "COG": {
+  "kind": "country",
+  "centre": [
+   15.2198,
+   -0.838
+  ],
+  "area": 346428.68,
+  "main": 1,
+  "box": [
+   -455.53,
+   -465.2,
+   380.14,
+   505.42
+  ],
+  "full": [
+   -455.53,
+   -465.2,
+   380.14,
+   505.42
+  ],
+  "bevel": 5.3384,
+  "bytes": 16336,
+  "tris": 4701,
+  "name": "Republic of the Congo",
+  "label": [
+   15.901,
+   0.142
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q971",
+  "iso2": "CG",
+  "relief": {
+   "half": 520.58,
+   "layers": "mid"
+  }
+ },
+ "COK": {
+  "kind": "country",
+  "centre": [
+   -158.6266,
+   -20.2831
+  ],
+  "area": 218.55,
+  "main": 1,
+  "box": [
+   -127.41,
+   -186.51,
+   136.22,
+   1261.7
+  ],
+  "full": [
+   -127.41,
+   -186.51,
+   136.22,
+   1261.7
+  ],
+  "bevel": 7.9651,
+  "bytes": 12490,
+  "tris": 4858,
+  "name": "Cook Islands",
+  "label": [
+   -159.786,
+   -21.216
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Dependency",
+  "wikidata": "Q26988",
+  "iso2": "CK",
+  "relief": {
+   "half": 1299.55,
+   "layers": "mid"
+  }
+ },
+ "COL": {
+  "kind": "country",
+  "centre": [
+   -73.0794,
+   3.899
+  ],
+  "area": 1140094.9,
+  "main": 1,
+  "box": [
+   -946.1,
+   -903.55,
+   689.59,
+   952.18
+  ],
+  "full": [
+   -946.1,
+   -903.55,
+   689.59,
+   1331.89
+  ],
+  "bevel": 10.2066,
+  "bytes": 22607,
+  "tris": 7116,
+  "name": "Colombia",
+  "label": [
+   -73.174,
+   3.373
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q739",
+  "iso2": "CO",
+  "relief": {
+   "half": 980.75,
+   "layers": "high"
+  }
+ },
+ "COM": {
+  "kind": "country",
+  "centre": [
+   43.6793,
+   -11.8843
+  ],
+  "area": 1678.79,
+  "main": 1,
+  "box": [
+   -50.74,
+   -55.29,
+   92.35,
+   58.13
+  ],
+  "full": [
+   -50.74,
+   -55.29,
+   92.35,
+   58.13
+  ],
+  "bevel": 0.787,
+  "bytes": 2818,
+  "tris": 608,
+  "name": "Comoros",
+  "label": [
+   43.318,
+   -11.728
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q970",
+  "iso2": "KM",
+  "relief": {
+   "half": 95.12,
+   "layers": "high"
+  }
+ },
+ "CPV": {
+  "kind": "country",
+  "centre": [
+   -23.9726,
+   15.9432
+  ],
+  "area": 3940.34,
+  "main": 1,
+  "box": [
+   -147.54,
+   -126.54,
+   139.53,
+   139.7
+  ],
+  "full": [
+   -147.54,
+   -126.54,
+   139.53,
+   139.7
+  ],
+  "bevel": 1.5789,
+  "bytes": 7207,
+  "tris": 1829,
+  "name": "Cape Verde",
+  "label": [
+   -23.639,
+   15.075
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1011",
+  "iso2": "CV",
+  "relief": {
+   "half": 151.97,
+   "layers": "high"
+  }
+ },
+ "CRI": {
+  "kind": "country",
+  "centre": [
+   -84.1914,
+   9.9732
+  ],
+  "area": 51360.16,
+  "main": 1,
+  "box": [
+   -324.09,
+   -494.32,
+   178.58,
+   137.85
+  ],
+  "full": [
+   -324.09,
+   -494.32,
+   178.58,
+   137.85
+  ],
+  "bevel": 3.477,
+  "bytes": 10665,
+  "tris": 2940,
+  "name": "Costa Rica",
+  "label": [
+   -84.078,
+   10.065
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q800",
+  "iso2": "CR",
+  "relief": {
+   "half": 509.15,
+   "layers": "high"
+  }
+ },
+ "CUB": {
+  "kind": "country",
+  "centre": [
+   -79.0041,
+   21.6393
+  ],
+  "area": 110287.45,
+  "main": 1,
+  "box": [
+   -613.12,
+   -200.85,
+   508.15,
+   182.05
+  ],
+  "full": [
+   -613.12,
+   -200.85,
+   508.15,
+   182.05
+  ],
+  "bevel": 6.167,
+  "bytes": 23900,
+  "tris": 7363,
+  "name": "Cuba",
+  "label": [
+   -77.976,
+   21.334
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereignty",
+  "wikidata": "Q241",
+  "iso2": "CU",
+  "relief": {
+   "half": 631.51,
+   "layers": "mid"
+  }
+ },
+ "CUW": {
+  "kind": "country",
+  "centre": [
+   -68.9712,
+   12.1938
+  ],
+  "area": 465.05,
+  "main": 1,
+  "box": [
+   -21.78,
+   -16.95,
+   25.17,
+   21.99
+  ],
+  "full": [
+   -21.78,
+   -16.95,
+   25.17,
+   21.99
+  ],
+  "bevel": 0.2582,
+  "bytes": 1266,
+  "tris": 213,
+  "name": "Curaçao",
+  "label": [
+   -68.921,
+   12.145
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Country",
+  "wikidata": "Q25279",
+  "iso2": "CW",
+  "relief": {
+   "half": 25.93,
+   "layers": "low"
+  }
+ },
+ "CYM": {
+  "kind": "country",
+  "centre": [
+   -80.9044,
+   19.417
+  ],
+  "area": 263.27,
+  "main": 1,
+  "box": [
+   -54.08,
+   -17.08,
+   123.64,
+   38.21
+  ],
+  "full": [
+   -54.08,
+   -17.08,
+   123.64,
+   38.21
+  ],
+  "bevel": 0.9775,
+  "bytes": 7520,
+  "tris": 2122,
+  "name": "Cayman Islands",
+  "label": [
+   -81.241,
+   19.32
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q5785",
+  "iso2": "KY",
+  "relief": {
+   "half": 127.35,
+   "layers": "low"
+  }
+ },
+ "CYP": {
+  "kind": "country",
+  "centre": [
+   33.2267,
+   35.0504
+  ],
+  "area": 9282.16,
+  "main": 1,
+  "box": [
+   -86.9,
+   -53.57,
+   123.35,
+   72.18
+  ],
+  "full": [
+   -86.9,
+   -53.57,
+   123.35,
+   72.18
+  ],
+  "bevel": 1.1564,
+  "bytes": 4022,
+  "tris": 895,
+  "name": "Cyprus",
+  "label": [
+   33.084,
+   34.913
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q229",
+  "iso2": "CY",
+  "relief": {
+   "half": 127.05,
+   "layers": "mid"
+  }
+ },
+ "CZE": {
+  "kind": "country",
+  "centre": [
+   15.3211,
+   49.737
+  ],
+  "area": 78497.11,
+  "main": 1,
+  "box": [
+   -230.44,
+   -130.61,
+   253.68,
+   145.35
+  ],
+  "full": [
+   -230.44,
+   -130.61,
+   253.68,
+   145.35
+  ],
+  "bevel": 2.6627,
+  "bytes": 12704,
+  "tris": 3502,
+  "name": "Czech Republic",
+  "label": [
+   15.378,
+   49.882
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q213",
+  "iso2": "CZ",
+  "relief": {
+   "half": 261.29,
+   "layers": "mid"
+  }
+ },
+ "DEU": {
+  "kind": "country",
+  "centre": [
+   10.3607,
+   51.05
+  ],
+  "area": 356379.02,
+  "main": 1,
+  "box": [
+   -314.96,
+   -420.1,
+   324.27,
+   448.05
+  ],
+  "full": [
+   -314.96,
+   -420.1,
+   324.27,
+   448.05
+  ],
+  "bevel": 4.7748,
+  "bytes": 27667,
+  "tris": 8725,
+  "name": "Germany",
+  "label": [
+   9.678,
+   50.962
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q183",
+  "iso2": "DE",
+  "relief": {
+   "half": 461.49,
+   "layers": "high"
+  }
+ },
+ "DJI": {
+  "kind": "country",
+  "centre": [
+   42.5658,
+   11.7497
+  ],
+  "area": 21933.47,
+  "main": 1,
+  "box": [
+   -88.98,
+   -91.1,
+   92.73,
+   106.6
+  ],
+  "full": [
+   -88.98,
+   -91.1,
+   92.73,
+   106.6
+  ],
+  "bevel": 1.0873,
+  "bytes": 4387,
+  "tris": 996,
+  "name": "Djibouti",
+  "label": [
+   42.499,
+   11.976
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q977",
+  "iso2": "DJ",
+  "relief": {
+   "half": 109.8,
+   "layers": "mid"
+  }
+ },
+ "DMA": {
+  "kind": "country",
+  "centre": [
+   -61.3569,
+   15.4364
+  ],
+  "area": 732.89,
+  "main": 1,
+  "box": [
+   -14.14,
+   -26.08,
+   11.54,
+   21.96
+  ],
+  "full": [
+   -14.14,
+   -26.08,
+   11.54,
+   21.96
+  ],
+  "bevel": 0.2642,
+  "bytes": 1911,
+  "tris": 361,
+  "name": "Dominica",
+  "label": [
+   -61.345,
+   15.459
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q784",
+  "iso2": "DM",
+  "relief": {
+   "half": 26.86,
+   "layers": "mid"
+  }
+ },
+ "DNK": {
+  "kind": "country",
+  "centre": [
+   10.066,
+   55.959
+  ],
+  "area": 42494.84,
+  "main": 1,
+  "box": [
+   -123.98,
+   -152.95,
+   323.02,
+   199.4
+  ],
+  "full": [
+   -123.98,
+   -152.95,
+   323.02,
+   199.4
+  ],
+  "bevel": 2.4585,
+  "bytes": 26216,
+  "tris": 8071,
+  "name": "Denmark",
+  "label": [
+   9.018,
+   55.967
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Country",
+  "wikidata": "Q35",
+  "iso2": "DK",
+  "relief": {
+   "half": 332.71,
+   "layers": "mid"
+  }
+ },
+ "DOM": {
+  "kind": "country",
+  "centre": [
+   -70.4961,
+   18.8972
+  ],
+  "area": 48588.96,
+  "main": 1,
+  "box": [
+   -159.52,
+   -149.98,
+   228.39,
+   115.78
+  ],
+  "full": [
+   -159.52,
+   -149.98,
+   228.39,
+   115.78
+  ],
+  "bevel": 2.1335,
+  "bytes": 9653,
+  "tris": 2499,
+  "name": "Dominican Republic",
+  "label": [
+   -70.654,
+   19.104
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q786",
+  "iso2": "DO",
+  "relief": {
+   "half": 235.24,
+   "layers": "high"
+  }
+ },
+ "DZA": {
+  "kind": "country",
+  "centre": [
+   2.6657,
+   28.0446
+  ],
+  "area": 2312300.62,
+  "main": 1,
+  "box": [
+   -1118.46,
+   -1007.2,
+   947.64,
+   1012.88
+  ],
+  "full": [
+   -1118.46,
+   -1007.2,
+   947.64,
+   1012.88
+  ],
+  "bevel": 11.3635,
+  "bytes": 11228,
+  "tris": 3472,
+  "name": "Algeria",
+  "label": [
+   2.808,
+   27.397
+  ],
+  "continent": "Africa",
+  "un": "Northern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q262",
+  "iso2": "DZ",
+  "relief": {
+   "half": 1152.01,
+   "layers": "high"
+  }
+ },
+ "ECU": {
+  "kind": "country",
+  "centre": [
+   -78.3941,
+   -1.4528
+  ],
+  "area": 256155.24,
+  "main": 0.9698,
+  "box": [
+   -290.98,
+   -395.65,
+   352.05,
+   321
+  ],
+  "full": [
+   -1510.55,
+   -395.65,
+   352.05,
+   344.47
+  ],
+  "bevel": 3.9416,
+  "bytes": 17993,
+  "tris": 5657,
+  "name": "Ecuador",
+  "label": [
+   -78.188,
+   -1.259
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q736",
+  "iso2": "EC",
+  "relief": {
+   "half": 407.52,
+   "layers": "high"
+  }
+ },
+ "EGY": {
+  "kind": "country",
+  "centre": [
+   29.8777,
+   26.4568
+  ],
+  "area": 1002868.91,
+  "main": 1,
+  "box": [
+   -504.99,
+   -496.06,
+   723.6,
+   586.59
+  ],
+  "full": [
+   -504.99,
+   -496.06,
+   723.6,
+   586.59
+  ],
+  "bevel": 6.7573,
+  "bytes": 15941,
+  "tris": 4922,
+  "name": "Egypt",
+  "label": [
+   29.446,
+   26.186
+  ],
+  "continent": "Africa",
+  "un": "Northern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q79",
+  "iso2": "EG",
+  "relief": {
+   "half": 745.31,
+   "layers": "mid"
+  }
+ },
+ "ERI": {
+  "kind": "country",
+  "centre": [
+   38.8642,
+   15.3567
+  ],
+  "area": 122971.96,
+  "main": 1,
+  "box": [
+   -261.97,
+   -329.69,
+   462.04,
+   294.45
+  ],
+  "full": [
+   -261.97,
+   -329.69,
+   462.04,
+   294.45
+  ],
+  "bevel": 3.982,
+  "bytes": 12757,
+  "tris": 3543,
+  "name": "Eritrea",
+  "label": [
+   38.286,
+   15.787
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q986",
+  "iso2": "ER",
+  "relief": {
+   "half": 475.9,
+   "layers": "high"
+  }
+ },
+ "ESH": {
+  "kind": "country",
+  "centre": [
+   -13.19,
+   24.6414
+  ],
+  "area": 268919.55,
+  "main": 1,
+  "box": [
+   -406.85,
+   -425.29,
+   450.46,
+   343.27
+  ],
+  "full": [
+   -406.85,
+   -425.29,
+   450.46,
+   343.27
+  ],
+  "bevel": 4.7152,
+  "bytes": 5356,
+  "tris": 1373,
+  "name": "Western Sahara",
+  "label": [
+   -12.63,
+   23.968
+  ],
+  "continent": "Africa",
+  "un": "Northern Africa",
+  "type": "Indeterminate",
+  "wikidata": "Q6250",
+  "iso2": "EH",
+  "relief": {
+   "half": 463.97,
+   "layers": "mid"
+  }
+ },
+ "ESP": {
+  "kind": "country",
+  "centre": [
+   -3.5056,
+   40.3549
+  ],
+  "area": 506327.33,
+  "main": 0.9853,
+  "box": [
+   -470.81,
+   -575.85,
+   668.18,
+   390.36
+  ],
+  "full": [
+   -1443.71,
+   -1324.27,
+   668.18,
+   390.36
+  ],
+  "bevel": 6.2644,
+  "bytes": 24688,
+  "tris": 8260,
+  "name": "Spain",
+  "label": [
+   -3.465,
+   40.091
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q29",
+  "iso2": "ES",
+  "relief": {
+   "half": 688.23,
+   "layers": "high"
+  }
+ },
+ "EST": {
+  "kind": "country",
+  "centre": [
+   25.5384,
+   58.672
+  ],
+  "area": 45576.35,
+  "main": 1,
+  "box": [
+   -215.8,
+   -128.15,
+   149.96,
+   111.08
+  ],
+  "full": [
+   -215.8,
+   -128.15,
+   149.96,
+   111.08
+  ],
+  "bevel": 2.0117,
+  "bytes": 15148,
+  "tris": 4177,
+  "name": "Estonia",
+  "label": [
+   25.867,
+   58.725
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q191",
+  "iso2": "EE",
+  "relief": {
+   "half": 222.27,
+   "layers": "low"
+  }
+ },
+ "ETH": {
+  "kind": "country",
+  "centre": [
+   39.6098,
+   8.6146
+  ],
+  "area": 1132066.86,
+  "main": 1,
+  "box": [
+   -728.68,
+   -579.26,
+   920.73,
+   696.78
+  ],
+  "full": [
+   -728.68,
+   -579.26,
+   920.73,
+   696.78
+  ],
+  "bevel": 9.0717,
+  "bytes": 10745,
+  "tris": 3169,
+  "name": "Ethiopia",
+  "label": [
+   39.089,
+   8.033
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q115",
+  "iso2": "ET",
+  "relief": {
+   "half": 948.35,
+   "layers": "high"
+  }
+ },
+ "EUR": {
+  "kind": "continent",
+  "centre": [
+   25.0628,
+   55.1254
+  ],
+  "area": 9842718.72,
+  "main": 1,
+  "box": [
+   -4363.23,
+   -2233.78,
+   2247.5,
+   3112.48
+  ],
+  "full": [
+   -4363.23,
+   -2233.78,
+   2247.5,
+   3112.48
+  ],
+  "bevel": 14,
+  "bytes": 82088,
+  "tris": 29207,
+  "relief": {
+   "half": 4494.13,
+   "layers": "high"
+  }
+ },
+ "EUU": {
+  "kind": "continent",
+  "centre": [
+   11.5227,
+   50.1651
+  ],
+  "area": 4108720.06,
+  "main": 1,
+  "box": [
+   -3478.68,
+   -2032.66,
+   2065.8,
+   2276.16
+  ],
+  "full": [
+   -3478.68,
+   -2032.66,
+   2065.8,
+   2276.16
+  ],
+  "bevel": 14,
+  "bytes": 63591,
+  "tris": 21825,
+  "relief": {
+   "half": 3583.04,
+   "layers": "high"
+  }
+ },
+ "FIN": {
+  "kind": "country",
+  "centre": [
+   26.171,
+   64.2408
+  ],
+  "area": 331874.22,
+  "main": 1,
+  "box": [
+   -367.65,
+   -487.78,
+   273.08,
+   649.35
+  ],
+  "full": [
+   -367.65,
+   -487.78,
+   273.08,
+   649.35
+  ],
+  "bevel": 6.2542,
+  "bytes": 27748,
+  "tris": 8850,
+  "name": "Finland",
+  "label": [
+   27.276,
+   63.252
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Country",
+  "wikidata": "Q33",
+  "iso2": "FI",
+  "relief": {
+   "half": 668.83,
+   "layers": "mid"
+  }
+ },
+ "FJI": {
+  "kind": "country",
+  "centre": [
+   178.5261,
+   -17.4465
+  ],
+  "area": 18992.17,
+  "main": 1,
+  "box": [
+   -407,
+   -478.47,
+   342.15,
+   552.03
+  ],
+  "full": [
+   -407,
+   -478.47,
+   342.15,
+   552.03
+  ],
+  "bevel": 5.6678,
+  "bytes": 13696,
+  "tris": 3927,
+  "name": "Fiji",
+  "label": [
+   177.975,
+   -17.826
+  ],
+  "continent": "Oceania",
+  "un": "Melanesia",
+  "type": "Sovereign country",
+  "wikidata": "Q712",
+  "iso2": "FJ",
+  "relief": {
+   "half": 568.59,
+   "layers": "mid"
+  }
+ },
+ "FLK": {
+  "kind": "country",
+  "centre": [
+   -59.3736,
+   -51.7349
+  ],
+  "area": 11553.37,
+  "main": 1,
+  "box": [
+   -133.91,
+   -74.73,
+   113,
+   77.17
+  ],
+  "full": [
+   -133.91,
+   -74.73,
+   113,
+   77.17
+  ],
+  "bevel": 1.358,
+  "bytes": 20344,
+  "tris": 5694,
+  "name": "Falkland Islands",
+  "label": [
+   -58.739,
+   -51.609
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Disputed",
+  "wikidata": "Q9648",
+  "iso2": "FK",
+  "relief": {
+   "half": 137.93,
+   "layers": "low"
+  }
+ },
+ "FRA": {
+  "kind": "country",
+  "centre": [
+   2.5639,
+   46.5038
+  ],
+  "area": 635743.95,
+  "main": 0.8595,
+  "box": [
+   -566.52,
+   -548.28,
+   576.28,
+   509.56
+  ],
+  "full": [
+   -8784.86,
+   -5594.85,
+   6359.77,
+   3731.99
+  ],
+  "bevel": 6.2854,
+  "bytes": 31411,
+  "tris": 11974,
+  "name": "France",
+  "label": [
+   2.552,
+   46.696
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Country",
+  "wikidata": "Q142",
+  "iso2": "FR",
+  "relief": {
+   "half": 593.57,
+   "layers": "high"
+  }
+ },
+ "FRO": {
+  "kind": "country",
+  "centre": [
+   -6.8704,
+   62.0723
+  ],
+  "area": 1320.59,
+  "main": 1,
+  "box": [
+   -40.25,
+   -75.4,
+   30.73,
+   36.35
+  ],
+  "full": [
+   -40.25,
+   -75.4,
+   30.73,
+   36.35
+  ],
+  "bevel": 0.6147,
+  "bytes": 9030,
+  "tris": 2253,
+  "name": "Faroe Islands",
+  "label": [
+   -7.058,
+   62.186
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Dependency",
+  "wikidata": "Q4628",
+  "iso2": "FO",
+  "relief": {
+   "half": 77.66,
+   "layers": "mid"
+  }
+ },
+ "FSM": {
+  "kind": "country",
+  "centre": [
+   155.3121,
+   7.0308
+  ],
+  "area": 636.58,
+  "main": 1,
+  "box": [
+   -1884.81,
+   -679.35,
+   855.74,
+   333.32
+  ],
+  "full": [
+   -1884.81,
+   -679.35,
+   855.74,
+   333.32
+  ],
+  "bevel": 14,
+  "bytes": 3119,
+  "tris": 841,
+  "name": "Federated States of Micronesia",
+  "label": [
+   158.234,
+   6.888
+  ],
+  "continent": "Oceania",
+  "un": "Micronesia",
+  "type": "Sovereign country",
+  "wikidata": "Q702",
+  "iso2": "FM",
+  "relief": {
+   "half": 1941.35,
+   "layers": "high"
+  }
+ },
+ "GAB": {
+  "kind": "country",
+  "centre": [
+   11.7897,
+   -0.5915
+  ],
+  "area": 261133.35,
+  "main": 1,
+  "box": [
+   -343.99,
+   -371.94,
+   301.21,
+   323.99
+  ],
+  "full": [
+   -343.99,
+   -371.94,
+   301.21,
+   323.99
+  ],
+  "bevel": 3.8276,
+  "bytes": 18497,
+  "tris": 5435,
+  "name": "Gabon",
+  "label": [
+   11.836,
+   -0.438
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1000",
+  "iso2": "GA",
+  "relief": {
+   "half": 383.1,
+   "layers": "mid"
+  }
+ },
+ "GBR": {
+  "kind": "country",
+  "centre": [
+   -2.7778,
+   54.0338
+  ],
+  "area": 242737.43,
+  "main": 1,
+  "box": [
+   -647.61,
+   -452.31,
+   307.82,
+   758.74
+  ],
+  "full": [
+   -647.61,
+   -452.31,
+   307.82,
+   758.74
+  ],
+  "bevel": 6.6608,
+  "bytes": 43969,
+  "tris": 15212,
+  "name": "United Kingdom",
+  "label": [
+   -2.116,
+   54.403
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Country",
+  "wikidata": "Q145",
+  "iso2": "GB",
+  "relief": {
+   "half": 781.5,
+   "layers": "mid"
+  }
+ },
+ "GEO": {
+  "kind": "country",
+  "centre": [
+   43.5241,
+   42.1732
+  ],
+  "area": 69462.12,
+  "main": 1,
+  "box": [
+   -285.81,
+   -121.29,
+   264.92,
+   161.33
+  ],
+  "full": [
+   -285.81,
+   -121.29,
+   264.92,
+   161.33
+  ],
+  "bevel": 3.029,
+  "bytes": 8591,
+  "tris": 2208,
+  "name": "Georgia",
+  "label": [
+   43.736,
+   41.87
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q230",
+  "iso2": "GE",
+  "relief": {
+   "half": 294.38,
+   "layers": "high"
+  }
+ },
+ "GGY": {
+  "kind": "country",
+  "centre": [
+   -2.5308,
+   49.4843
+  ],
+  "area": 73.74,
+  "main": 1,
+  "box": [
+   -10.32,
+   -8.08,
+   25.91,
+   27.53
+  ],
+  "full": [
+   -10.32,
+   -8.08,
+   25.91,
+   27.53
+  ],
+  "bevel": 0.1993,
+  "bytes": 1479,
+  "tris": 263,
+  "name": "Guernsey",
+  "label": [
+   -2.562,
+   49.464
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Country",
+  "wikidata": "Q25230",
+  "iso2": "GG",
+  "relief": {
+   "half": 28.36,
+   "layers": "low"
+  }
+ },
+ "GHA": {
+  "kind": "country",
+  "centre": [
+   -1.2168,
+   7.9482
+  ],
+  "area": 239676.16,
+  "main": 1,
+  "box": [
+   -225.96,
+   -356.92,
+   265.87,
+   357.54
+  ],
+  "full": [
+   -225.96,
+   -356.92,
+   265.87,
+   357.54
+  ],
+  "bevel": 3.9295,
+  "bytes": 11531,
+  "tris": 3151,
+  "name": "Ghana",
+  "label": [
+   -1.037,
+   7.718
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q117",
+  "iso2": "GH",
+  "relief": {
+   "half": 368.27,
+   "layers": "mid"
+  }
+ },
+ "GIB": {
+  "kind": "country",
+  "centre": [
+   -5.3486,
+   36.1353
+  ],
+  "area": 6.29,
+  "main": 1,
+  "box": [
+   -1.56,
+   -2.94,
+   0.97,
+   2.08
+  ],
+  "full": [
+   -1.56,
+   -2.94,
+   0.97,
+   2.08
+  ],
+  "bevel": 0.0276,
+  "bytes": 4770,
+  "tris": 1080,
+  "name": "Gibraltar",
+  "label": [
+   -5.347,
+   36.129
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Disputed",
+  "wikidata": "Q1410",
+  "iso2": "GI",
+  "relief": {
+   "half": 3.03,
+   "layers": "low"
+  }
+ },
+ "GIN": {
+  "kind": "country",
+  "centre": [
+   -10.9367,
+   10.4357
+  ],
+  "area": 245289.96,
+  "main": 1,
+  "box": [
+   -452.45,
+   -360.31,
+   360.2,
+   250.21
+  ],
+  "full": [
+   -452.45,
+   -360.31,
+   360.2,
+   250.21
+  ],
+  "bevel": 4.4696,
+  "bytes": 18579,
+  "tris": 5562,
+  "name": "Guinea",
+  "label": [
+   -10.016,
+   10.619
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1006",
+  "iso2": "GN",
+  "relief": {
+   "half": 466.02,
+   "layers": "mid"
+  }
+ },
+ "GMB": {
+  "kind": "country",
+  "centre": [
+   -15.3979,
+   13.451
+  ],
+  "area": 10540.4,
+  "main": 1,
+  "box": [
+   -154.91,
+   -42.52,
+   170.79,
+   41.04
+  ],
+  "full": [
+   -154.91,
+   -42.52,
+   170.79,
+   41.04
+  ],
+  "bevel": 1.7914,
+  "bytes": 7045,
+  "tris": 1737,
+  "name": "The Gambia",
+  "label": [
+   -14.998,
+   13.642
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1005",
+  "iso2": "GM",
+  "relief": {
+   "half": 175.91,
+   "layers": "low"
+  }
+ },
+ "GNB": {
+  "kind": "country",
+  "centre": [
+   -14.9778,
+   12.0272
+  ],
+  "area": 32957.85,
+  "main": 1,
+  "box": [
+   -190.16,
+   -122.26,
+   143.01,
+   72.53
+  ],
+  "full": [
+   -190.16,
+   -122.26,
+   143.01,
+   72.53
+  ],
+  "bevel": 1.8324,
+  "bytes": 18230,
+  "tris": 5211,
+  "name": "Guinea-Bissau",
+  "label": [
+   -14.524,
+   12.164
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1007",
+  "iso2": "GW",
+  "relief": {
+   "half": 195.86,
+   "layers": "mid"
+  }
+ },
+ "GNQ": {
+  "kind": "country",
+  "centre": [
+   10.3332,
+   1.7068
+  ],
+  "area": 26791,
+  "main": 1,
+  "box": [
+   -524.86,
+   -353.49,
+   111.53,
+   229.76
+  ],
+  "full": [
+   -524.86,
+   -353.49,
+   111.53,
+   229.76
+  ],
+  "bevel": 3.5001,
+  "bytes": 3723,
+  "tris": 905,
+  "name": "Equatorial Guinea",
+  "label": [
+   8.99,
+   2.333
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q983",
+  "iso2": "GQ",
+  "relief": {
+   "half": 540.61,
+   "layers": "mid"
+  }
+ },
+ "GRC": {
+  "kind": "country",
+  "centre": [
+   22.9849,
+   39.0243
+  ],
+  "area": 131243.82,
+  "main": 1,
+  "box": [
+   -287.04,
+   -467.3,
+   469.94,
+   307.92
+  ],
+  "full": [
+   -287.04,
+   -467.3,
+   469.94,
+   307.92
+  ],
+  "bevel": 4.2637,
+  "bytes": 52991,
+  "tris": 18025,
+  "name": "Greece",
+  "label": [
+   21.726,
+   39.493
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q41",
+  "iso2": "GR",
+  "relief": {
+   "half": 484.04,
+   "layers": "high"
+  }
+ },
+ "GRD": {
+  "kind": "country",
+  "centre": [
+   -61.6567,
+   12.1533
+  ],
+  "area": 348.61,
+  "main": 1,
+  "box": [
+   -14.55,
+   -16.73,
+   25.52,
+   41.87
+  ],
+  "full": [
+   -14.55,
+   -16.73,
+   25.52,
+   41.87
+  ],
+  "bevel": 0.3223,
+  "bytes": 1611,
+  "tris": 302,
+  "name": "Grenada",
+  "label": [
+   -61.68,
+   12.113
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q769",
+  "iso2": "GD",
+  "relief": {
+   "half": 43.13,
+   "layers": "mid"
+  }
+ },
+ "GRL": {
+  "kind": "country",
+  "centre": [
+   -41.7798,
+   73.1255
+  ],
+  "area": 2137889.46,
+  "main": 1,
+  "box": [
+   -713.2,
+   -1477.14,
+   737.59,
+   1176.3
+  ],
+  "full": [
+   -713.2,
+   -1477.14,
+   737.59,
+   1176.3
+  ],
+  "bevel": 14,
+  "bytes": 70060,
+  "tris": 25319,
+  "name": "Greenland",
+  "label": [
+   -39.335,
+   74.319
+  ],
+  "continent": "North America",
+  "un": "Northern America",
+  "type": "Country",
+  "wikidata": "Q223",
+  "iso2": "GL",
+  "relief": {
+   "half": 1521.45,
+   "layers": "high"
+  }
+ },
+ "GTM": {
+  "kind": "country",
+  "centre": [
+   -90.3626,
+   15.692
+  ],
+  "area": 109192.33,
+  "main": 1,
+  "box": [
+   -202.73,
+   -217.99,
+   229.22,
+   236.35
+  ],
+  "full": [
+   -202.73,
+   -217.99,
+   229.22,
+   236.35
+  ],
+  "bevel": 2.4988,
+  "bytes": 7158,
+  "tris": 1805,
+  "name": "Guatemala",
+  "label": [
+   -90.497,
+   14.982
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q774",
+  "iso2": "GT",
+  "relief": {
+   "half": 243.44,
+   "layers": "high"
+  }
+ },
+ "GUM": {
+  "kind": "country",
+  "centre": [
+   144.7719,
+   13.4438
+  ],
+  "area": 566.32,
+  "main": 1,
+  "box": [
+   -15.97,
+   -22.54,
+   19.49,
+   23.39
+  ],
+  "full": [
+   -15.97,
+   -22.54,
+   19.49,
+   23.39
+  ],
+  "bevel": 0.2526,
+  "bytes": 1382,
+  "tris": 238,
+  "name": "Guam",
+  "label": [
+   144.704,
+   13.354
+  ],
+  "continent": "Oceania",
+  "un": "Micronesia",
+  "type": "Dependency",
+  "wikidata": "Q16635",
+  "iso2": "GU",
+  "relief": {
+   "half": 24.09,
+   "layers": "low"
+  }
+ },
+ "GUY": {
+  "kind": "country",
+  "centre": [
+   -58.978,
+   4.7893
+  ],
+  "area": 212139.36,
+  "main": 1,
+  "box": [
+   -267.49,
+   -400.62,
+   277.47,
+   419.09
+  ],
+  "full": [
+   -267.49,
+   -400.62,
+   277.47,
+   419.09
+  ],
+  "bevel": 4.5084,
+  "bytes": 14286,
+  "tris": 4016,
+  "name": "Guyana",
+  "label": [
+   -58.943,
+   5.124
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q734",
+  "iso2": "GY",
+  "relief": {
+   "half": 431.66,
+   "layers": "mid"
+  }
+ },
+ "HKG": {
+  "kind": "country",
+  "centre": [
+   114.1314,
+   22.3846
+  ],
+  "area": 1038.85,
+  "main": 1,
+  "box": [
+   -30.27,
+   -23.08,
+   27.74,
+   19.94
+  ],
+  "full": [
+   -30.27,
+   -23.08,
+   27.74,
+   19.94
+  ],
+  "bevel": 0.3191,
+  "bytes": 8108,
+  "tris": 1938,
+  "name": "Hong Kong",
+  "label": [
+   114.098,
+   22.449
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Country",
+  "wikidata": "Q8646",
+  "iso2": "HK",
+  "relief": {
+   "half": 31.18,
+   "layers": "mid"
+  }
+ },
+ "HND": {
+  "kind": "country",
+  "centre": [
+   -86.6276,
+   14.8232
+  ],
+  "area": 112641.79,
+  "main": 1,
+  "box": [
+   -294.6,
+   -204.93,
+   375.55,
+   290.36
+  ],
+  "full": [
+   -294.6,
+   -204.93,
+   375.55,
+   290.36
+  ],
+  "bevel": 3.6858,
+  "bytes": 14578,
+  "tris": 4101,
+  "name": "Honduras",
+  "label": [
+   -86.888,
+   14.795
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q783",
+  "iso2": "HN",
+  "relief": {
+   "half": 386.82,
+   "layers": "high"
+  }
+ },
+ "HRV": {
+  "kind": "country",
+  "centre": [
+   16.3925,
+   45.0626
+  ],
+  "area": 54899.58,
+  "main": 1,
+  "box": [
+   -225.27,
+   -292.01,
+   236.17,
+   165.05
+  ],
+  "full": [
+   -225.27,
+   -292.01,
+   236.17,
+   165.05
+  ],
+  "bevel": 2.5379,
+  "bytes": 26235,
+  "tris": 8048,
+  "name": "Croatia",
+  "label": [
+   16.372,
+   45.806
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q224",
+  "iso2": "HR",
+  "relief": {
+   "half": 300.77,
+   "layers": "high"
+  }
+ },
+ "HTI": {
+  "kind": "country",
+  "centre": [
+   -72.6923,
+   18.9379
+  ],
+  "area": 26974.21,
+  "main": 1,
+  "box": [
+   -189.54,
+   -101.04,
+   110.59,
+   128.09
+  ],
+  "full": [
+   -189.54,
+   -101.04,
+   110.59,
+   128.09
+  ],
+  "bevel": 1.6507,
+  "bytes": 11040,
+  "tris": 2845,
+  "name": "Haiti",
+  "label": [
+   -72.224,
+   19.264
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q790",
+  "iso2": "HT",
+  "relief": {
+   "half": 195.23,
+   "layers": "high"
+  }
+ },
+ "HUN": {
+  "kind": "country",
+  "centre": [
+   19.3805,
+   47.1664
+  ],
+  "area": 92946.83,
+  "main": 1,
+  "box": [
+   -249.78,
+   -157.97,
+   260.37,
+   157.08
+  ],
+  "full": [
+   -249.78,
+   -157.97,
+   260.37,
+   157.08
+  ],
+  "bevel": 2.8058,
+  "bytes": 11634,
+  "tris": 3199,
+  "name": "Hungary",
+  "label": [
+   19.448,
+   47.087
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q28",
+  "iso2": "HU",
+  "relief": {
+   "half": 268.18,
+   "layers": "mid"
+  }
+ },
+ "IDN": {
+  "kind": "country",
+  "centre": [
+   117.2415,
+   -2.2746
+  ],
+  "area": 1888145.22,
+  "main": 1,
+  "box": [
+   -2449.91,
+   -963.06,
+   2617.37,
+   907.62
+  ],
+  "full": [
+   -2449.91,
+   -963.06,
+   2617.37,
+   907.62
+  ],
+  "bevel": 14,
+  "bytes": 62393,
+  "tris": 21569,
+  "name": "Indonesia",
+  "label": [
+   101.893,
+   -0.954
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q252",
+  "iso2": "ID",
+  "relief": {
+   "half": 2695.89,
+   "layers": "mid"
+  }
+ },
+ "IMN": {
+  "kind": "country",
+  "centre": [
+   -4.534,
+   54.229
+  ],
+  "area": 572.33,
+  "main": 1,
+  "box": [
+   -16.72,
+   -19.12,
+   14.42,
+   21.15
+  ],
+  "full": [
+   -16.72,
+   -19.12,
+   14.42,
+   21.15
+  ],
+  "bevel": 0.2215,
+  "bytes": 1878,
+  "tris": 358,
+  "name": "Isle of Man",
+  "label": [
+   -4.53,
+   54.221
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Country",
+  "wikidata": "Q9676",
+  "iso2": "IM",
+  "relief": {
+   "half": 21.78,
+   "layers": "mid"
+  }
+ },
+ "IND": {
+  "kind": "country",
+  "centre": [
+   79.5302,
+   22.8117
+  ],
+  "area": 3160404.11,
+  "main": 0.9977,
+  "box": [
+   -1157.37,
+   -1632.72,
+   1741.61,
+   1426.89
+  ],
+  "full": [
+   -1157.37,
+   -1716.29,
+   1741.61,
+   1426.89
+  ],
+  "bevel": 14,
+  "bytes": 37094,
+  "tris": 12295,
+  "name": "India",
+  "label": [
+   79.358,
+   22.687
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q668",
+  "iso2": "IN",
+  "relief": {
+   "half": 1793.86,
+   "layers": "high"
+  }
+ },
+ "INDO": {
+  "kind": "ocean",
+  "centre": [
+   78.1221,
+   -35.521
+  ],
+  "area": 71966279.07,
+  "main": 1,
+  "box": [
+   -4998.66,
+   -5103.35,
+   5110.63,
+   6678.1
+  ],
+  "full": [
+   -4998.66,
+   -5103.35,
+   5110.63,
+   6678.1
+  ],
+  "bevel": 14,
+  "bytes": 30154,
+  "tris": 10500,
+  "relief": {
+   "half": 6878.44,
+   "layers": "sea"
+  }
+ },
+ "IRL": {
+  "kind": "country",
+  "centre": [
+   -8.1527,
+   53.1652
+  ],
+  "area": 69160.01,
+  "main": 1,
+  "box": [
+   -158.63,
+   -189.88,
+   144.61,
+   247.23
+  ],
+  "full": [
+   -158.63,
+   -189.88,
+   144.61,
+   247.23
+  ],
+  "bevel": 2.4041,
+  "bytes": 27821,
+  "tris": 8596,
+  "name": "Ireland",
+  "label": [
+   -7.799,
+   53.079
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q27",
+  "iso2": "IE",
+  "relief": {
+   "half": 254.65,
+   "layers": "low"
+  }
+ },
+ "IRN": {
+  "kind": "country",
+  "centre": [
+   54.4434,
+   32.5228
+  ],
+  "area": 1623488.34,
+  "main": 1,
+  "box": [
+   -897.22,
+   -807.49,
+   877.94,
+   846.42
+  ],
+  "full": [
+   -897.22,
+   -807.49,
+   877.94,
+   846.42
+  ],
+  "bevel": 9.7634,
+  "bytes": 21818,
+  "tris": 6857,
+  "name": "Iran",
+  "label": [
+   54.931,
+   32.166
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q794",
+  "iso2": "IR",
+  "relief": {
+   "half": 924.14,
+   "layers": "high"
+  }
+ },
+ "IRQ": {
+  "kind": "country",
+  "centre": [
+   43.7751,
+   33.0097
+  ],
+  "area": 437585.15,
+  "main": 1,
+  "box": [
+   -464.09,
+   -435.75,
+   460.87,
+   485.76
+  ],
+  "full": [
+   -464.09,
+   -435.75,
+   460.87,
+   485.76
+  ],
+  "bevel": 5.0873,
+  "bytes": 9877,
+  "tris": 2745,
+  "name": "Iraq",
+  "label": [
+   43.262,
+   33.094
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q796",
+  "iso2": "IQ",
+  "relief": {
+   "half": 500.33,
+   "layers": "high"
+  }
+ },
+ "ISL": {
+  "kind": "country",
+  "centre": [
+   -18.6017,
+   65.0005
+  ],
+  "area": 101722.41,
+  "main": 1,
+  "box": [
+   -273.32,
+   -178.32,
+   238.6,
+   173.99
+  ],
+  "full": [
+   -273.32,
+   -178.32,
+   238.6,
+   173.99
+  ],
+  "bevel": 2.8156,
+  "bytes": 33858,
+  "tris": 10634,
+  "name": "Iceland",
+  "label": [
+   -18.674,
+   64.779
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q189",
+  "iso2": "IS",
+  "relief": {
+   "half": 281.52,
+   "layers": "high"
+  }
+ },
+ "ISR": {
+  "kind": "country",
+  "centre": [
+   34.9508,
+   31.3469
+  ],
+  "area": 20907.04,
+  "main": 1,
+  "box": [
+   -66.81,
+   -206.5,
+   67.16,
+   215.34
+  ],
+  "full": [
+   -66.81,
+   -206.5,
+   67.16,
+   215.34
+  ],
+  "bevel": 2.3201,
+  "bytes": 6953,
+  "tris": 1768,
+  "name": "Israel",
+  "label": [
+   34.848,
+   30.911
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Disputed",
+  "wikidata": "Q801",
+  "iso2": "IL",
+  "relief": {
+   "half": 221.8,
+   "layers": "mid"
+  }
+ },
+ "ITA": {
+  "kind": "country",
+  "centre": [
+   12.203,
+   42.7052
+  ],
+  "area": 300678.62,
+  "main": 1,
+  "box": [
+   -439.2,
+   -801.77,
+   536.47,
+   486.91
+  ],
+  "full": [
+   -439.2,
+   -801.77,
+   536.47,
+   486.91
+  ],
+  "bevel": 7.0877,
+  "bytes": 26962,
+  "tris": 8544,
+  "name": "Italy",
+  "label": [
+   11.077,
+   44.732
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q38",
+  "iso2": "IT",
+  "relief": {
+   "half": 825.82,
+   "layers": "high"
+  }
+ },
+ "JAM": {
+  "kind": "country",
+  "centre": [
+   -77.3184,
+   18.1557
+  ],
+  "area": 11068.02,
+  "main": 1,
+  "box": [
+   -111.53,
+   -50.31,
+   119.6,
+   41.16
+  ],
+  "full": [
+   -111.53,
+   -50.31,
+   119.6,
+   41.16
+  ],
+  "bevel": 1.2712,
+  "bytes": 5009,
+  "tris": 1178,
+  "name": "Jamaica",
+  "label": [
+   -77.319,
+   18.137
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q766",
+  "iso2": "JM",
+  "relief": {
+   "half": 123.19,
+   "layers": "mid"
+  }
+ },
+ "JEY": {
+  "kind": "country",
+  "centre": [
+   -2.1274,
+   49.2211
+  ],
+  "area": 118.67,
+  "main": 1,
+  "box": [
+   -8.32,
+   -5.53,
+   8.65,
+   5.11
+  ],
+  "full": [
+   -8.32,
+   -5.53,
+   8.65,
+   5.11
+  ],
+  "bevel": 0.0933,
+  "bytes": 1345,
+  "tris": 228,
+  "name": "Jersey",
+  "label": [
+   -2.09,
+   49.221
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Country",
+  "wikidata": "Q785",
+  "iso2": "JE",
+  "relief": {
+   "half": 8.91,
+   "layers": "low"
+  }
+ },
+ "JOR": {
+  "kind": "country",
+  "centre": [
+   36.7573,
+   31.2384
+  ],
+  "area": 88940.87,
+  "main": 1,
+  "box": [
+   -175.23,
+   -227.53,
+   238.36,
+   238.93
+  ],
+  "full": [
+   -175.23,
+   -227.53,
+   238.36,
+   238.93
+  ],
+  "bevel": 2.5655,
+  "bytes": 5336,
+  "tris": 1318,
+  "name": "Jordan",
+  "label": [
+   36.376,
+   30.805
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q810",
+  "iso2": "JO",
+  "relief": {
+   "half": 246.1,
+   "layers": "mid"
+  }
+ },
+ "JPN": {
+  "kind": "country",
+  "centre": [
+   137.6038,
+   37.4204
+  ],
+  "area": 373332.97,
+  "main": 1,
+  "box": [
+   -1486.73,
+   -1457.99,
+   664.09,
+   908.1
+  ],
+  "full": [
+   -1486.73,
+   -1457.99,
+   1660.99,
+   908.1
+  ],
+  "bevel": 13.0135,
+  "bytes": 33815,
+  "tris": 11307,
+  "name": "Japan",
+  "label": [
+   138.442,
+   36.143
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q17",
+  "iso2": "JP",
+  "relief": {
+   "half": 1531.33,
+   "layers": "mid"
+  }
+ },
+ "KAZ": {
+  "kind": "country",
+  "centre": [
+   67.2387,
+   48.3609
+  ],
+  "area": 2712838.61,
+  "main": 1,
+  "box": [
+   -1509.86,
+   -863.21,
+   1442.54,
+   787.29
+  ],
+  "full": [
+   -1509.86,
+   -863.21,
+   1442.54,
+   787.29
+  ],
+  "bevel": 14,
+  "bytes": 22735,
+  "tris": 7076,
+  "name": "Kazakhstan",
+  "label": [
+   68.686,
+   49.054
+  ],
+  "continent": "Asia",
+  "un": "Central Asia",
+  "type": "Sovereignty",
+  "wikidata": "Q232",
+  "iso2": "KZ",
+  "relief": {
+   "half": 1555.16,
+   "layers": "high"
+  }
+ },
+ "KEN": {
+  "kind": "country",
+  "centre": [
+   37.8226,
+   0.5505
+  ],
+  "area": 588319.91,
+  "main": 1,
+  "box": [
+   -437.15,
+   -581.15,
+   450.74,
+   498.18
+  ],
+  "full": [
+   -437.15,
+   -581.15,
+   450.74,
+   498.18
+  ],
+  "bevel": 5.9363,
+  "bytes": 10022,
+  "tris": 2750,
+  "name": "Kenya",
+  "label": [
+   37.908,
+   0.549
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q114",
+  "iso2": "KE",
+  "relief": {
+   "half": 598.58,
+   "layers": "high"
+  }
+ },
+ "KGZ": {
+  "kind": "country",
+  "centre": [
+   74.4989,
+   41.4698
+  ],
+  "area": 198713.04,
+  "main": 1,
+  "box": [
+   -450.45,
+   -251.03,
+   474.91,
+   199.29
+  ],
+  "full": [
+   -450.45,
+   -251.03,
+   474.91,
+   199.29
+  ],
+  "bevel": 5.0895,
+  "bytes": 15867,
+  "tris": 4529,
+  "name": "Kyrgyzstan",
+  "label": [
+   74.533,
+   41.669
+  ],
+  "continent": "Asia",
+  "un": "Central Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q813",
+  "iso2": "KG",
+  "relief": {
+   "half": 489.16,
+   "layers": "high"
+  }
+ },
+ "KHM": {
+  "kind": "country",
+  "centre": [
+   104.9012,
+   12.715
+  ],
+  "area": 181754.04,
+  "main": 1,
+  "box": [
+   -279.73,
+   -255.61,
+   293.04,
+   222.69
+  ],
+  "full": [
+   -279.73,
+   -255.61,
+   293.04,
+   222.69
+  ],
+  "bevel": 3.1502,
+  "bytes": 16322,
+  "tris": 4658,
+  "name": "Cambodia",
+  "label": [
+   104.505,
+   12.648
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q424",
+  "iso2": "KH",
+  "relief": {
+   "half": 301.83,
+   "layers": "mid"
+  }
+ },
+ "KIR": {
+  "kind": "country",
+  "centre": [
+   -166.8455,
+   1.4173
+  ],
+  "area": 891.78,
+  "main": 1,
+  "box": [
+   -2609.57,
+   -476.56,
+   1074.8,
+   366.47
+  ],
+  "full": [
+   -2609.57,
+   -476.56,
+   1074.8,
+   366.47
+  ],
+  "bevel": 14,
+  "bytes": 23760,
+  "tris": 10531,
+  "name": "Kiribati",
+  "label": [
+   -157.385,
+   1.82
+  ],
+  "continent": "Oceania",
+  "un": "Micronesia",
+  "type": "Sovereign country",
+  "wikidata": "Q710",
+  "iso2": "KI",
+  "relief": {
+   "half": 2687.86,
+   "layers": "mid"
+  }
+ },
+ "KNA": {
+  "kind": "country",
+  "centre": [
+   -62.6985,
+   17.271
+  ],
+  "area": 265,
+  "main": 1,
+  "box": [
+   -17.26,
+   -18.95,
+   17.18,
+   16.11
+  ],
+  "full": [
+   -17.26,
+   -18.95,
+   17.18,
+   16.11
+  ],
+  "bevel": 0.1928,
+  "bytes": 1213,
+  "tris": 201,
+  "name": "Saint Kitts and Nevis",
+  "label": [
+   -62.758,
+   17.337
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q763",
+  "iso2": "KN",
+  "relief": {
+   "half": 19.52,
+   "layers": "mid"
+  }
+ },
+ "KOR": {
+  "kind": "country",
+  "centre": [
+   127.8146,
+   36.3612
+  ],
+  "area": 98521.54,
+  "main": 1,
+  "box": [
+   -280.64,
+   -350.61,
+   273.82,
+   251.77
+  ],
+  "full": [
+   -280.64,
+   -350.61,
+   273.82,
+   251.77
+  ],
+  "bevel": 3.3131,
+  "bytes": 31644,
+  "tris": 10160,
+  "name": "South Korea",
+  "label": [
+   128.13,
+   36.385
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q884",
+  "iso2": "KR",
+  "relief": {
+   "half": 361.13,
+   "layers": "mid"
+  }
+ },
+ "KWT": {
+  "kind": "country",
+  "centre": [
+   47.5954,
+   29.339
+  ],
+  "area": 17496.11,
+  "main": 1,
+  "box": [
+   -103.27,
+   -89.57,
+   81.8,
+   84.43
+  ],
+  "full": [
+   -103.27,
+   -89.57,
+   81.8,
+   84.43
+  ],
+  "bevel": 1.0179,
+  "bytes": 4731,
+  "tris": 1068,
+  "name": "Kuwait",
+  "label": [
+   47.314,
+   29.414
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q817",
+  "iso2": "KW",
+  "relief": {
+   "half": 106.37,
+   "layers": "low"
+  }
+ },
+ "LAO": {
+  "kind": "country",
+  "centre": [
+   103.7753,
+   18.4873
+  ],
+  "area": 228826.87,
+  "main": 1,
+  "box": [
+   -383.57,
+   -506.78,
+   417.28,
+   446.9
+  ],
+  "full": [
+   -383.57,
+   -506.78,
+   417.28,
+   446.9
+  ],
+  "bevel": 5.2452,
+  "bytes": 18889,
+  "tris": 5716,
+  "name": "Laos",
+  "label": [
+   102.534,
+   19.432
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q819",
+  "iso2": "LA",
+  "relief": {
+   "half": 521.98,
+   "layers": "high"
+  }
+ },
+ "LBN": {
+  "kind": "country",
+  "centre": [
+   35.877,
+   33.9175
+  ],
+  "area": 10025.13,
+  "main": 1,
+  "box": [
+   -72.41,
+   -95.71,
+   66.87,
+   85.71
+  ],
+  "full": [
+   -72.41,
+   -95.71,
+   66.87,
+   85.71
+  ],
+  "bevel": 0.9978,
+  "bytes": 6031,
+  "tris": 1425,
+  "name": "Lebanon",
+  "label": [
+   35.993,
+   34.133
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q822",
+  "iso2": "LB",
+  "relief": {
+   "half": 98.58,
+   "layers": "high"
+  }
+ },
+ "LBR": {
+  "kind": "country",
+  "centre": [
+   -9.3176,
+   6.4514
+  ],
+  "area": 95709.55,
+  "main": 1,
+  "box": [
+   -238.26,
+   -233.66,
+   213.98,
+   235.08
+  ],
+  "full": [
+   -238.26,
+   -233.66,
+   213.98,
+   235.08
+  ],
+  "bevel": 2.5781,
+  "bytes": 11008,
+  "tris": 2907,
+  "name": "Liberia",
+  "label": [
+   -9.46,
+   6.447
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1014",
+  "iso2": "LR",
+  "relief": {
+   "half": 245.41,
+   "layers": "mid"
+  }
+ },
+ "LBY": {
+  "kind": "country",
+  "centre": [
+   18.0677,
+   27.0159
+  ],
+  "area": 1626531.11,
+  "main": 1,
+  "box": [
+   -865.92,
+   -821.94,
+   723.02,
+   701.98
+  ],
+  "full": [
+   -865.92,
+   -821.94,
+   723.02,
+   701.98
+  ],
+  "bevel": 8.7391,
+  "bytes": 8722,
+  "tris": 2786,
+  "name": "Libya",
+  "label": [
+   18.011,
+   26.639
+  ],
+  "continent": "Africa",
+  "un": "Northern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1016",
+  "iso2": "LY",
+  "relief": {
+   "half": 891.9,
+   "layers": "mid"
+  }
+ },
+ "LCA": {
+  "kind": "country",
+  "centre": [
+   -60.9703,
+   13.9026
+  ],
+  "area": 607.38,
+  "main": 1,
+  "box": [
+   -11.68,
+   -20.9,
+   9.43,
+   23.27
+  ],
+  "full": [
+   -11.68,
+   -20.9,
+   9.43,
+   23.27
+  ],
+  "bevel": 0.2429,
+  "bytes": 1387,
+  "tris": 243,
+  "name": "Saint Lucia",
+  "label": [
+   -60.98,
+   13.892
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q760",
+  "iso2": "LC",
+  "relief": {
+   "half": 23.97,
+   "layers": "mid"
+  }
+ },
+ "LIE": {
+  "kind": "country",
+  "centre": [
+   9.5529,
+   47.1412
+  ],
+  "area": 160.08,
+  "main": 1,
+  "box": [
+   -6.15,
+   -10.32,
+   6.27,
+   14.39
+  ],
+  "full": [
+   -6.15,
+   -10.32,
+   6.27,
+   14.39
+  ],
+  "bevel": 0.1359,
+  "bytes": 8899,
+  "tris": 2380,
+  "name": "Liechtenstein",
+  "label": [
+   9.559,
+   47.111
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q347",
+  "iso2": "LI",
+  "relief": {
+   "half": 14.82,
+   "layers": "high"
+  }
+ },
+ "LKA": {
+  "kind": "country",
+  "centre": [
+   80.7037,
+   7.6142
+  ],
+  "area": 66572.99,
+  "main": 1,
+  "box": [
+   -114.94,
+   -187.97,
+   130.95,
+   246.35
+  ],
+  "full": [
+   -114.94,
+   -187.97,
+   130.95,
+   246.35
+  ],
+  "bevel": 2.3887,
+  "bytes": 10605,
+  "tris": 2802,
+  "name": "Sri Lanka",
+  "label": [
+   80.705,
+   7.581
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q854",
+  "iso2": "LK",
+  "relief": {
+   "half": 253.74,
+   "layers": "mid"
+  }
+ },
+ "LSO": {
+  "kind": "country",
+  "centre": [
+   28.2304,
+   -29.5788
+  ],
+  "area": 30143.11,
+  "main": 1,
+  "box": [
+   -118.66,
+   -120.1,
+   116.85,
+   112.02
+  ],
+  "full": [
+   -118.66,
+   -120.1,
+   116.85,
+   112.02
+  ],
+  "bevel": 1.2953,
+  "bytes": 6148,
+  "tris": 1465,
+  "name": "Lesotho",
+  "label": [
+   28.247,
+   -29.48
+  ],
+  "continent": "Africa",
+  "un": "Southern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1013",
+  "iso2": "LS",
+  "relief": {
+   "half": 123.7,
+   "layers": "high"
+  }
+ },
+ "LTU": {
+  "kind": "country",
+  "centre": [
+   23.8982,
+   55.3246
+  ],
+  "area": 64641.68,
+  "main": 1,
+  "box": [
+   -188.25,
+   -159.76,
+   183.8,
+   124.73
+  ],
+  "full": [
+   -188.25,
+   -159.76,
+   183.8,
+   124.73
+  ],
+  "bevel": 2.0463,
+  "bytes": 9090,
+  "tris": 2340,
+  "name": "Lithuania",
+  "label": [
+   24.09,
+   55.104
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q37",
+  "iso2": "LT",
+  "relief": {
+   "half": 193.9,
+   "layers": "low"
+  }
+ },
+ "LUX": {
+  "kind": "country",
+  "centre": [
+   6.0721,
+   49.7663
+  ],
+  "area": 2599.79,
+  "main": 1,
+  "box": [
+   -25.59,
+   -36.13,
+   30.9,
+   45.44
+  ],
+  "full": [
+   -25.59,
+   -36.13,
+   30.9,
+   45.44
+  ],
+  "bevel": 0.4487,
+  "bytes": 4200,
+  "tris": 932,
+  "name": "Luxembourg",
+  "label": [
+   6.078,
+   49.734
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q32",
+  "iso2": "LU",
+  "relief": {
+   "half": 46.8,
+   "layers": "mid"
+  }
+ },
+ "LVA": {
+  "kind": "country",
+  "centre": [
+   24.9167,
+   56.8605
+  ],
+  "area": 64259.12,
+  "main": 1,
+  "box": [
+   -243.7,
+   -131.42,
+   203.7,
+   135.11
+  ],
+  "full": [
+   -243.7,
+   -131.42,
+   203.7,
+   135.11
+  ],
+  "bevel": 2.4607,
+  "bytes": 8703,
+  "tris": 2235,
+  "name": "Latvia",
+  "label": [
+   25.459,
+   57.067
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q211",
+  "iso2": "LV",
+  "relief": {
+   "half": 251.01,
+   "layers": "low"
+  }
+ },
+ "MAC": {
+  "kind": "country",
+  "centre": [
+   113.5502,
+   22.1578
+  ],
+  "area": 30.15,
+  "main": 1,
+  "box": [
+   -3.12,
+   -5.83,
+   3.84,
+   7
+  ],
+  "full": [
+   -3.12,
+   -5.83,
+   3.84,
+   7
+  ],
+  "bevel": 0.0706,
+  "bytes": 2120,
+  "tris": 424,
+  "name": "Macau",
+  "label": [
+   113.556,
+   22.13
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Country",
+  "wikidata": "Q14773",
+  "iso2": "MO",
+  "relief": {
+   "half": 7.21,
+   "layers": "low"
+  }
+ },
+ "MAF": {
+  "kind": "country",
+  "centre": [
+   -63.0551,
+   18.0776
+  ],
+  "area": 68.5,
+  "main": 1,
+  "box": [
+   -9.7,
+   -4.92,
+   4.69,
+   4.95
+  ],
+  "full": [
+   -9.7,
+   -4.92,
+   4.69,
+   4.95
+  ],
+  "bevel": 0.0791,
+  "bytes": 765,
+  "tris": 103,
+  "name": "Saint Martin",
+  "label": [
+   -63.049,
+   18.081
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q126125",
+  "iso2": "MF",
+  "relief": {
+   "half": 9.99,
+   "layers": "low"
+  }
+ },
+ "MAR": {
+  "kind": "country",
+  "centre": [
+   -6.3685,
+   31.8254
+  ],
+  "area": 414207.23,
+  "main": 1,
+  "box": [
+   -670.41,
+   -460.55,
+   500.17,
+   456.32
+  ],
+  "full": [
+   -670.41,
+   -460.55,
+   500.17,
+   456.32
+  ],
+  "bevel": 6.4382,
+  "bytes": 8851,
+  "tris": 2426,
+  "name": "Morocco",
+  "label": [
+   -7.187,
+   31.651
+  ],
+  "continent": "Africa",
+  "un": "Northern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1028",
+  "iso2": "MA",
+  "relief": {
+   "half": 690.52,
+   "layers": "high"
+  }
+ },
+ "MCO": {
+  "kind": "country",
+  "centre": [
+   7.4233,
+   43.7367
+  ],
+  "area": 2.03,
+  "main": 1,
+  "box": [
+   -1.15,
+   -1.33,
+   1.33,
+   1.69
+  ],
+  "full": [
+   -1.15,
+   -1.33,
+   1.33,
+   1.69
+  ],
+  "bevel": 0.0166,
+  "bytes": 3339,
+  "tris": 702,
+  "name": "Monaco",
+  "label": [
+   7.398,
+   43.74
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q235",
+  "iso2": "MC",
+  "relief": {
+   "half": 1.74,
+   "layers": "mid"
+  }
+ },
+ "MDA": {
+  "kind": "country",
+  "centre": [
+   28.4702,
+   47.1873
+  ],
+  "area": 33115.7,
+  "main": 1,
+  "box": [
+   -137.12,
+   -191.83,
+   127.34,
+   144.78
+  ],
+  "full": [
+   -137.12,
+   -191.83,
+   127.34,
+   144.78
+  ],
+  "bevel": 1.8514,
+  "bytes": 10869,
+  "tris": 2938,
+  "name": "Moldova",
+  "label": [
+   28.488,
+   47.435
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q217",
+  "iso2": "MD",
+  "relief": {
+   "half": 197.58,
+   "layers": "mid"
+  }
+ },
+ "MDG": {
+  "kind": "country",
+  "centre": [
+   46.7443,
+   -19.3176
+  ],
+  "area": 594754.99,
+  "main": 1,
+  "box": [
+   -362.43,
+   -698.85,
+   403.36,
+   817.57
+  ],
+  "full": [
+   -362.43,
+   -698.85,
+   403.36,
+   817.57
+  ],
+  "bevel": 8.3403,
+  "bytes": 15672,
+  "tris": 4623,
+  "name": "Madagascar",
+  "label": [
+   46.704,
+   -18.628
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1019",
+  "iso2": "MG",
+  "relief": {
+   "half": 842.1,
+   "layers": "high"
+  }
+ },
+ "MDV": {
+  "kind": "country",
+  "centre": [
+   73.2232,
+   3.8953
+  ],
+  "area": 183.18,
+  "main": 1,
+  "box": [
+   -57.85,
+   -511.18,
+   54.95,
+   356.98
+  ],
+  "full": [
+   -57.85,
+   -511.18,
+   54.95,
+   356.98
+  ],
+  "bevel": 4.7749,
+  "bytes": 66483,
+  "tris": 31250,
+  "name": "Maldives",
+  "label": [
+   73.508,
+   4.174
+  ],
+  "continent": "Seven seas (open ocean)",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q826",
+  "iso2": "MV",
+  "relief": {
+   "half": 526.52,
+   "layers": "mid"
+  }
+ },
+ "MEDS": {
+  "kind": "ocean",
+  "centre": [
+   17.8227,
+   37.3537
+  ],
+  "area": 2368685.81,
+  "main": 1,
+  "box": [
+   -1754.48,
+   -663.28,
+   1649.06,
+   944.36
+  ],
+  "full": [
+   -1754.48,
+   -663.28,
+   1649.06,
+   944.36
+  ],
+  "bevel": 14,
+  "bytes": 25043,
+  "tris": 6973,
+  "relief": {
+   "half": 1807.11,
+   "layers": "sea"
+  }
+ },
+ "MEX": {
+  "kind": "country",
+  "centre": [
+   -102.1761,
+   23.9257
+  ],
+  "area": 1962243.37,
+  "main": 1,
+  "box": [
+   -1566.27,
+   -1007.56,
+   1601.02,
+   1036.8
+  ],
+  "full": [
+   -1566.27,
+   -1007.56,
+   1601.02,
+   1036.8
+  ],
+  "bevel": 14,
+  "bytes": 29713,
+  "tris": 9368,
+  "name": "Mexico",
+  "label": [
+   -102.289,
+   23.92
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q96",
+  "iso2": "MX",
+  "relief": {
+   "half": 1649.05,
+   "layers": "high"
+  }
+ },
+ "MHL": {
+  "kind": "country",
+  "centre": [
+   170.105,
+   7.1108
+  ],
+  "area": 165.52,
+  "main": 1,
+  "box": [
+   -525.38,
+   -281.86,
+   212.84,
+   833.51
+  ],
+  "full": [
+   -525.38,
+   -281.86,
+   212.84,
+   833.51
+  ],
+  "bevel": 6.1345,
+  "bytes": 2767,
+  "tris": 671,
+  "name": "Marshall Islands",
+  "label": [
+   171.194,
+   7.083
+  ],
+  "continent": "Oceania",
+  "un": "Micronesia",
+  "type": "Sovereign country",
+  "wikidata": "Q709",
+  "iso2": "MH",
+  "relief": {
+   "half": 858.52,
+   "layers": "low"
+  }
+ },
+ "MKD": {
+  "kind": "country",
+  "centre": [
+   21.6823,
+   41.5949
+  ],
+  "area": 25349.06,
+  "main": 1,
+  "box": [
+   -103.03,
+   -82.64,
+   110.16,
+   86.39
+  ],
+  "full": [
+   -103.03,
+   -82.64,
+   110.16,
+   86.39
+  ],
+  "bevel": 1.1725,
+  "bytes": 6325,
+  "tris": 1525,
+  "name": "North Macedonia",
+  "label": [
+   21.556,
+   41.558
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q221",
+  "iso2": "MK",
+  "relief": {
+   "half": 113.46,
+   "layers": "high"
+  }
+ },
+ "MLI": {
+  "kind": "country",
+  "centre": [
+   -3.5878,
+   17.313
+  ],
+  "area": 1256813.01,
+  "main": 1,
+  "box": [
+   -932,
+   -794.02,
+   831.12,
+   856.09
+  ],
+  "full": [
+   -932,
+   -794.02,
+   831.12,
+   856.09
+  ],
+  "bevel": 9.6972,
+  "bytes": 14134,
+  "tris": 4119,
+  "name": "Mali",
+  "label": [
+   -2.038,
+   18.693
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q912",
+  "iso2": "ML",
+  "relief": {
+   "half": 959.96,
+   "layers": "mid"
+  }
+ },
+ "MLT": {
+  "kind": "country",
+  "centre": [
+   14.4039,
+   35.921
+  ],
+  "area": 325.64,
+  "main": 1,
+  "box": [
+   -19.8,
+   -13.31,
+   14.71,
+   17.2
+  ],
+  "full": [
+   -19.8,
+   -13.31,
+   14.71,
+   17.2
+  ],
+  "bevel": 0.1898,
+  "bytes": 1503,
+  "tris": 263,
+  "name": "Malta",
+  "label": [
+   14.433,
+   35.893
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q233",
+  "iso2": "MT",
+  "relief": {
+   "half": 20.39,
+   "layers": "low"
+  }
+ },
+ "MMR": {
+  "kind": "country",
+  "centre": [
+   96.4961,
+   21.0934
+  ],
+  "area": 664956.97,
+  "main": 1,
+  "box": [
+   -447.89,
+   -1254.05,
+   483.4,
+   827.64
+  ],
+  "full": [
+   -447.89,
+   -1254.05,
+   483.4,
+   827.64
+  ],
+  "bevel": 11.4493,
+  "bytes": 28764,
+  "tris": 9261,
+  "name": "Myanmar",
+  "label": [
+   95.804,
+   21.574
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q836",
+  "iso2": "MM",
+  "relief": {
+   "half": 1291.67,
+   "layers": "high"
+  }
+ },
+ "MNE": {
+  "kind": "country",
+  "centre": [
+   19.2383,
+   42.7849
+  ],
+  "area": 13704.09,
+  "main": 1,
+  "box": [
+   -65.72,
+   -103.68,
+   91.02,
+   84.87
+  ],
+  "full": [
+   -65.72,
+   -103.68,
+   91.02,
+   84.87
+  ],
+  "bevel": 1.037,
+  "bytes": 6628,
+  "tris": 1589,
+  "name": "Montenegro",
+  "label": [
+   19.144,
+   42.803
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q236",
+  "iso2": "ME",
+  "relief": {
+   "half": 106.79,
+   "layers": "high"
+  }
+ },
+ "MNG": {
+  "kind": "country",
+  "centre": [
+   103.1275,
+   46.9558
+  ],
+  "area": 1560536.56,
+  "main": 1,
+  "box": [
+   -1116.8,
+   -595.09,
+   1267.3,
+   582.99
+  ],
+  "full": [
+   -1116.8,
+   -595.09,
+   1267.3,
+   582.99
+  ],
+  "bevel": 13.1125,
+  "bytes": 13313,
+  "tris": 3914,
+  "name": "Mongolia",
+  "label": [
+   104.15,
+   45.997
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q711",
+  "iso2": "MN",
+  "relief": {
+   "half": 1305.32,
+   "layers": "high"
+  }
+ },
+ "MNP": {
+  "kind": "country",
+  "centre": [
+   145.5991,
+   16.2332
+  ],
+  "area": 581.29,
+  "main": 1,
+  "box": [
+   -72.63,
+   -235.96,
+   28.6,
+   480.62
+  ],
+  "full": [
+   -72.63,
+   -235.96,
+   28.6,
+   480.62
+  ],
+  "bevel": 3.9412,
+  "bytes": 2968,
+  "tris": 712,
+  "name": "Northern Mariana Islands",
+  "label": [
+   145.734,
+   15.188
+  ],
+  "continent": "Oceania",
+  "un": "Micronesia",
+  "type": "Dependency",
+  "wikidata": "Q16644",
+  "iso2": "MP",
+  "relief": {
+   "half": 495.04,
+   "layers": "low"
+  }
+ },
+ "MOZ": {
+  "kind": "country",
+  "centre": [
+   35.6067,
+   -17.1919
+  ],
+  "area": 791022.59,
+  "main": 1,
+  "box": [
+   -579.1,
+   -1076.89,
+   563.66,
+   741.12
+  ],
+  "full": [
+   -579.1,
+   -1076.89,
+   563.66,
+   741.12
+  ],
+  "bevel": 9.999,
+  "bytes": 18995,
+  "tris": 5676,
+  "name": "Mozambique",
+  "label": [
+   37.838,
+   -13.943
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1029",
+  "iso2": "MZ",
+  "relief": {
+   "half": 1109.2,
+   "layers": "high"
+  }
+ },
+ "MRT": {
+  "kind": "country",
+  "centre": [
+   -10.3655,
+   20.2197
+  ],
+  "area": 1039355.93,
+  "main": 1,
+  "box": [
+   -697.2,
+   -608.83,
+   558.89,
+   786.09
+  ],
+  "full": [
+   -697.2,
+   -608.83,
+   558.89,
+   786.09
+  ],
+  "bevel": 7.672,
+  "bytes": 9927,
+  "tris": 2964,
+  "name": "Mauritania",
+  "label": [
+   -9.74,
+   19.587
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1025",
+  "iso2": "MR",
+  "relief": {
+   "half": 809.67,
+   "layers": "mid"
+  }
+ },
+ "MSR": {
+  "kind": "country",
+  "centre": [
+   -62.1874,
+   16.7375
+  ],
+  "area": 99.93,
+  "main": 1,
+  "box": [
+   -4.55,
+   -6.91,
+   4.99,
+   9.1
+  ],
+  "full": [
+   -4.55,
+   -6.91,
+   4.99,
+   9.1
+  ],
+  "bevel": 0.088,
+  "bytes": 800,
+  "tris": 108,
+  "name": "Montserrat",
+  "label": [
+   -62.188,
+   16.737
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q13353",
+  "iso2": "MS",
+  "relief": {
+   "half": 9.37,
+   "layers": "mid"
+  }
+ },
+ "MUS": {
+  "kind": "country",
+  "centre": [
+   57.8507,
+   -20.1868
+  ],
+  "area": 2020.26,
+  "main": 1,
+  "box": [
+   -145.64,
+   -36.79,
+   590.52,
+   1094.85
+  ],
+  "full": [
+   -145.64,
+   -36.79,
+   590.52,
+   1094.85
+  ],
+  "bevel": 6.224,
+  "bytes": 1459,
+  "tris": 300,
+  "name": "Mauritius",
+  "label": [
+   57.566,
+   -20.3
+  ],
+  "continent": "Seven seas (open ocean)",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1027",
+  "iso2": "MU",
+  "relief": {
+   "half": 1127.7,
+   "layers": "high"
+  }
+ },
+ "MWI": {
+  "kind": "country",
+  "centre": [
+   34.2834,
+   -13.2035
+  ],
+  "area": 119848.55,
+  "main": 1,
+  "box": [
+   -175.09,
+   -437.32,
+   174.2,
+   424.59
+  ],
+  "full": [
+   -175.09,
+   -437.32,
+   174.2,
+   424.59
+  ],
+  "bevel": 4.7405,
+  "bytes": 10681,
+  "tris": 2936,
+  "name": "Malawi",
+  "label": [
+   33.608,
+   -13.387
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1020",
+  "iso2": "MW",
+  "relief": {
+   "half": 450.44,
+   "layers": "high"
+  }
+ },
+ "MYS": {
+  "kind": "country",
+  "centre": [
+   109.6984,
+   3.8147
+  ],
+  "area": 329335.18,
+  "main": 1,
+  "box": [
+   -1109.64,
+   -329.43,
+   1059.42,
+   398.19
+  ],
+  "full": [
+   -1109.64,
+   -329.43,
+   1059.42,
+   398.19
+  ],
+  "bevel": 11.9299,
+  "bytes": 18287,
+  "tris": 5410,
+  "name": "Malaysia",
+  "label": [
+   113.837,
+   2.529
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q833",
+  "iso2": "MY",
+  "relief": {
+   "half": 1142.93,
+   "layers": "mid"
+  }
+ },
+ "NAC": {
+  "kind": "continent",
+  "centre": [
+   -97.6712,
+   51.8691
+  ],
+  "area": 24143864.92,
+  "main": 1,
+  "box": [
+   -4334.64,
+   -4653.44,
+   4227.02,
+   4068.02
+  ],
+  "full": [
+   -4334.64,
+   -4653.44,
+   4227.02,
+   4068.02
+  ],
+  "bevel": 14,
+  "bytes": 91855,
+  "tris": 30877,
+  "relief": {
+   "half": 4793.04,
+   "layers": "high"
+  }
+ },
+ "NAM": {
+  "kind": "country",
+  "centre": [
+   17.1967,
+   -22.0687
+  ],
+  "area": 824823.05,
+  "main": 1,
+  "box": [
+   -581.06,
+   -766.96,
+   853.32,
+   563.51
+  ],
+  "full": [
+   -581.06,
+   -766.96,
+   853.32,
+   563.51
+  ],
+  "bevel": 7.8891,
+  "bytes": 11219,
+  "tris": 3247,
+  "name": "Namibia",
+  "label": [
+   17.108,
+   -20.575
+  ],
+  "continent": "Africa",
+  "un": "Southern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1030",
+  "iso2": "NA",
+  "relief": {
+   "half": 878.92,
+   "layers": "high"
+  }
+ },
+ "NCL": {
+  "kind": "country",
+  "centre": [
+   165.6976,
+   -21.305
+  ],
+  "area": 18892.17,
+  "main": 1,
+  "box": [
+   -218.04,
+   -152.94,
+   580.37,
+   185.54
+  ],
+  "full": [
+   -218.04,
+   -152.94,
+   580.37,
+   185.54
+  ],
+  "bevel": 4.3912,
+  "bytes": 11284,
+  "tris": 3060,
+  "name": "New Caledonia",
+  "label": [
+   165.084,
+   -21.065
+  ],
+  "continent": "Oceania",
+  "un": "Melanesia",
+  "type": "Dependency",
+  "wikidata": "Q33788",
+  "iso2": "NC",
+  "relief": {
+   "half": 597.78,
+   "layers": "mid"
+  }
+ },
+ "NER": {
+  "kind": "country",
+  "centre": [
+   9.3315,
+   17.4111
+  ],
+  "area": 1185158.76,
+  "main": 1,
+  "box": [
+   -986.9,
+   -626.63,
+   691.91,
+   680.68
+  ],
+  "full": [
+   -986.9,
+   -626.63,
+   691.91,
+   680.68
+  ],
+  "bevel": 9.2335,
+  "bytes": 8531,
+  "tris": 2493,
+  "name": "Niger",
+  "label": [
+   9.504,
+   17.446
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1032",
+  "iso2": "NE",
+  "relief": {
+   "half": 1016.51,
+   "layers": "mid"
+  }
+ },
+ "NFK": {
+  "kind": "country",
+  "centre": [
+   167.9552,
+   -29.035
+  ],
+  "area": 41.2,
+  "main": 1,
+  "box": [
+   -4.19,
+   -5.01,
+   4,
+   4.17
+  ],
+  "full": [
+   -4.19,
+   -5.01,
+   4,
+   4.17
+  ],
+  "bevel": 0.0505,
+  "bytes": 865,
+  "tris": 123,
+  "name": "Norfolk Island",
+  "label": [
+   167.955,
+   -29.033
+  ],
+  "continent": "Oceania",
+  "un": "Australia and New Zealand",
+  "type": "Dependency",
+  "wikidata": "Q31057",
+  "iso2": "NF",
+  "relief": {
+   "half": 5.16,
+   "layers": "low"
+  }
+ },
+ "NGA": {
+  "kind": "country",
+  "centre": [
+   8.0815,
+   9.5922
+  ],
+  "area": 911218.49,
+  "main": 1,
+  "box": [
+   -595.74,
+   -590.81,
+   715.89,
+   477.85
+  ],
+  "full": [
+   -595.74,
+   -590.81,
+   715.89,
+   477.85
+  ],
+  "bevel": 7.2139,
+  "bytes": 17721,
+  "tris": 5411,
+  "name": "Nigeria",
+  "label": [
+   7.503,
+   9.44
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1033",
+  "iso2": "NG",
+  "relief": {
+   "half": 737.37,
+   "layers": "mid"
+  }
+ },
+ "NIC": {
+  "kind": "country",
+  "centre": [
+   -85.0348,
+   12.8434
+  ],
+  "area": 129176.44,
+  "main": 1,
+  "box": [
+   -287.27,
+   -236.57,
+   248.7,
+   243.82
+  ],
+  "full": [
+   -287.27,
+   -236.57,
+   248.7,
+   243.82
+  ],
+  "bevel": 2.9479,
+  "bytes": 13247,
+  "tris": 3561,
+  "name": "Nicaragua",
+  "label": [
+   -85.069,
+   12.671
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q811",
+  "iso2": "NI",
+  "relief": {
+   "half": 295.89,
+   "layers": "mid"
+  }
+ },
+ "NIU": {
+  "kind": "country",
+  "centre": [
+   -169.8584,
+   -19.0523
+  ],
+  "area": 261.4,
+  "main": 1,
+  "box": [
+   -9.57,
+   -11.47,
+   8.83,
+   11.07
+  ],
+  "full": [
+   -9.57,
+   -11.47,
+   8.83,
+   11.07
+  ],
+  "bevel": 0.124,
+  "bytes": 11242,
+  "tris": 3176,
+  "name": "Niue",
+  "label": [
+   -169.863,
+   -19.046
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Dependency",
+  "wikidata": "Q34020",
+  "iso2": "NU",
+  "relief": {
+   "half": 11.81,
+   "layers": "low"
+  }
+ },
+ "NLD": {
+  "kind": "country",
+  "centre": [
+   5.5733,
+   52.2622
+  ],
+  "area": 37254.08,
+  "main": 0.992,
+  "box": [
+   -154.37,
+   -168.34,
+   108.39,
+   144.45
+  ],
+  "full": [
+   -7334.87,
+   -691.28,
+   108.39,
+   144.45
+  ],
+  "bevel": 1.7203,
+  "bytes": 11100,
+  "tris": 3640,
+  "name": "Netherlands",
+  "label": [
+   5.611,
+   52.422
+  ],
+  "continent": "Europe",
+  "un": "Western Europe",
+  "type": "Country",
+  "wikidata": "Q55",
+  "iso2": "NL",
+  "relief": {
+   "half": 173.39,
+   "layers": "mid"
+  }
+ },
+ "NOR": {
+  "kind": "country",
+  "centre": [
+   12.3518,
+   63.9858
+  ],
+  "area": 379480.39,
+  "main": 0.8366,
+  "box": [
+   -414.02,
+   -653,
+   710.47,
+   860.79
+  ],
+  "full": [
+   -768.37,
+   -653,
+   710.47,
+   1869.67
+  ],
+  "bevel": 8.3258,
+  "bytes": 69446,
+  "tris": 25753,
+  "name": "Norway",
+  "label": [
+   9.68,
+   61.357
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q20",
+  "iso2": "NO",
+  "relief": {
+   "half": 886.61,
+   "layers": "mid"
+  }
+ },
+ "NPL": {
+  "kind": "country",
+  "centre": [
+   83.9474,
+   28.257
+  ],
+  "area": 147323.14,
+  "main": 1,
+  "box": [
+   -381.28,
+   -208.14,
+   419.1,
+   242.35
+  ],
+  "full": [
+   -381.28,
+   -208.14,
+   419.1,
+   242.35
+  ],
+  "bevel": 4.4021,
+  "bytes": 13097,
+  "tris": 3738,
+  "name": "Nepal",
+  "label": [
+   83.64,
+   28.298
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q837",
+  "iso2": "NP",
+  "relief": {
+   "half": 431.67,
+   "layers": "high"
+  }
+ },
+ "NRU": {
+  "kind": "country",
+  "centre": [
+   166.9342,
+   -0.5285
+  ],
+  "area": 21.78,
+  "main": 1,
+  "box": [
+   -2.86,
+   -2.85,
+   2.75,
+   2.89
+  ],
+  "full": [
+   -2.86,
+   -2.85,
+   2.75,
+   2.89
+  ],
+  "bevel": 0.0316,
+  "bytes": 2720,
+  "tris": 554,
+  "name": "Nauru",
+  "label": [
+   166.933,
+   -0.52
+  ],
+  "continent": "Oceania",
+  "un": "Micronesia",
+  "type": "Sovereign country",
+  "wikidata": "Q697",
+  "iso2": "NR",
+  "relief": {
+   "half": 2.98,
+   "layers": "low"
+  }
+ },
+ "NZL": {
+  "kind": "country",
+  "centre": [
+   172.872,
+   -41.7104
+  ],
+  "area": 268110.89,
+  "main": 0.9965,
+  "box": [
+   -495.87,
+   -1214.69,
+   500.81,
+   840.42
+  ],
+  "full": [
+   -495.87,
+   -1214.69,
+   1811.74,
+   3518
+  ],
+  "bevel": 11.3031,
+  "bytes": 23577,
+  "tris": 7763,
+  "name": "New Zealand",
+  "label": [
+   172.787,
+   -39.759
+  ],
+  "continent": "Oceania",
+  "un": "Australia and New Zealand",
+  "type": "Country",
+  "wikidata": "Q664",
+  "iso2": "NZ",
+  "relief": {
+   "half": 1251.13,
+   "layers": "mid"
+  }
+ },
+ "OCE": {
+  "kind": "continent",
+  "centre": [
+   136.4032,
+   -25.2267
+  ],
+  "area": 8525905.75,
+  "main": 1,
+  "box": [
+   -2330.76,
+   -3122.06,
+   8234.31,
+   4225.92
+  ],
+  "full": [
+   -2330.76,
+   -3122.06,
+   8234.31,
+   4225.92
+  ],
+  "bevel": 14,
+  "bytes": 34348,
+  "tris": 11397,
+  "relief": {
+   "half": 8481.34,
+   "layers": "high"
+  }
+ },
+ "OMN": {
+  "kind": "country",
+  "centre": [
+   56.0631,
+   20.5825
+  ],
+  "area": 312090.04,
+  "main": 1,
+  "box": [
+   -429.36,
+   -435.28,
+   388.58,
+   645.07
+  ],
+  "full": [
+   -429.36,
+   -435.28,
+   388.58,
+   645.07
+  ],
+  "bevel": 5.9419,
+  "bytes": 11333,
+  "tris": 3168,
+  "name": "Oman",
+  "label": [
+   57.337,
+   22.12
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q842",
+  "iso2": "OM",
+  "relief": {
+   "half": 664.42,
+   "layers": "mid"
+  }
+ },
+ "PACO": {
+  "kind": "ocean",
+  "centre": [
+   -159.2216,
+   -5.7287
+  ],
+  "area": 168021554.34,
+  "main": 1,
+  "box": [
+   -9817.16,
+   -7529.13,
+   8381,
+   7548.53
+  ],
+  "full": [
+   -9817.16,
+   -7529.13,
+   8381,
+   7548.53
+  ],
+  "bevel": 14,
+  "bytes": 49701,
+  "tris": 19486,
+  "relief": {
+   "half": 10111.67,
+   "layers": "sea"
+  }
+ },
+ "PAK": {
+  "kind": "country",
+  "centre": [
+   69.1704,
+   29.8833
+  ],
+  "area": 873936.02,
+  "main": 1,
+  "box": [
+   -801.69,
+   -687.38,
+   716.34,
+   809.18
+  ],
+  "full": [
+   -801.69,
+   -687.38,
+   716.34,
+   809.18
+  ],
+  "bevel": 8.3492,
+  "bytes": 20442,
+  "tris": 6274,
+  "name": "Pakistan",
+  "label": [
+   68.546,
+   29.328
+  ],
+  "continent": "Asia",
+  "un": "Southern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q843",
+  "iso2": "PK",
+  "relief": {
+   "half": 833.46,
+   "layers": "high"
+  }
+ },
+ "PAN": {
+  "kind": "country",
+  "centre": [
+   -80.1209,
+   8.5172
+  ],
+  "area": 74842.9,
+  "main": 1,
+  "box": [
+   -322.59,
+   -145.76,
+   325.69,
+   123.7
+  ],
+  "full": [
+   -322.59,
+   -145.76,
+   325.69,
+   123.7
+  ],
+  "bevel": 3.5656,
+  "bytes": 22261,
+  "tris": 6643,
+  "name": "Panama",
+  "label": [
+   -80.352,
+   8.722
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q804",
+  "iso2": "PA",
+  "relief": {
+   "half": 335.46,
+   "layers": "high"
+  }
+ },
+ "PCN": {
+  "kind": "country",
+  "centre": [
+   -128.4782,
+   -24.4136
+  ],
+  "area": 42.66,
+  "main": 1,
+  "box": [
+   -231.19,
+   -74.73,
+   373.78,
+   52.53
+  ],
+  "full": [
+   -231.19,
+   -74.73,
+   373.78,
+   52.53
+  ],
+  "bevel": 3.3273,
+  "bytes": 739,
+  "tris": 99,
+  "name": "Pitcairn Islands",
+  "label": [
+   -128.318,
+   -24.365
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Dependency",
+  "wikidata": "Q35672",
+  "iso2": "PN",
+  "relief": {
+   "half": 384.99,
+   "layers": "low"
+  }
+ },
+ "PER": {
+  "kind": "country",
+  "centre": [
+   -74.4158,
+   -9.1089
+  ],
+  "area": 1295126.33,
+  "main": 1,
+  "box": [
+   -767.18,
+   -1028.05,
+   622.2,
+   1008.5
+  ],
+  "full": [
+   -767.18,
+   -1028.05,
+   622.2,
+   1008.5
+  ],
+  "bevel": 11.2011,
+  "bytes": 18662,
+  "tris": 5703,
+  "name": "Peru",
+  "label": [
+   -72.9,
+   -12.977
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q419",
+  "iso2": "PE",
+  "relief": {
+   "half": 1058.89,
+   "layers": "high"
+  }
+ },
+ "PHL": {
+  "kind": "country",
+  "centre": [
+   122.9093,
+   11.7169
+  ],
+  "area": 294429.81,
+  "main": 1,
+  "box": [
+   -655.81,
+   -782.68,
+   409.26,
+   1044.87
+  ],
+  "full": [
+   -655.81,
+   -782.68,
+   409.26,
+   1044.87
+  ],
+  "bevel": 10.0515,
+  "bytes": 45400,
+  "tris": 15350,
+  "name": "Philippines",
+  "label": [
+   122.465,
+   11.198
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q928",
+  "iso2": "PH",
+  "relief": {
+   "half": 1076.22,
+   "layers": "mid"
+  }
+ },
+ "PLW": {
+  "kind": "country",
+  "centre": [
+   134.3454,
+   7.1964
+  ],
+  "area": 494.02,
+  "main": 1,
+  "box": [
+   -357.1,
+   -471.51,
+   42.05,
+   100.11
+  ],
+  "full": [
+   -357.1,
+   -471.51,
+   42.05,
+   100.11
+  ],
+  "bevel": 3.1439,
+  "bytes": 2582,
+  "tris": 599,
+  "name": "Palau",
+  "label": [
+   134.58,
+   7.518
+  ],
+  "continent": "Oceania",
+  "un": "Micronesia",
+  "type": "Sovereign country",
+  "wikidata": "Q695",
+  "iso2": "PW",
+  "relief": {
+   "half": 485.66,
+   "layers": "low"
+  }
+ },
+ "PNG": {
+  "kind": "country",
+  "centre": [
+   145.2259,
+   -6.4745
+  ],
+  "area": 467150.33,
+  "main": 1,
+  "box": [
+   -483.22,
+   -582.72,
+   1184.39,
+   568.37
+  ],
+  "full": [
+   -483.22,
+   -582.72,
+   1184.39,
+   568.37
+  ],
+  "bevel": 9.1719,
+  "bytes": 32316,
+  "tris": 10783,
+  "name": "Papua New Guinea",
+  "label": [
+   143.91,
+   -5.695
+  ],
+  "continent": "Oceania",
+  "un": "Melanesia",
+  "type": "Sovereign country",
+  "wikidata": "Q691",
+  "iso2": "PG",
+  "relief": {
+   "half": 1219.92,
+   "layers": "high"
+  }
+ },
+ "POL": {
+  "kind": "country",
+  "centre": [
+   19.4237,
+   52.109
+  ],
+  "area": 312220.73,
+  "main": 1,
+  "box": [
+   -355.52,
+   -340.47,
+   331.03,
+   304.18
+  ],
+  "full": [
+   -355.52,
+   -340.47,
+   331.03,
+   304.18
+  ],
+  "bevel": 3.776,
+  "bytes": 15747,
+  "tris": 4552,
+  "name": "Poland",
+  "label": [
+   19.49,
+   51.99
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q36",
+  "iso2": "PL",
+  "relief": {
+   "half": 366.19,
+   "layers": "mid"
+  }
+ },
+ "PRI": {
+  "kind": "country",
+  "centre": [
+   -66.4676,
+   18.2242
+  ],
+  "area": 9034.57,
+  "main": 1,
+  "box": [
+   -155.39,
+   -33.48,
+   129.1,
+   33.31
+  ],
+  "full": [
+   -155.39,
+   -33.48,
+   129.1,
+   33.31
+  ],
+  "bevel": 1.5647,
+  "bytes": 5439,
+  "tris": 1311,
+  "name": "Puerto Rico",
+  "label": [
+   -66.481,
+   18.235
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q1183",
+  "iso2": "PR",
+  "relief": {
+   "half": 160.05,
+   "layers": "mid"
+  }
+ },
+ "PRK": {
+  "kind": "country",
+  "centre": [
+   127.1505,
+   40.1372
+  ],
+  "area": 122246.03,
+  "main": 1,
+  "box": [
+   -251.04,
+   -272.11,
+   291.88,
+   323
+  ],
+  "full": [
+   -251.04,
+   -272.11,
+   291.88,
+   323
+  ],
+  "bevel": 3.2731,
+  "bytes": 21029,
+  "tris": 6250,
+  "name": "North Korea",
+  "label": [
+   126.445,
+   39.885
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q423",
+  "iso2": "KP",
+  "relief": {
+   "half": 332.69,
+   "layers": "high"
+  }
+ },
+ "PRT": {
+  "kind": "country",
+  "centre": [
+   -7.9822,
+   39.6545
+  ],
+  "area": 91303.49,
+  "main": 0.9626,
+  "box": [
+   -131.33,
+   -298.93,
+   147.78,
+   277.89
+  ],
+  "full": [
+   -1971.66,
+   -1036.01,
+   147.78,
+   277.89
+  ],
+  "bevel": 3.1725,
+  "bytes": 15282,
+  "tris": 4841,
+  "name": "Portugal",
+  "label": [
+   -8.272,
+   39.607
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q45",
+  "iso2": "PT",
+  "relief": {
+   "half": 307.9,
+   "layers": "mid"
+  }
+ },
+ "PRY": {
+  "kind": "country",
+  "centre": [
+   -58.4417,
+   -23.2082
+  ],
+  "area": 400857.76,
+  "main": 1,
+  "box": [
+   -433.06,
+   -488.24,
+   425.98,
+   435.82
+  ],
+  "full": [
+   -433.06,
+   -488.24,
+   425.98,
+   435.82
+  ],
+  "bevel": 5.0823,
+  "bytes": 13457,
+  "tris": 3838,
+  "name": "Paraguay",
+  "label": [
+   -60.146,
+   -21.675
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q733",
+  "iso2": "PY",
+  "relief": {
+   "half": 502.89,
+   "layers": "mid"
+  }
+ },
+ "PSE": {
+  "kind": "country",
+  "centre": [
+   35.1999,
+   31.9165
+  ],
+  "area": 6078.81,
+  "main": 1,
+  "box": [
+   -94.96,
+   -78.01,
+   35.05,
+   69.62
+  ],
+  "full": [
+   -94.96,
+   -78.01,
+   35.05,
+   69.62
+  ],
+  "bevel": 0.8119,
+  "bytes": 4680,
+  "tris": 1068,
+  "name": "Palestine",
+  "label": [
+   35.291,
+   32.047
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Indeterminate",
+  "wikidata": "Q23792",
+  "iso2": "PS",
+  "relief": {
+   "half": 97.81,
+   "layers": "mid"
+  }
+ },
+ "PYF": {
+  "kind": "country",
+  "centre": [
+   -144.9416,
+   -15.157
+  ],
+  "area": 3348.28,
+  "main": 1,
+  "box": [
+   -1025.24,
+   -1385.54,
+   1023.51,
+   796.79
+  ],
+  "full": [
+   -1025.24,
+   -1385.54,
+   1023.51,
+   796.79
+  ],
+  "bevel": 12.0028,
+  "bytes": 11293,
+  "tris": 3425,
+  "name": "French Polynesia",
+  "label": [
+   -149.462,
+   -17.628
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Dependency",
+  "wikidata": "Q30971",
+  "iso2": "PF",
+  "relief": {
+   "half": 1427.11,
+   "layers": "low"
+  }
+ },
+ "QAT": {
+  "kind": "country",
+  "centre": [
+   51.1867,
+   25.3119
+  ],
+  "area": 11172.77,
+  "main": 1,
+  "box": [
+   -43.76,
+   -83.61,
+   43.27,
+   94.32
+  ],
+  "full": [
+   -43.76,
+   -83.61,
+   43.27,
+   94.32
+  ],
+  "bevel": 0.9786,
+  "bytes": 5079,
+  "tris": 1151,
+  "name": "Qatar",
+  "label": [
+   51.144,
+   25.237
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q846",
+  "iso2": "QA",
+  "relief": {
+   "half": 97.15,
+   "layers": "low"
+  }
+ },
+ "ROU": {
+  "kind": "country",
+  "centre": [
+   24.9832,
+   45.8494
+  ],
+  "area": 235805.27,
+  "main": 1,
+  "box": [
+   -365.17,
+   -244.45,
+   369.53,
+   271.04
+  ],
+  "full": [
+   -365.17,
+   -244.45,
+   369.53,
+   271.04
+  ],
+  "bevel": 4.0409,
+  "bytes": 14523,
+  "tris": 4104,
+  "name": "Romania",
+  "label": [
+   24.973,
+   45.733
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q218",
+  "iso2": "RO",
+  "relief": {
+   "half": 380.62,
+   "layers": "mid"
+  }
+ },
+ "RUS": {
+  "kind": "country",
+  "centre": [
+   95.7383,
+   66.0631
+  ],
+  "area": 16859277.53,
+  "main": 1,
+  "box": [
+   -4071.34,
+   -1856.07,
+   3794.8,
+   2702.57
+  ],
+  "full": [
+   -4071.34,
+   -1856.07,
+   3794.8,
+   2702.57
+  ],
+  "bevel": 14,
+  "bytes": 67943,
+  "tris": 23524,
+  "name": "Russia",
+  "label": [
+   44.686,
+   58.249
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q159",
+  "iso2": "RU",
+  "relief": {
+   "half": 4193.48,
+   "layers": "high"
+  }
+ },
+ "RWA": {
+  "kind": "country",
+  "centre": [
+   29.9192,
+   -1.9927
+  ],
+  "area": 25418.23,
+  "main": 1,
+  "box": [
+   -117.97,
+   -92.75,
+   107.64,
+   103.85
+  ],
+  "full": [
+   -117.97,
+   -92.75,
+   107.64,
+   103.85
+  ],
+  "bevel": 1.2408,
+  "bytes": 6262,
+  "tris": 1498,
+  "name": "Rwanda",
+  "label": [
+   30.104,
+   -1.897
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1037",
+  "iso2": "RW",
+  "relief": {
+   "half": 121.51,
+   "layers": "high"
+  }
+ },
+ "SAC": {
+  "kind": "continent",
+  "centre": [
+   -60.4401,
+   -13.9702
+  ],
+  "area": 17744268.96,
+  "main": 1,
+  "box": [
+   -4673.4,
+   -4573.41,
+   2808.08,
+   2896.66
+  ],
+  "full": [
+   -4673.4,
+   -4573.41,
+   2808.08,
+   2896.66
+  ],
+  "bevel": 14,
+  "bytes": 53204,
+  "tris": 18341,
+  "relief": {
+   "half": 4813.6,
+   "layers": "high"
+  }
+ },
+ "SAU": {
+  "kind": "country",
+  "centre": [
+   44.6634,
+   24.0867
+  ],
+  "area": 1926005.72,
+  "main": 1,
+  "box": [
+   -988.25,
+   -856.07,
+   1129.25,
+   903.67
+  ],
+  "full": [
+   -988.25,
+   -856.07,
+   1129.25,
+   903.67
+  ],
+  "bevel": 11.6462,
+  "bytes": 14801,
+  "tris": 4547,
+  "name": "Saudi Arabia",
+  "label": [
+   44.7,
+   23.807
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q851",
+  "iso2": "SA",
+  "relief": {
+   "half": 1163.13,
+   "layers": "high"
+  }
+ },
+ "SDN": {
+  "kind": "country",
+  "centre": [
+   29.9116,
+   15.9944
+  ],
+  "area": 1851070.88,
+  "main": 1,
+  "box": [
+   -878.02,
+   -804.68,
+   918.2,
+   693.31
+  ],
+  "full": [
+   -878.02,
+   -804.68,
+   918.2,
+   693.31
+  ],
+  "bevel": 9.8792,
+  "bytes": 12038,
+  "tris": 3667,
+  "name": "Sudan",
+  "label": [
+   29.261,
+   16.331
+  ],
+  "continent": "Africa",
+  "un": "Northern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1049",
+  "iso2": "SD",
+  "relief": {
+   "half": 945.75,
+   "layers": "high"
+  }
+ },
+ "SEN": {
+  "kind": "country",
+  "centre": [
+   -14.4672,
+   14.3663
+  ],
+  "area": 196942.1,
+  "main": 1,
+  "box": [
+   -329.94,
+   -228.12,
+   335.41,
+   258.58
+  ],
+  "full": [
+   -329.94,
+   -228.12,
+   335.41,
+   258.58
+  ],
+  "bevel": 3.6594,
+  "bytes": 17418,
+  "tris": 5011,
+  "name": "Senegal",
+  "label": [
+   -14.779,
+   15.138
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1041",
+  "iso2": "SN",
+  "relief": {
+   "half": 345.47,
+   "layers": "mid"
+  }
+ },
+ "SGP": {
+  "kind": "country",
+  "centre": [
+   103.8182,
+   1.3545
+  ],
+  "area": 727.52,
+  "main": 1,
+  "box": [
+   -23.67,
+   -18.4,
+   30.05,
+   12.94
+  ],
+  "full": [
+   -23.67,
+   -18.4,
+   30.05,
+   12.94
+  ],
+  "bevel": 0.2954,
+  "bytes": 28554,
+  "tris": 9228,
+  "name": "Singapore",
+  "label": [
+   103.817,
+   1.367
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q334",
+  "iso2": "SG",
+  "relief": {
+   "half": 30.95,
+   "layers": "low"
+  }
+ },
+ "SHN": {
+  "kind": "country",
+  "centre": [
+   -10.0453,
+   -23.4755
+  ],
+  "area": 367.35,
+  "main": 1,
+  "box": [
+   -485.85,
+   -1874.86,
+   470.74,
+   1722.92
+  ],
+  "full": [
+   -485.85,
+   -1874.86,
+   470.74,
+   1722.92
+  ],
+  "bevel": 14,
+  "bytes": 1437,
+  "tris": 329,
+  "name": "Saint Helena",
+  "label": [
+   -5.713,
+   -15.95
+  ],
+  "continent": "Seven seas (open ocean)",
+  "un": "Western Africa",
+  "type": "Dependency",
+  "wikidata": "Q34497",
+  "iso2": "SH",
+  "relief": {
+   "half": 1931.11,
+   "layers": "mid"
+  }
+ },
+ "SLB": {
+  "kind": "country",
+  "centre": [
+   159.6267,
+   -8.9115
+  ],
+  "area": 27312.01,
+  "main": 1,
+  "box": [
+   -454.13,
+   -389.23,
+   998.74,
+   255.67
+  ],
+  "full": [
+   -454.13,
+   -389.23,
+   998.74,
+   255.67
+  ],
+  "bevel": 7.9908,
+  "bytes": 16641,
+  "tris": 5092,
+  "name": "Solomon Islands",
+  "label": [
+   159.17,
+   -8.03
+  ],
+  "continent": "Oceania",
+  "un": "Melanesia",
+  "type": "Sovereign country",
+  "wikidata": "Q685",
+  "iso2": "SB",
+  "relief": {
+   "half": 1028.7,
+   "layers": "mid"
+  }
+ },
+ "SLE": {
+  "kind": "country",
+  "centre": [
+   -11.7949,
+   8.5623
+  ],
+  "area": 71911.74,
+  "main": 1,
+  "box": [
+   -165.4,
+   -182.66,
+   166.36,
+   159.46
+  ],
+  "full": [
+   -165.4,
+   -182.66,
+   166.36,
+   159.46
+  ],
+  "bevel": 1.8816,
+  "bytes": 11481,
+  "tris": 3028,
+  "name": "Sierra Leone",
+  "label": [
+   -11.764,
+   8.617
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1044",
+  "iso2": "SL",
+  "relief": {
+   "half": 188.14,
+   "layers": "mid"
+  }
+ },
+ "SLV": {
+  "kind": "country",
+  "centre": [
+   -88.8703,
+   13.7363
+  ],
+  "area": 20615.9,
+  "main": 1,
+  "box": [
+   -134.37,
+   -64.03,
+   127.45,
+   78.91
+  ],
+  "full": [
+   -134.37,
+   -64.03,
+   127.45,
+   78.91
+  ],
+  "bevel": 1.44,
+  "bytes": 6873,
+  "tris": 1679,
+  "name": "El Salvador",
+  "label": [
+   -88.89,
+   13.685
+  ],
+  "continent": "North America",
+  "un": "Central America",
+  "type": "Sovereign country",
+  "wikidata": "Q792",
+  "iso2": "SV",
+  "relief": {
+   "half": 138.4,
+   "layers": "high"
+  }
+ },
+ "SMR": {
+  "kind": "country",
+  "centre": [
+   12.4632,
+   43.9383
+  ],
+  "area": 61,
+  "main": 1,
+  "box": [
+   -4.79,
+   -4.96,
+   4.23,
+   5.98
+  ],
+  "full": [
+   -4.79,
+   -4.96,
+   4.23,
+   5.98
+  ],
+  "bevel": 0.0602,
+  "bytes": 6772,
+  "tris": 1641,
+  "name": "San Marino",
+  "label": [
+   12.441,
+   43.934
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q238",
+  "iso2": "SM",
+  "relief": {
+   "half": 6.16,
+   "layers": "mid"
+  }
+ },
+ "SOM": {
+  "kind": "country",
+  "centre": [
+   45.8282,
+   6.0471
+  ],
+  "area": 641964.81,
+  "main": 1,
+  "box": [
+   -540.96,
+   -859.08,
+   611.35,
+   663.51
+  ],
+  "full": [
+   -540.96,
+   -859.08,
+   611.35,
+   663.51
+  ],
+  "bevel": 8.3743,
+  "bytes": 9495,
+  "tris": 2635,
+  "name": "Somalia",
+  "label": [
+   45.192,
+   3.569
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1045",
+  "iso2": "SO",
+  "relief": {
+   "half": 884.85,
+   "layers": "high"
+  }
+ },
+ "SOUO": {
+  "kind": "ocean",
+  "centre": [
+   0,
+   -90
+  ],
+  "area": 21931329.13,
+  "main": 1,
+  "box": [
+   -3297.75,
+   -3297.75,
+   3297.75,
+   3297.75
+  ],
+  "full": [
+   -3297.75,
+   -3297.75,
+   3297.75,
+   3297.75
+  ],
+  "bevel": 14,
+  "bytes": 57124,
+  "tris": 18493,
+  "relief": {
+   "half": 3396.68,
+   "layers": "sea"
+  }
+ },
+ "SPM": {
+  "kind": "country",
+  "centre": [
+   -56.3077,
+   46.9302
+  ],
+  "area": 242.1,
+  "main": 1,
+  "box": [
+   -6.74,
+   -19.73,
+   12.41,
+   23.47
+  ],
+  "full": [
+   -6.74,
+   -19.73,
+   12.41,
+   23.47
+  ],
+  "bevel": 0.2376,
+  "bytes": 2045,
+  "tris": 394,
+  "name": "Saint Pierre and Miquelon",
+  "label": [
+   -56.332,
+   47.04
+  ],
+  "continent": "North America",
+  "un": "Northern America",
+  "type": "Dependency",
+  "wikidata": "Q34617",
+  "iso2": "PM",
+  "relief": {
+   "half": 24.17,
+   "layers": "low"
+  }
+ },
+ "SRB": {
+  "kind": "country",
+  "centre": [
+   20.8063,
+   44.2119
+  ],
+  "area": 77470.49,
+  "main": 1,
+  "box": [
+   -152,
+   -219.44,
+   176.62,
+   218.78
+  ],
+  "full": [
+   -152,
+   -219.44,
+   176.62,
+   218.78
+  ],
+  "bevel": 2.4102,
+  "bytes": 13531,
+  "tris": 3760,
+  "name": "Serbia",
+  "label": [
+   20.788,
+   44.19
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q403",
+  "iso2": "RS",
+  "relief": {
+   "half": 226.02,
+   "layers": "high"
+  }
+ },
+ "SSD": {
+  "kind": "country",
+  "centre": [
+   30.3049,
+   7.2837
+  ],
+  "area": 629532.42,
+  "main": 1,
+  "box": [
+   -679.91,
+   -421.71,
+   622.35,
+   549.13
+  ],
+  "full": [
+   -679.91,
+   -421.71,
+   622.35,
+   549.13
+  ],
+  "bevel": 7.1624,
+  "bytes": 12518,
+  "tris": 3568,
+  "name": "South Sudan",
+  "label": [
+   30.39,
+   7.23
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q958",
+  "iso2": "SS",
+  "relief": {
+   "half": 700.31,
+   "layers": "high"
+  }
+ },
+ "STP": {
+  "kind": "country",
+  "centre": [
+   6.7264,
+   0.4442
+  ],
+  "area": 1041.8,
+  "main": 1,
+  "box": [
+   -29.43,
+   -46.71,
+   81.85,
+   139.62
+  ],
+  "full": [
+   -29.43,
+   -46.71,
+   81.85,
+   139.62
+  ],
+  "bevel": 1.0248,
+  "bytes": 2055,
+  "tris": 434,
+  "name": "São Tomé and Príncipe",
+  "label": [
+   7.021,
+   0.971
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1039",
+  "iso2": "ST",
+  "relief": {
+   "half": 143.81,
+   "layers": "mid"
+  }
+ },
+ "SUR": {
+  "kind": "country",
+  "centre": [
+   -55.9112,
+   4.1305
+  ],
+  "area": 145764.45,
+  "main": 1,
+  "box": [
+   -239.15,
+   -255.4,
+   213.32,
+   209.24
+  ],
+  "full": [
+   -239.15,
+   -255.4,
+   213.32,
+   209.24
+  ],
+  "bevel": 2.5555,
+  "bytes": 11757,
+  "tris": 3148,
+  "name": "Suriname",
+  "label": [
+   -55.911,
+   4.144
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q730",
+  "iso2": "SR",
+  "relief": {
+   "half": 263.06,
+   "layers": "mid"
+  }
+ },
+ "SVK": {
+  "kind": "country",
+  "centre": [
+   19.4703,
+   48.7107
+  ],
+  "area": 48308.25,
+  "main": 1,
+  "box": [
+   -193.94,
+   -105.65,
+   223.52,
+   99.08
+  ],
+  "full": [
+   -193.94,
+   -105.65,
+   223.52,
+   99.08
+  ],
+  "bevel": 2.296,
+  "bytes": 8898,
+  "tris": 2339,
+  "name": "Slovakia",
+  "label": [
+   19.05,
+   48.734
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q214",
+  "iso2": "SK",
+  "relief": {
+   "half": 230.23,
+   "layers": "mid"
+  }
+ },
+ "SVN": {
+  "kind": "country",
+  "centre": [
+   14.8042,
+   46.1164
+  ],
+  "area": 20276.53,
+  "main": 1,
+  "box": [
+   -110.55,
+   -76.75,
+   130.96,
+   84.15
+  ],
+  "full": [
+   -110.55,
+   -76.75,
+   130.96,
+   84.15
+  ],
+  "bevel": 1.3283,
+  "bytes": 8107,
+  "tris": 2049,
+  "name": "Slovenia",
+  "label": [
+   14.915,
+   46.061
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q215",
+  "iso2": "SI",
+  "relief": {
+   "half": 134.89,
+   "layers": "high"
+  }
+ },
+ "SWE": {
+  "kind": "country",
+  "centre": [
+   16.2774,
+   62.3811
+  ],
+  "area": 443498.55,
+  "main": 1,
+  "box": [
+   -296.24,
+   -777.91,
+   358.31,
+   745.52
+  ],
+  "full": [
+   -296.24,
+   -777.91,
+   358.31,
+   745.52
+  ],
+  "bevel": 8.3789,
+  "bytes": 27899,
+  "tris": 8886,
+  "name": "Sweden",
+  "label": [
+   19.017,
+   65.859
+  ],
+  "continent": "Europe",
+  "un": "Northern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q34",
+  "iso2": "SE",
+  "relief": {
+   "half": 801.25,
+   "layers": "mid"
+  }
+ },
+ "SWZ": {
+  "kind": "country",
+  "centre": [
+   31.48,
+   -26.561
+  ],
+  "area": 17142.68,
+  "main": 1,
+  "box": [
+   -69.38,
+   -84.07,
+   63.39,
+   91.73
+  ],
+  "full": [
+   -69.38,
+   -84.07,
+   63.39,
+   91.73
+  ],
+  "bevel": 0.9669,
+  "bytes": 2018,
+  "tris": 393,
+  "name": "Eswatini",
+  "label": [
+   31.467,
+   -26.534
+  ],
+  "continent": "Africa",
+  "un": "Southern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1050",
+  "iso2": "SZ",
+  "relief": {
+   "half": 94.48,
+   "layers": "high"
+  }
+ },
+ "SXM": {
+  "kind": "country",
+  "centre": [
+   -63.0701,
+   18.0406
+  ],
+  "area": 23.43,
+  "main": 1,
+  "box": [
+   -5.15,
+   -2.39,
+   5.56,
+   2.39
+  ],
+  "full": [
+   -5.15,
+   -2.39,
+   5.56,
+   2.39
+  ],
+  "bevel": 0.0589,
+  "bytes": 475,
+  "tris": 38,
+  "name": "Sint Maarten",
+  "label": [
+   -63.07,
+   18.041
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Country",
+  "wikidata": "Q26273",
+  "iso2": "SX",
+  "relief": {
+   "half": 5.73,
+   "layers": "low"
+  }
+ },
+ "SYC": {
+  "kind": "country",
+  "centre": [
+   52.106,
+   -6.4985
+  ],
+  "area": 437.54,
+  "main": 1,
+  "box": [
+   -647.03,
+   -365.96,
+   461.28,
+   299.78
+  ],
+  "full": [
+   -647.03,
+   -365.96,
+   461.28,
+   299.78
+  ],
+  "bevel": 6.0957,
+  "bytes": 4230,
+  "tris": 1136,
+  "name": "Seychelles",
+  "label": [
+   55.48,
+   -4.677
+  ],
+  "continent": "Seven seas (open ocean)",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1042",
+  "iso2": "SC",
+  "relief": {
+   "half": 666.44,
+   "layers": "low"
+  }
+ },
+ "SYR": {
+  "kind": "country",
+  "centre": [
+   38.4844,
+   35.0166
+  ],
+  "area": 185951.35,
+  "main": 1,
+  "box": [
+   -255.03,
+   -299.29,
+   345.33,
+   262.9
+  ],
+  "full": [
+   -255.03,
+   -299.29,
+   345.33,
+   262.9
+  ],
+  "bevel": 3.302,
+  "bytes": 8611,
+  "tris": 2259,
+  "name": "Syria",
+  "label": [
+   38.278,
+   35.007
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q858",
+  "iso2": "SY",
+  "relief": {
+   "half": 355.69,
+   "layers": "high"
+  }
+ },
+ "TCA": {
+  "kind": "country",
+  "centre": [
+   -71.8575,
+   21.7717
+  ],
+  "area": 683.9,
+  "main": 1,
+  "box": [
+   -64.61,
+   -65.37,
+   80.2,
+   21.17
+  ],
+  "full": [
+   -64.61,
+   -65.37,
+   80.2,
+   21.17
+  ],
+  "bevel": 0.7965,
+  "bytes": 50590,
+  "tris": 18256,
+  "name": "Turks and Caicos Islands",
+  "label": [
+   -71.753,
+   21.817
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q18221",
+  "iso2": "TC",
+  "relief": {
+   "half": 82.61,
+   "layers": "low"
+  }
+ },
+ "TCD": {
+  "kind": "country",
+  "centre": [
+   18.6361,
+   15.275
+  ],
+  "area": 1270721.54,
+  "main": 1,
+  "box": [
+   -558.48,
+   -866.97,
+   572.21,
+   909.53
+  ],
+  "full": [
+   -558.48,
+   -866.97,
+   572.21,
+   909.53
+  ],
+  "bevel": 9.7707,
+  "bytes": 10226,
+  "tris": 3004,
+  "name": "Chad",
+  "label": [
+   18.645,
+   15.143
+  ],
+  "continent": "Africa",
+  "un": "Middle Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q657",
+  "iso2": "TD",
+  "relief": {
+   "half": 936.82,
+   "layers": "mid"
+  }
+ },
+ "TGO": {
+  "kind": "country",
+  "centre": [
+   0.9638,
+   8.5222
+  ],
+  "area": 57101.61,
+  "main": 1,
+  "box": [
+   -123.3,
+   -269.26,
+   90.49,
+   290.69
+  ],
+  "full": [
+   -123.3,
+   -269.26,
+   90.49,
+   290.69
+  ],
+  "bevel": 3.0797,
+  "bytes": 7283,
+  "tris": 1856,
+  "name": "Togo",
+  "label": [
+   1.058,
+   8.807
+  ],
+  "continent": "Africa",
+  "un": "Western Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q945",
+  "iso2": "TG",
+  "relief": {
+   "half": 299.41,
+   "layers": "mid"
+  }
+ },
+ "THA": {
+  "kind": "country",
+  "centre": [
+   101.0007,
+   15.0773
+  ],
+  "area": 516275.75,
+  "main": 1,
+  "box": [
+   -384.8,
+   -1049.31,
+   497.8,
+   596.94
+  ],
+  "full": [
+   -384.8,
+   -1049.31,
+   497.8,
+   596.94
+  ],
+  "bevel": 9.0544,
+  "bytes": 24973,
+  "tris": 7825,
+  "name": "Thailand",
+  "label": [
+   101.073,
+   15.46
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q869",
+  "iso2": "TH",
+  "relief": {
+   "half": 1080.79,
+   "layers": "high"
+  }
+ },
+ "TJK": {
+  "kind": "country",
+  "centre": [
+   71.0291,
+   38.536
+  ],
+  "area": 142135.85,
+  "main": 1,
+  "box": [
+   -317.27,
+   -206.3,
+   365.11,
+   278.59
+  ],
+  "full": [
+   -317.27,
+   -206.3,
+   365.11,
+   278.59
+  ],
+  "bevel": 3.7531,
+  "bytes": 16563,
+  "tris": 4762,
+  "name": "Tajikistan",
+  "label": [
+   72.587,
+   38.2
+  ],
+  "continent": "Asia",
+  "un": "Central Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q863",
+  "iso2": "TJ",
+  "relief": {
+   "half": 376.06,
+   "layers": "high"
+  }
+ },
+ "TKM": {
+  "kind": "country",
+  "centre": [
+   59.4516,
+   39.1257
+  ],
+  "area": 470450.31,
+  "main": 1,
+  "box": [
+   -581.2,
+   -439.09,
+   629.98,
+   407.86
+  ],
+  "full": [
+   -581.2,
+   -439.09,
+   629.98,
+   407.86
+  ],
+  "bevel": 6.6615,
+  "bytes": 17158,
+  "tris": 5018,
+  "name": "Turkmenistan",
+  "label": [
+   58.677,
+   39.855
+  ],
+  "continent": "Asia",
+  "un": "Central Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q874",
+  "iso2": "TM",
+  "relief": {
+   "half": 648.88,
+   "layers": "high"
+  }
+ },
+ "TLS": {
+  "kind": "country",
+  "centre": [
+   125.8518,
+   -8.8242
+  ],
+  "area": 15145.19,
+  "main": 1,
+  "box": [
+   -199.88,
+   -75.66,
+   160.75,
+   76.63
+  ],
+  "full": [
+   -199.88,
+   -75.66,
+   160.75,
+   76.63
+  ],
+  "bevel": 1.9835,
+  "bytes": 5209,
+  "tris": 1248,
+  "name": "East Timor",
+  "label": [
+   125.855,
+   -8.804
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q574",
+  "iso2": "TL",
+  "relief": {
+   "half": 205.88,
+   "layers": "mid"
+  }
+ },
+ "TON": {
+  "kind": "country",
+  "centre": [
+   -174.8477,
+   -19.864
+  ],
+  "area": 684.27,
+  "main": 1,
+  "box": [
+   -140.59,
+   -276.85,
+   118.88,
+   477.6
+  ],
+  "full": [
+   -140.59,
+   -276.85,
+   118.88,
+   477.6
+  ],
+  "bevel": 4.1495,
+  "bytes": 6213,
+  "tris": 1739,
+  "name": "Tonga",
+  "label": [
+   -175.163,
+   -21.21
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Sovereign country",
+  "wikidata": "Q678",
+  "iso2": "TO",
+  "relief": {
+   "half": 491.93,
+   "layers": "low"
+  }
+ },
+ "TTO": {
+  "kind": "country",
+  "centre": [
+   -61.2587,
+   10.4686
+  ],
+  "area": 5143.65,
+  "main": 1,
+  "box": [
+   -73.35,
+   -47.36,
+   80.32,
+   98.21
+  ],
+  "full": [
+   -73.35,
+   -47.36,
+   80.32,
+   98.21
+  ],
+  "bevel": 0.8452,
+  "bytes": 3929,
+  "tris": 880,
+  "name": "Trinidad and Tobago",
+  "label": [
+   -60.918,
+   10.999
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q754",
+  "iso2": "TT",
+  "relief": {
+   "half": 101.16,
+   "layers": "mid"
+  }
+ },
+ "TUN": {
+  "kind": "country",
+  "centre": [
+   9.5578,
+   34.0888
+  ],
+  "area": 156653.36,
+  "main": 1,
+  "box": [
+   -191.78,
+   -429.12,
+   188.23,
+   362.06
+  ],
+  "full": [
+   -191.78,
+   -429.12,
+   188.23,
+   362.06
+  ],
+  "bevel": 4.3515,
+  "bytes": 10350,
+  "tris": 2719,
+  "name": "Tunisia",
+  "label": [
+   9.008,
+   33.687
+  ],
+  "continent": "Africa",
+  "un": "Northern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q948",
+  "iso2": "TN",
+  "relief": {
+   "half": 441.99,
+   "layers": "mid"
+  }
+ },
+ "TUR": {
+  "kind": "country",
+  "centre": [
+   35.1715,
+   39.1366
+  ],
+  "area": 779425.73,
+  "main": 1,
+  "box": [
+   -806.39,
+   -368.3,
+   849.94,
+   358.31
+  ],
+  "full": [
+   -806.39,
+   -368.3,
+   849.94,
+   358.31
+  ],
+  "bevel": 9.1098,
+  "bytes": 23543,
+  "tris": 7494,
+  "name": "Turkey",
+  "label": [
+   34.508,
+   39.345
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q43",
+  "iso2": "TR",
+  "relief": {
+   "half": 875.44,
+   "layers": "high"
+  }
+ },
+ "TUV": {
+  "kind": "country",
+  "centre": [
+   178.5159,
+   -7.7579
+  ],
+  "area": 23.12,
+  "main": 1,
+  "box": [
+   -264.55,
+   -185.15,
+   152.59,
+   230.62
+  ],
+  "full": [
+   -264.55,
+   -185.15,
+   152.59,
+   230.62
+  ],
+  "bevel": 2.2943,
+  "bytes": 1345,
+  "tris": 244,
+  "name": "Tuvalu",
+  "label": [
+   179.21,
+   -8.514
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Sovereign country",
+  "wikidata": "Q672",
+  "iso2": "TV",
+  "relief": {
+   "half": 272.49,
+   "layers": "low"
+  }
+ },
+ "TWN": {
+  "kind": "country",
+  "centre": [
+   120.9472,
+   23.7492
+  ],
+  "area": 36281.35,
+  "main": 1,
+  "box": [
+   -270.08,
+   -205.09,
+   106.65,
+   171.17
+  ],
+  "full": [
+   -270.08,
+   -205.09,
+   106.65,
+   171.17
+  ],
+  "bevel": 2.072,
+  "bytes": 8651,
+  "tris": 2272,
+  "name": "Taiwan",
+  "label": [
+   120.868,
+   23.652
+  ],
+  "continent": "Asia",
+  "un": "Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q865",
+  "iso2": "TW",
+  "relief": {
+   "half": 278.18,
+   "layers": "high"
+  }
+ },
+ "TZA": {
+  "kind": "country",
+  "centre": [
+   34.8023,
+   -6.2678
+  ],
+  "area": 945555.87,
+  "main": 1,
+  "box": [
+   -607.13,
+   -607.68,
+   617.84,
+   585.76
+  ],
+  "full": [
+   -607.13,
+   -607.68,
+   617.84,
+   585.76
+  ],
+  "bevel": 6.7374,
+  "bytes": 17479,
+  "tris": 5258,
+  "name": "Tanzania",
+  "label": [
+   34.959,
+   -6.052
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q924",
+  "iso2": "TZ",
+  "relief": {
+   "half": 636.38,
+   "layers": "high"
+  }
+ },
+ "UGA": {
+  "kind": "country",
+  "centre": [
+   32.3666,
+   1.2752
+  ],
+  "area": 242936.06,
+  "main": 1,
+  "box": [
+   -313.35,
+   -305.74,
+   293.36,
+   327.46
+  ],
+  "full": [
+   -313.35,
+   -305.74,
+   293.36,
+   327.46
+  ],
+  "bevel": 3.4826,
+  "bytes": 8828,
+  "tris": 2339,
+  "name": "Uganda",
+  "label": [
+   32.949,
+   1.973
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q1036",
+  "iso2": "UG",
+  "relief": {
+   "half": 337.28,
+   "layers": "high"
+  }
+ },
+ "UKR": {
+  "kind": "country",
+  "centre": [
+   31.465,
+   49.0225
+  ],
+  "area": 597213.02,
+  "main": 1,
+  "box": [
+   -686.84,
+   -512.82,
+   629.67,
+   373.5
+  ],
+  "full": [
+   -686.84,
+   -512.82,
+   629.67,
+   373.5
+  ],
+  "bevel": 7.2408,
+  "bytes": 25307,
+  "tris": 7852,
+  "name": "Ukraine",
+  "label": [
+   32.141,
+   49.725
+  ],
+  "continent": "Europe",
+  "un": "Eastern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q212",
+  "iso2": "UA",
+  "relief": {
+   "half": 707.45,
+   "layers": "mid"
+  }
+ },
+ "URY": {
+  "kind": "country",
+  "centre": [
+   -56.0243,
+   -32.79
+  ],
+  "area": 177439.63,
+  "main": 1,
+  "box": [
+   -223.68,
+   -243.26,
+   272.5,
+   299.05
+  ],
+  "full": [
+   -223.68,
+   -243.26,
+   272.5,
+   299.05
+  ],
+  "bevel": 2.9827,
+  "bytes": 9810,
+  "tris": 2592,
+  "name": "Uruguay",
+  "label": [
+   -55.967,
+   -32.961
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q77",
+  "iso2": "UY",
+  "relief": {
+   "half": 308.02,
+   "layers": "low"
+  }
+ },
+ "USA": {
+  "kind": "country",
+  "centre": [
+   -98.829,
+   39.9547
+  ],
+  "area": 9447848.18,
+  "main": 0.8399,
+  "box": [
+   -2126.27,
+   -1563.96,
+   2437.69,
+   1255.88
+  ],
+  "full": [
+   -6520.43,
+   -1563.96,
+   2437.69,
+   4401.01
+  ],
+  "bevel": 14,
+  "bytes": 75983,
+  "tris": 27982,
+  "name": "United States of America",
+  "label": [
+   -97.483,
+   39.538
+  ],
+  "continent": "North America",
+  "un": "Northern America",
+  "type": "Country",
+  "wikidata": "Q30",
+  "iso2": "US",
+  "relief": {
+   "half": 2510.82,
+   "layers": "high"
+  }
+ },
+ "UZB": {
+  "kind": "country",
+  "centre": [
+   63.3035,
+   41.7759
+  ],
+  "area": 447178.07,
+  "main": 1,
+  "box": [
+   -610.75,
+   -502.45,
+   826.21,
+   431.06
+  ],
+  "full": [
+   -610.75,
+   -502.45,
+   826.21,
+   431.06
+  ],
+  "bevel": 7.9033,
+  "bytes": 14825,
+  "tris": 4198,
+  "name": "Uzbekistan",
+  "label": [
+   64.005,
+   41.694
+  ],
+  "continent": "Asia",
+  "un": "Central Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q265",
+  "iso2": "UZ",
+  "relief": {
+   "half": 851,
+   "layers": "high"
+  }
+ },
+ "VAT": {
+  "kind": "country",
+  "centre": [
+   12.453,
+   41.9034
+  ],
+  "area": 0.51,
+  "main": 1,
+  "box": [
+   -0.6,
+   -0.35,
+   0.46,
+   0.45
+  ],
+  "full": [
+   -0.6,
+   -0.35,
+   0.46,
+   0.45
+  ],
+  "bevel": 0.0058,
+  "bytes": 1257,
+  "tris": 213,
+  "name": "Vatican City",
+  "label": [
+   12.453,
+   41.903
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Sovereign country",
+  "wikidata": "Q237",
+  "iso2": "VA",
+  "relief": {
+   "half": 0.62,
+   "layers": "low"
+  }
+ },
+ "VCT": {
+  "kind": "country",
+  "centre": [
+   -61.2034,
+   13.2161
+  ],
+  "area": 369.11,
+  "main": 1,
+  "box": [
+   -27.83,
+   -70.15,
+   8.6,
+   18.31
+  ],
+  "full": [
+   -27.83,
+   -70.15,
+   8.6,
+   18.31
+  ],
+  "bevel": 0.4865,
+  "bytes": 1835,
+  "tris": 358,
+  "name": "Saint Vincent and the Grenadines",
+  "label": [
+   -61.336,
+   13.088
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Sovereign country",
+  "wikidata": "Q757",
+  "iso2": "VC",
+  "relief": {
+   "half": 72.25,
+   "layers": "mid"
+  }
+ },
+ "VEN": {
+  "kind": "country",
+  "centre": [
+   -66.158,
+   7.1259
+  ],
+  "area": 916571.44,
+  "main": 1,
+  "box": [
+   -793.58,
+   -719.74,
+   697.54,
+   953.8
+  ],
+  "full": [
+   -793.58,
+   -719.74,
+   697.54,
+   953.8
+  ],
+  "bevel": 9.2045,
+  "bytes": 26355,
+  "tris": 8222,
+  "name": "Venezuela",
+  "label": [
+   -64.599,
+   7.182
+  ],
+  "continent": "South America",
+  "un": "South America",
+  "type": "Sovereign country",
+  "wikidata": "Q717",
+  "iso2": "VE",
+  "relief": {
+   "half": 982.41,
+   "layers": "high"
+  }
+ },
+ "VGB": {
+  "kind": "country",
+  "centre": [
+   -64.503,
+   18.5098
+  ],
+  "area": 145.4,
+  "main": 1,
+  "box": [
+   -28.58,
+   -19.48,
+   24.47,
+   26.3
+  ],
+  "full": [
+   -28.58,
+   -19.48,
+   24.47,
+   26.3
+  ],
+  "bevel": 0.2918,
+  "bytes": 2141,
+  "tris": 415,
+  "name": "British Virgin Islands",
+  "label": [
+   -64.637,
+   18.427
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q25305",
+  "iso2": "VG",
+  "relief": {
+   "half": 29.44,
+   "layers": "low"
+  }
+ },
+ "VIR": {
+  "kind": "country",
+  "centre": [
+   -64.7975,
+   17.9801
+  ],
+  "area": 355.89,
+  "main": 1,
+  "box": [
+   -25.75,
+   -33.06,
+   25.22,
+   45.21
+  ],
+  "full": [
+   -25.75,
+   -33.06,
+   25.22,
+   45.21
+  ],
+  "bevel": 0.4305,
+  "bytes": 1750,
+  "tris": 336,
+  "name": "United States Virgin Islands",
+  "label": [
+   -64.779,
+   17.747
+  ],
+  "continent": "North America",
+  "un": "Caribbean",
+  "type": "Dependency",
+  "wikidata": "Q11703",
+  "iso2": "VI",
+  "relief": {
+   "half": 46.57,
+   "layers": "low"
+  }
+ },
+ "VNM": {
+  "kind": "country",
+  "centre": [
+   106.3477,
+   16.5401
+  ],
+  "area": 329986.93,
+  "main": 1,
+  "box": [
+   -435.21,
+   -885.48,
+   339.16,
+   758.9
+  ],
+  "full": [
+   -435.21,
+   -885.48,
+   339.16,
+   758.9
+  ],
+  "bevel": 9.0441,
+  "bytes": 27990,
+  "tris": 8832,
+  "name": "Vietnam",
+  "label": [
+   105.387,
+   21.715
+  ],
+  "continent": "Asia",
+  "un": "South-Eastern Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q881",
+  "iso2": "VN",
+  "relief": {
+   "half": 912.04,
+   "layers": "high"
+  }
+ },
+ "VUT": {
+  "kind": "country",
+  "centre": [
+   167.6898,
+   -16.1915
+  ],
+  "area": 12338.82,
+  "main": 1,
+  "box": [
+   -126.69,
+   -452.77,
+   230.68,
+   347.27
+  ],
+  "full": [
+   -126.69,
+   -452.77,
+   230.68,
+   347.27
+  ],
+  "bevel": 4.4003,
+  "bytes": 11901,
+  "tris": 3363,
+  "name": "Vanuatu",
+  "label": [
+   166.909,
+   -15.372
+  ],
+  "continent": "Oceania",
+  "un": "Melanesia",
+  "type": "Sovereign country",
+  "wikidata": "Q686",
+  "iso2": "VU",
+  "relief": {
+   "half": 466.35,
+   "layers": "mid"
+  }
+ },
+ "WLF": {
+  "kind": "country",
+  "centre": [
+   -177.0548,
+   -13.739
+  ],
+  "area": 139.84,
+  "main": 1,
+  "box": [
+   -121.88,
+   -64.79,
+   100.57,
+   58.76
+  ],
+  "full": [
+   -121.88,
+   -64.79,
+   100.57,
+   58.76
+  ],
+  "bevel": 1.2235,
+  "bytes": 1025,
+  "tris": 168,
+  "name": "Wallis and Futuna",
+  "label": [
+   -178.137,
+   -14.286
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Dependency",
+  "wikidata": "Q35555",
+  "iso2": "WF",
+  "relief": {
+   "half": 125.54,
+   "layers": "low"
+  }
+ },
+ "WSM": {
+  "kind": "country",
+  "centre": [
+   -172.1617,
+   -13.7547
+  ],
+  "area": 2790.78,
+  "main": 1,
+  "box": [
+   -67.12,
+   -33.26,
+   78.11,
+   32.45
+  ],
+  "full": [
+   -67.12,
+   -33.26,
+   78.11,
+   32.45
+  ],
+  "bevel": 0.7988,
+  "bytes": 2956,
+  "tris": 642,
+  "name": "Samoa",
+  "label": [
+   -172.438,
+   -13.639
+  ],
+  "continent": "Oceania",
+  "un": "Polynesia",
+  "type": "Sovereign country",
+  "wikidata": "Q683",
+  "iso2": "WS",
+  "relief": {
+   "half": 80.45,
+   "layers": "high"
+  }
+ },
+ "XKX": {
+  "kind": "country",
+  "centre": [
+   20.8738,
+   42.5723
+  ],
+  "area": 10895.01,
+  "main": 1,
+  "box": [
+   -69.36,
+   -80.96,
+   73.52,
+   76.82
+  ],
+  "full": [
+   -69.36,
+   -80.96,
+   73.52,
+   76.82
+  ],
+  "bevel": 0.8678,
+  "bytes": 5336,
+  "tris": 1216,
+  "name": "Kosovo",
+  "label": [
+   20.861,
+   42.594
+  ],
+  "continent": "Europe",
+  "un": "Southern Europe",
+  "type": "Disputed",
+  "wikidata": "Q1246",
+  "iso2": "XK",
+  "relief": {
+   "half": 83.39,
+   "layers": "high"
+  }
+ },
+ "YEM": {
+  "kind": "country",
+  "centre": [
+   47.5718,
+   15.9134
+  ],
+  "area": 454649.97,
+  "main": 1,
+  "box": [
+   -538.88,
+   -414.61,
+   756.12,
+   347.81
+  ],
+  "full": [
+   -538.88,
+   -414.61,
+   756.12,
+   347.81
+  ],
+  "bevel": 7.1225,
+  "bytes": 11166,
+  "tris": 3107,
+  "name": "Yemen",
+  "label": [
+   45.874,
+   15.328
+  ],
+  "continent": "Asia",
+  "un": "Western Asia",
+  "type": "Sovereign country",
+  "wikidata": "Q805",
+  "iso2": "YE",
+  "relief": {
+   "half": 778.8,
+   "layers": "high"
+  }
+ },
+ "ZAF": {
+  "kind": "country",
+  "centre": [
+   25.2668,
+   -28.985
+  ],
+  "area": 1221447.35,
+  "main": 0.9997,
+  "box": [
+   -857.22,
+   -659.98,
+   755.81,
+   754.21
+  ],
+  "full": [
+   -857.22,
+   -2049.55,
+   978.11,
+   754.21
+  ],
+  "bevel": 8.8717,
+  "bytes": 18749,
+  "tris": 6112,
+  "name": "South Africa",
+  "label": [
+   23.666,
+   -29.709
+  ],
+  "continent": "Africa",
+  "un": "Southern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q258",
+  "iso2": "ZA",
+  "relief": {
+   "half": 882.94,
+   "layers": "high"
+  }
+ },
+ "ZMB": {
+  "kind": "country",
+  "centre": [
+   27.8081,
+   -13.4573
+  ],
+  "area": 754730.3,
+  "main": 1,
+  "box": [
+   -631.15,
+   -512.98,
+   641.08,
+   583.28
+  ],
+  "full": [
+   -631.15,
+   -512.98,
+   641.08,
+   583.28
+  ],
+  "bevel": 6.9973,
+  "bytes": 15799,
+  "tris": 4638,
+  "name": "Zambia",
+  "label": [
+   26.395,
+   -14.661
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q953",
+  "iso2": "ZM",
+  "relief": {
+   "half": 660.31,
+   "layers": "high"
+  }
+ },
+ "ZWE": {
+  "kind": "country",
+  "centre": [
+   29.8514,
+   -18.9953
+  ],
+  "area": 390528.28,
+  "main": 1,
+  "box": [
+   -490.04,
+   -378.86,
+   336.76,
+   375.85
+  ],
+  "full": [
+   -490.04,
+   -378.86,
+   336.76,
+   375.85
+  ],
+  "bevel": 4.5474,
+  "bytes": 10951,
+  "tris": 3050,
+  "name": "Zimbabwe",
+  "label": [
+   29.925,
+   -18.912
+  ],
+  "continent": "Africa",
+  "un": "Eastern Africa",
+  "type": "Sovereign country",
+  "wikidata": "Q954",
+  "iso2": "ZW",
+  "relief": {
+   "half": 504.74,
+   "layers": "mid"
+  }
+ }
+}

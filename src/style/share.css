@@ -1,0 +1,18 @@
+.share { width: min(46rem, 100vw - 1.5rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 0; border: 0; border-radius: 20px; background: var(--sheet-snow); color: var(--ink); box-shadow: 0 30px 80px -20px oklch(0.2 0.06 255 / 0.55); overflow: auto; }
+.share::backdrop { background: color-mix(in oklch, var(--ink) 38%, transparent); }
+:root[data-theme='night'] .share::backdrop { background: oklch(0.1 0.03 260 / 0.66); }
+.share[open] { animation: rise-in 0.28s var(--ease); }
+.share .inside { padding: 1.1rem 1.4rem 1.4rem; display: grid; gap: 0.9rem; justify-items: start; }
+.share header { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+.share h2 { font-size: 1.42rem; }
+.share .x { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; margin-right: -0.5rem; }
+.share .x:hover { background: var(--soft); }
+.share .x svg { width: 22px; }
+.share .switch { background: var(--soft); }
+.shot { justify-self: center; width: 100%; height: min(24.5rem, 52dvh); display: grid; place-items: center; }
+.shot canvas { max-width: 100%; max-height: 100%; min-height: 0; border-radius: 10px; box-shadow: var(--raise); }
+.shot.empty { background: var(--soft); border-radius: 10px; }
+.acts { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.share .button.plain { background: var(--soft); }
+.said { min-height: 1.6em; color: var(--ink-2); overflow-wrap: anywhere; }
+@media (max-width: 560px) { .share { width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; margin: 0; } }
