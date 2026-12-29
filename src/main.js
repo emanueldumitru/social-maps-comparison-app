@@ -150,7 +150,9 @@ async function start() {
   await Promise.all([stage.load(), document.fonts?.ready]);
   director.mode = 'globe';
   paint(); size();
-  new ResizeObserver(size).observe(canvas); new ResizeObserver(() => director.setRegion(region())).observe($('say'));
+  // In the next frame: measuring may change the very sizes that are being reported.
+  const soon = (job) => { let due = 0; return () => { due ||= requestAnimationFrame(() => { due = 0; job(); }); }; };
+  new ResizeObserver(soon(size)).observe(canvas); new ResizeObserver(soon(() => director.setRegion(region()))).observe($('say'));
   gsap.ticker.add(() => stage.tick());
   listen(canvas, stage, director, { onTap: tap, onHover: point });
   director.addEventListener('settled', () => { if (state.mode === 'fill' && !fit) startFill(); });
