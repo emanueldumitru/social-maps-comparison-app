@@ -41,10 +41,10 @@ export function createMoney() {
       const part = (k, v, text) => h('span', { class: k, style: { width: `${v}%` }, title: `${text}: ${pct(v)}` }, v > 9 ? h('b', {}, pct(v, 0)) : null);
       return h('div', { class: `slip ${side}` }, h('h4', {}, places[code].name),
         h('div', { class: 'bar_' }, part('net', net, 'Paid out'), part('tax', tax, 'Income tax'), part('social', social, 'Social security')),
-        h('p', {}, ...rich(`Paid **${cash(Math.round(w.gross / 12), c)}** a month before tax, of which **${cash(Math.round(w.net / 12), c)}** arrive${usd && c !== 'USD' ? `, about $${num(Math.round(usd / 10) * 10)}` : ''}. ${pct(tax, 0)} goes to income tax, ${pct(social, 0)} to social security.`)));
+        h('p', {}, ...rich(w.net >= w.gross ? `Paid **${cash(Math.round(w.gross / 12), c)}** a month${usd && c !== 'USD' ? `, about $${num(Math.round(usd / 10) * 10)}` : ''}. The OECD counts no income tax and no social security on a wage of this size.` : `Paid **${cash(Math.round(w.gross / 12), c)}** a month before tax, of which **${cash(Math.round(w.net / 12), c)}** arrive${usd && c !== 'USD' ? `, about $${num(Math.round(usd / 10) * 10)}` : ''}. ${pct(tax, 0)} goes to income tax, ${pct(social, 0)} to social security.`)));
     };
     wages.replaceChildren(h('h3', {}, 'What is left of an average wage'), h('p', { class: 'keys tints' }, h('span', { class: 'net' }, h('i'), 'Paid out'), h('span', { class: 'tax' }, h('i'), 'Income tax'), h('span', { class: 'social' }, h('i'), 'Social security')), ...codes.map(one),
-      h('figcaption', { class: 'caption' }, `A single person without children on the average full-time wage, ${[...new Set(list.filter(Boolean).map((w) => w.year))].join(' and ')}. What the employer pays on top is not included.`));
+      h('figcaption', { class: 'caption' }, `A single person without children on the average full-time wage, ${[...new Set(list.filter(Boolean).map((w) => w.year))].join(' and ')}. What the employer pays on top is not included, nor are compulsory payments into private pension or health funds.`));
   }
 
   function exchange(codes) {
@@ -59,7 +59,7 @@ export function createMoney() {
     }
     const tax = codes.map((c) => live.corporate?.[c]);
     if (tax.some(Boolean)) bits.push(h('div', {}, h('h3', {}, 'Tax on company profits'), h('dl', { class: 'two' }, codes.map((c, i) => h('div', { class: i ? 'b' : 'a' }, h('dt', {}, places[c].name), h('dd', {}, tax[i] ? pct(tax[i].rate, tax[i].rate % 1 ? 1 : 0) : 'not listed'))))));
-    const pace = [['imf:NGDP_RPCH', 'Growth this year'], ['imf:PCPIPCH', 'Inflation this year'], ['imf:GGXWDG_NGDP', 'Public debt, share of GDP']].map(([id, name]) => { const f = codes.map((c) => figure(id, c)); return f.some(Boolean) ? h('div', {}, h('h3', {}, name), h('dl', { class: 'two' }, codes.map((c, i) => h('div', { class: i ? 'b' : 'a' }, h('dt', {}, places[c].name), h('dd', {}, f[i] ? pct(f[i].v, id.endsWith('GDP') ? 0 : 1) : 'not listed'))))) : null; });
+    const pace = [['imf:NGDP_RPCH', 'Growth in'], ['imf:PCPIPCH', 'Inflation in'], ['imf:GGXWDG_NGDP', 'Public debt, share of GDP in']].map(([id, name]) => { const f = codes.map((c) => figure(id, c)), year = Math.max(...f.map((x) => x?.year ?? 0)); return f.some(Boolean) ? h('div', {}, h('h3', {}, `${name} ${year}`), h('dl', { class: 'two' }, codes.map((c, i) => h('div', { class: i ? 'b' : 'a' }, h('dt', {}, places[c].name), h('dd', {}, f[i] ? [pct(f[i].v, id.endsWith('GDP') ? 0 : 1), f[i].year < year ? h('small', {}, ` in ${f[i].year}`) : null] : 'not listed'))))) : null; });
     rate.replaceChildren(...bits, ...pace.filter(Boolean));
   }
 

@@ -2,6 +2,7 @@
 // installation has data before its first sync, and still has it if a source is down.
 //
 //   node tools/build-seed.mjs          fetch what is older than its time to live
+//   node tools/build-seed.mjs --all    fetch everything again
 //   node tools/build-seed.mjs --pack   only write the seed from what is stored
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,7 +19,7 @@ const ids = Object.fromEntries(Object.entries(geo).filter(([, g]) => g.wikidata)
 const store = openStore(path.join(ROOT, 'var'));
 const t0 = Date.now();
 const sync = createSync(store, { places, ids, log: (m) => console.log('  ', m) });
-if (!process.argv.includes('--pack')) { const r = await sync.refresh({ parallel: 5 }); console.log(`${r.good} of ${r.asked} fetched in ${((Date.now() - t0) / 1000).toFixed(0)} s`); }
+if (!process.argv.includes('--pack')) { const r = await sync.refresh({ parallel: 5, force: process.argv.includes('--all') }); console.log(`${r.good} of ${r.asked} fetched in ${((Date.now() - t0) / 1000).toFixed(0)} s`); }
 const seed = packSeed(store, sync);
 const file = path.join(ROOT, 'server', 'seed.json.gz');
 fs.writeFileSync(file, zlib.gzipSync(JSON.stringify(seed), { level: 9 }));

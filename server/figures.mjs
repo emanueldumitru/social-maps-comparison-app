@@ -8,9 +8,14 @@ const FALLBACK = { LP: 'imf:LP', NGDPD: 'imf:NGDPD', NGDPDPC: 'imf:NGDPDPC', PPP
 export function latest(store, metric, places) {
   const out = {};
   for (const r of store.latest(metric.id)) out[r.place] = [r.value, r.year];
-  if (metric.imf) for (const r of store.latest(FALLBACK[metric.imf])) if (!out[r.place] && places[r.place]) out[r.place] = [r.value, r.year, 1];
+  if (!metric.imf) return out;
+  // The IMF looks ahead: take its figure for the year that the others have, not its newest forecast.
+  const usual = usualYear(out) || Infinity;
+  for (const { place } of store.latest(FALLBACK[metric.imf])) if (!out[place] && places[place]) { const all = store.series(FALLBACK[metric.imf], place), r = all.findLast((x) => x.year <= usual) ?? all[0]; out[place] = [r.value, r.year, 1]; }
   return out;
 }
+/** The year that most places have. */
+function usualYear(of) { const n = {}; for (const [, y] of Object.values(of)) n[y] = (n[y] ?? 0) + 1; return Number(Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 0); }
 
 /**
  * One number for a group of places, or null when too little of the group is covered
@@ -47,8 +52,7 @@ export function world(store, places) {
   for (const m of live) {
     for (const [c, p] of Object.entries(places)) if (p.members) { delete of[m.id][c]; }
     const groups = Object.entries(places).filter(([, p]) => p.members).map(([c, p]) => [c, together(m, p.members, of, places)]);
-    const years = {}; for (const [, y] of Object.values(of[m.id])) years[y] = (years[y] ?? 0) + 1;
-    const usual = Number(Object.entries(years).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 0);
+    const usual = usualYear(of[m.id]);
     const s = store.source(m.id), values = {};
     for (const [c, [v, y, how]] of Object.entries(of[m.id])) if (places[c]) values[c] = how ? [six(v), y, how] : y === usual ? six(v) : [six(v), y];
     for (const [c, g] of groups) if (g) values[c] = [six(g[0]), g[1]];

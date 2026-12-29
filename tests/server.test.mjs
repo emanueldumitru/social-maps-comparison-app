@@ -6,6 +6,10 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { create } from '../server/index.mjs';
+import { openStore } from '../server/db.mjs';
+import { documents } from '../server/sources.mjs';
+import { latest } from '../server/figures.mjs';
+import { METRICS } from '../shared/metrics.js';
 import { places } from './help.mjs';
 
 const down = async () => { throw new Error('the source is down'); };
@@ -29,6 +33,35 @@ test('an empty store starts from the figures that travel with the code', async (
   assert.ok(Math.abs(value(w, 'SP.POP.TOTL', 'ROU') / 19e6 - 1) < 0.05);
   assert.equal(countries.filter((c) => value(w, 'SP.POP.TOTL', c) === undefined && c !== 'ATA').filter((c) => !['HMD', 'ATF', 'IOT', 'SGS', 'UMI', 'BVT'].includes(c)).join(), '', 'everyone who has people has a population');
   assert.ok(Object.keys(w.leaders).length > 180); assert.ok(Object.keys(w.rates.usd).length > 140); assert.ok(Object.keys(w.pay).length >= 25); assert.ok(Object.keys(w.ages.share).length > 200);
+});
+
+test('a release brings newer figures along, and leaves newer ones in the store alone', async (t) => {
+  const s = await start(t, { prepare: (dir) => {
+    const store = openStore(dir);
+    store.save('SP.POP.TOTL', [['ROU', 2001, 1]], 'long ago', 1000); store.setDoc('rates', { day: 'long ago', usd: {} }, 1000);
+    store.save('NY.GDP.MKTP.CD', [['ROU', 2029, 7]], 'just now', Date.now() + 9e8); store.setDoc('leaders', { ROU: { state: { name: 'Somebody New' } } }, Date.now() + 9e8);
+    store.close();
+  } });
+  const w = await s.json('world');
+  assert.ok(value(w, 'SP.POP.TOTL', 'ROU') > 1e7); assert.ok(w.rates.usd.RON > 1);
+  assert.equal(value(w, 'NY.GDP.MKTP.CD', 'ROU'), 7); assert.equal(w.leaders.ROU.state.name, 'Somebody New');
+});
+
+test('a place that only the IMF covers is shown for the same year as the others', () => {
+  const rows = { 'SP.POP.TOTL': [['ROU', 2025, 19e6], ['FRA', 2025, 68e6]], 'imf:LP': [['TWN', 2024, 23.4e6], ['TWN', 2025, 23.3e6], ['TWN', 2027, 23.1e6], ['ROU', 2027, 18e6]] };
+  const store = { latest: (id) => Object.values(Object.fromEntries(rows[id].map(([place, year, value]) => [place, { place, year, value }]))), series: (id, place) => rows[id].filter((r) => r[0] === place).map(([, year, value]) => ({ year, value })) };
+  assert.deepEqual(latest(store, METRICS.find((m) => m.id === 'SP.POP.TOTL'), places), { ROU: [19e6, 2025], FRA: [68e6, 2025], TWN: [23.3e6, 2025, 1] });
+});
+
+test('wages come from one year, the last one that is complete', async (t) => {
+  const year = new Date().getUTCFullYear(), codes = Object.keys(places).filter((c) => places[c].kind === 'country').slice(0, 30), real = globalThis.fetch;
+  const line = (REF_AREA, MEASURE, UNIT_MEASURE, value) => ({ dimensions: { REF_AREA, MEASURE, UNIT_MEASURE }, period: [year - 9, year - 2, year - 1, year].map(String), value });
+  const docs = [...codes, 'EU22OECD'].flatMap((c) => [line(c, 'GEBT', 'XDC', [1, 1000, 1100.4, 1200]), line(c, 'NIAT', 'XDC', [1, 700, 800.2, 'NA']), line(c, 'AV_R_EMPEE_SSC', 'PT_WG_EARN_G', [1, 10, 11, 12])]);
+  t.after(() => { globalThis.fetch = real; });
+  globalThis.fetch = async (url) => { assert.match(String(url), /^https:\/\/api\.db\.nomics\.world\//); return Response.json({ series: { num_found: docs.length, docs } }); };
+  const out = await documents(new Set(Object.keys(places)), {}).wages.load();
+  assert.equal(Object.keys(out).length, 30); assert.deepEqual(out[codes[0]], { year: year - 1, gross: 1100, net: 800, social: 11, from: 'OECD' });
+  docs.length = 3; await assert.rejects(documents(new Set(Object.keys(places)), {}).wages.load(), /too few/);
 });
 
 test('a union is the sum of its members, and an average is weighted by people', async (t) => {

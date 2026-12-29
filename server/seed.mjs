@@ -14,15 +14,15 @@ export function packSeed(store, { sets, docs }) {
   return out;
 }
 
-/** Fills an empty store. What is already there is never overwritten. */
+/** Fills an empty store, and after a release brings what is newer in the seed than in the store. */
 export function plantSeed(store, file) {
   const seed = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)));
   let planted = 0;
   for (const [id, set] of Object.entries(seed.sets)) {
-    if (store.source(id)?.fetched) continue;
+    if ((store.source(id)?.fetched ?? 0) >= set.fetched) continue;
     const rows = Object.entries(set.rows).flatMap(([place, [first, ...values]]) => values.map((v, i) => [place, first + i, v]).filter((r) => r[2] !== null));
     store.save(id, rows, set.updated, set.fetched); planted++;
   }
-  for (const [id, doc] of Object.entries(seed.docs)) if (!store.doc(id)) { store.setDoc(id, doc.body, doc.fetched); store.save(`doc:${id}`, [], null, doc.fetched); planted++; }
+  for (const [id, doc] of Object.entries(seed.docs)) if ((store.doc(id)?.fetched ?? 0) < doc.fetched) { store.setDoc(id, doc.body, doc.fetched); store.save(`doc:${id}`, [], null, doc.fetched); planted++; }
   return planted;
 }

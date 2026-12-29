@@ -33,11 +33,10 @@ async function worldBank(id, since, known) {
   return { updated: meta.lastupdated, rows: out };
 }
 
-/** IMF, World Economic Outlook: estimates for this year, and Taiwan, which the World Bank leaves out. */
+/** IMF, World Economic Outlook: its estimates for the current year. */
 const IMF_CODES = { KOS: 'XKX', WBG: 'PSE' };
-async function imf(indicator, known) {
-  const year = new Date().getUTCFullYear();
-  const url = `https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/.${indicator}.A?startPeriod=${year - 3}&endPeriod=${year}`;
+async function outlook(indicator, known, { of = '', since }) {
+  const url = `https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/${of}.${indicator}.A?startPeriod=${since}&endPeriod=${new Date().getUTCFullYear()}`;
   const body = await get(url, { headers: { accept: 'application/vnd.sdmx.data+json;version=1.0.0-wd, application/json' }, timeout: 60000 });
   const data = body.data ?? body, structure = data.structure ?? data.structures[0];
   const at = structure.dimensions.series.findIndex((d) => d.id === 'COUNTRY'), countries = structure.dimensions.series[at].values.map((v) => v.id), years = structure.dimensions.observation[0].values.map((v) => Number(v.id));
@@ -47,8 +46,17 @@ async function imf(indicator, known) {
     if (!known.has(code)) continue;
     for (const [i, [v]] of Object.entries(series.observations)) if (v !== null && v !== '' && Number.isFinite(Number(v))) out.push([code, years[Number(i)], six(v)]);
   }
-  if (out.length < 100) throw new Error(`IMF sent only ${out.length} figures`);
-  return { updated: null, rows: out };
+  return out;
+}
+async function imf(indicator, known) {
+  const rows = await outlook(indicator, known, { since: new Date().getUTCFullYear() - 3 });
+  if (rows.length < 100) throw new Error(`IMF sent only ${rows.length} figures`);
+  return { updated: null, rows };
+}
+/** The same where it fills what the World Bank leaves out: Taiwan above all, which gets its whole history. */
+async function stopgap(indicator, known) {
+  const { rows } = await imf(indicator, known), past = await outlook(indicator, known, { of: 'TWN', since: 1980 });
+  return { updated: null, rows: [...rows.filter(([code]) => code !== 'TWN'), ...past] };
 }
 
 /** UNDP's Human Development Index, as published by Our World in Data (CC BY). */
@@ -67,7 +75,7 @@ export function figures(known) {
   return [
     ...METRICS.filter((m) => isBank(m.id)).map((m) => ({ id: m.id, ttl: 7 * DAY, load: () => worldBank(m.id, m.since, known) })),
     ...METRICS.filter((m) => m.id.startsWith('imf:')).map((m) => ({ id: m.id, ttl: 7 * DAY, load: () => imf(m.id.slice(4), known) })),
-    ...extra.map((x) => ({ id: `imf:${x}`, ttl: 7 * DAY, load: () => imf(x, known) })),
+    ...extra.map((x) => ({ id: `imf:${x}`, ttl: 7 * DAY, load: () => stopgap(x, known) })),
     { id: 'owid:hdi', ttl: 30 * DAY, load: () => hdi(known) }
   ];
 }
@@ -96,13 +104,24 @@ async function leaders(ids) {
 }
 
 /**
- * A table from the OECD, or the part of it that `key` picks. Its server answers one form of a question while
+ * Some rows of an OECD table (CC BY 4.0), its latest years, through DB.nomics, which republishes official
+ * statistics. The OECD's own server fails when it is asked for only a part of a table.
+ */
+async function picked(name, dimensions) {
+  const { series } = await get(`https://api.db.nomics.world/v22/series/OECD/${name}?observations=1&limit=1000&dimensions=${encodeURIComponent(JSON.stringify(dimensions))}`, { timeout: 60000 });
+  if (series.num_found > series.docs.length) throw new Error(`only ${series.docs.length} of ${series.num_found} rows of the OECD's table came`);
+  const since = new Date().getUTCFullYear() - 3;
+  return series.docs.flatMap((d) => d.period.map((p, i) => ({ ...d.dimensions, year: Number(p), value: d.value[i] }))).filter((r) => r.year >= since && typeof r.value === 'number');
+}
+
+/**
+ * A whole table from the OECD itself, where it is some months newer. It answers one form of the question while
  * another fails, so there are three. It allows 60 requests an hour, so a refusal ends the matter at once.
  */
-async function oecd(flow, version, since, key = 'all') {
+async function whole(name, version, since) {
   let failure;
   for (const [v, year] of [[version, since + 1], [version, since], ['', since]]) {
-    try { return table(await get(`https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,${flow},${v}/${key}?startPeriod=${year}&dimensionAtObservation=AllDimensions&format=csvfilewithlabels`, { type: 'text', timeout: 60000 })); }
+    try { return table(await get(`https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,${name},${v}/all?startPeriod=${year}&dimensionAtObservation=AllDimensions&format=csvfilewithlabels`, { type: 'text', timeout: 60000 })).map((r) => ({ ...r, year: Number(r.TIME_PERIOD), value: r.OBS_VALUE === '' ? NaN : Number(r.OBS_VALUE) })); }
     catch (error) { failure = error; if (/ 429$/.test(error.message)) break; await new Promise((r) => { setTimeout(r, 1200); }); }
   }
   throw failure;
@@ -111,47 +130,40 @@ async function oecd(flow, version, since, key = 'all') {
 /** What is left of an average wage in the EU (Eurostat). */
 const EURO = { EL: 'GRC', UK: 'GBR', BE: 'BEL', BG: 'BGR', CZ: 'CZE', DK: 'DNK', DE: 'DEU', EE: 'EST', IE: 'IRL', ES: 'ESP', FR: 'FRA', HR: 'HRV', IT: 'ITA', CY: 'CYP', LV: 'LVA', LT: 'LTU', LU: 'LUX', HU: 'HUN', MT: 'MLT', NL: 'NLD', AT: 'AUT', PL: 'POL', PT: 'PRT', RO: 'ROU', SI: 'SVN', SK: 'SVK', FI: 'FIN', SE: 'SWE', IS: 'ISL', NO: 'NOR', CH: 'CHE', TR: 'TUR' };
 async function earnings() {
-  const out = {}, j = await get(`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_nt_net?format=JSON&lang=EN&currency=NAC&ecase=P1_NCH_AW100&sinceTimePeriod=${new Date().getUTCFullYear() - 2}`);
+  const out = {}, j = await get(`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_nt_net?format=JSON&lang=EN&currency=NAC&ecase=P1_NCH_AW100&sinceTimePeriod=${new Date().getUTCFullYear() - 3}`);
   {
     const size = j.size, cat = (d) => j.dimension[d].category.index, stride = size.map((_, i) => size.slice(i + 1).reduce((a, b) => a * b, 1));
     const read = (part, geo, time) => j.value[j.id.reduce((s, d, i) => s + stride[i] * ({ estruct: cat('estruct')[part], geo: cat('geo')[geo], time: cat('time')[time] }[d] ?? 0), 0)];
     for (const geo of Object.keys(cat('geo'))) for (const time of Object.keys(cat('time')).sort()) {
-      const code = EURO[geo], gross = read('GRS', geo, time), net = read('NET', geo, time), tax = read('TAX', geo, time), social = read('SOC', geo, time);
-      if (code && gross > 0 && net > 0) out[code] = { year: Number(time), gross: Math.round(gross), net: Math.round(net), tax: six(tax / gross * 100), social: six(social / gross * 100), from: 'Eurostat' };
+      const code = EURO[geo], gross = read('GRS', geo, time), net = read('NET', geo, time), social = read('SOC', geo, time);
+      if (code && gross > 0 && net > 0) out[code] = { year: Number(time), gross: Math.round(gross), net: Math.round(net), social: six(social / gross * 100), from: 'Eurostat' };
     }
   }
   if (Object.keys(out).length < 20) throw new Error('Eurostat sent too few countries');
   return out;
 }
 
-/** The same for the OECD's members, from its Taxing Wages report. */
+/** The same for the OECD's members, from its Taxing Wages report: one person without children on the average wage. */
 async function wages(known) {
-  const out = {};
-  {
-    const found = {};
-    // One person without children on the average wage: before tax, after it, and what takes the difference.
-    const key = '.GEBT+NIAT+AV_ITR+AV_R_EMPEE_SSC+AV_R_EMPER_SSC..S_C0.AW100..A';
-    for (const r of await oecd('DSD_TAX_WAGES_COMP@DF_TW_COMP', '2.1', new Date().getUTCFullYear() - 2, key)) {
-      if (r.HOUSEHOLD_TYPE !== 'S_C0' || r.INCOME_PRINCIPAL !== 'AW100' || !known.has(r.REF_AREA)) continue;
-      const y = ((found[r.REF_AREA] ??= {})[r.TIME_PERIOD] ??= {}), v = Number(r.OBS_VALUE);
-      const k = { 'GEBT/XDC': 'gross', 'NIAT/XDC': 'net', 'GEBT/USD_PPP': 'grossPpp', 'NIAT/USD_PPP': 'netPpp', 'AV_ITR/PT_WG_EARN_G': 'tax', 'AV_R_EMPEE_SSC/PT_WG_EARN_G': 'social', 'AV_R_EMPER_SSC/PT_WG_EARN_G': 'employer' }[`${r.MEASURE}/${r.UNIT_MEASURE}`];
-      if (k) y[k] = k.startsWith('gross') || k.startsWith('net') ? Math.round(v) : six(v);
-    }
-    for (const [code, years] of Object.entries(found)) { const last = Object.keys(years).sort().findLast((y) => years[y].gross && years[y].net); if (last) out[code] = { year: Number(last), ...years[last], from: 'OECD' }; }
+  const found = {}, out = {};
+  const part = { 'GEBT/XDC': 'gross', 'NIAT/XDC': 'net', 'AV_R_EMPEE_SSC/PT_WG_EARN_G': 'social' };
+  for (const r of await picked('DSD_TAX_WAGES_COMP@DF_TW_COMP', { MEASURE: ['GEBT', 'NIAT', 'AV_R_EMPEE_SSC'], UNIT_MEASURE: ['XDC', 'PT_WG_EARN_G'], HOUSEHOLD_TYPE: ['S_C0'], INCOME_PRINCIPAL: ['AW100'] })) {
+    const k = part[`${r.MEASURE}/${r.UNIT_MEASURE}`];
+    if (k && known.has(r.REF_AREA)) ((found[r.REF_AREA] ??= {})[r.year] ??= {})[k] = k === 'social' ? six(r.value) : Math.round(r.value);
   }
-  if (Object.keys(out).length < 25) throw new Error('the OECD sent too few countries');
+  for (const [code, years] of Object.entries(found)) { const last = Object.keys(years).sort().findLast((y) => years[y].gross > 0 && years[y].net > 0); if (last) out[code] = { year: Number(last), ...years[last], from: 'OECD' }; }
+  if (Object.keys(out).length < 25) throw new Error('the OECD\'s table of wages has too few countries');
   return out;
 }
 
 /** Combined corporate income tax rate (OECD, about 140 countries). */
 async function corporate(known) {
-  const out = {};
-  for (const r of await oecd('DSD_TAX_CIT@DF_CIT', '2.0', new Date().getUTCFullYear() - 1)) {
-    if (r.MEASURE !== 'CIT_C' || !known.has(r.REF_AREA) || (r.SECTOR && r.SECTOR !== 'S13') || (r.TARGETING && r.TARGETING !== 'ST')) continue;
-    const y = Number(r.TIME_PERIOD), v = Number(r.OBS_VALUE);
-    if (Number.isFinite(v) && (!out[r.REF_AREA] || out[r.REF_AREA].year <= y)) out[r.REF_AREA] = { rate: six(v), year: y };
+  const out = {}, rows = await whole('DSD_TAX_CIT@DF_CIT', '2.0', new Date().getUTCFullYear() - 1).catch(() => picked('DSD_TAX_CIT@DF_CIT', { MEASURE: ['CIT_C'], SECTOR: ['S13'], TARGETING: ['ST'] }));
+  for (const r of rows) {
+    if (r.MEASURE !== 'CIT_C' || !known.has(r.REF_AREA) || !Number.isFinite(r.value) || (r.SECTOR && r.SECTOR !== 'S13') || (r.TARGETING && r.TARGETING !== 'ST')) continue;
+    if (!(out[r.REF_AREA]?.year > r.year)) out[r.REF_AREA] = { rate: six(r.value), year: r.year };
   }
-  if (Object.keys(out).length < 60) throw new Error('OECD sent too few corporate tax rates');
+  if (Object.keys(out).length < 60) throw new Error('the OECD\'s table of corporate tax rates has too few countries');
   return out;
 }
 

@@ -65,9 +65,10 @@ All of it is public, free and needs no key.
 | Source | Used for | Asked again | Licence |
 | --- | --- | --- | --- |
 | World Bank, World Development Indicators | People, life, land, most of the money figures | weekly | CC BY 4.0 |
-| IMF, World Economic Outlook (SDMX) | This year's growth, inflation, debt; Taiwan | weekly | free with attribution |
+| IMF, World Economic Outlook (SDMX) | The current year's growth, inflation, debt; Taiwan | weekly | free with attribution |
 | UNDP's Human Development Index, via Our World in Data | Human development | monthly | CC BY 4.0 |
-| OECD, Taxing Wages and corporate tax rates (SDMX) | What is left of a wage, company tax | every two weeks | CC BY 4.0 |
+| OECD, Taxing Wages, through DB.nomics | What is left of a wage | every two weeks | CC BY 4.0 |
+| OECD, corporate tax rates (SDMX; DB.nomics if that fails) | Company tax | every two weeks | CC BY 4.0 |
 | Eurostat, `earn_nt_net` | Wages where the OECD has none | every two weeks | CC BY 4.0 |
 | Wikidata (SPARQL) | Heads of state and government | twice a day | CC0 |
 | ExchangeRate-API, open access | Exchange rates | every 8 hours | free, needs a link back |
@@ -76,8 +77,9 @@ All of it is public, free and needs no key.
 | Wikipedia and Wikimedia page views | Introductions, how often they are read | daily, for the places on screen | CC BY-SA 4.0 |
 | NASA GIBS, VIIRS on NOAA-21 | Yesterday's Earth | daily | public domain |
 
-The OECD allows 60 requests an hour. The server asks for two small tables and, when
-told to slow down, leaves it alone for two hours.
+The OECD's own server allows 60 requests an hour and fails when asked for a part of a
+table, so the wages come from DB.nomics' copy. The tax rates stay with the OECD, whose
+table is some months newer than the copy.
 
 Looked at and left out: REST Countries (its free v3.1 is retired), the IMF's
 DataMapper (turns away programs; the SDMX service has the same figures), UNDP's own

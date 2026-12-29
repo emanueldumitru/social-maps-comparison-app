@@ -66,7 +66,9 @@ export function createNow({ stage, reduced }) {
       x.el.style.setProperty('--dim', String(Math.max(0.7, Math.min(1, 0.76 + (sun.height + 8) / 50))));
     });
     const apart = (offset(codes[1], t) - offset(codes[0], t)) / 60, n = (v) => (Number.isInteger(v) ? String(v) : String(v).replace(/\.5$/, '½').replace(/^0½/, '½').replace('.25', '¼').replace('.75', '¾'));
-    title.replaceChildren(...(parts[0] === parts[1] ? [`Right now it’s ${parts[0]} in both `, A(spotName(codes[0])), ' and ', B(spotName(codes[1]))] : [`Right now it’s ${parts[0]} in `, A(spotName(codes[0])), ` and ${parts[1]} in `, B(spotName(codes[1]))]));
+    const years = times.map((x) => x.getUTCFullYear()), first = years[0] > years[1] ? 0 : 1, name = (i) => (i ? B : A)(spotName(codes[i]));
+    if (years[0] !== years[1]) title.replaceChildren(`It’s already ${years[first]} in `, name(first), ` and still ${years[1 - first]} in `, name(1 - first)); // New Year's Eve
+    else title.replaceChildren(...(parts[0] === parts[1] ? [`Right now it’s ${parts[0]} in both `, A(spotName(codes[0])), ' and ', B(spotName(codes[1]))] : [`Right now it’s ${parts[0]} in `, A(spotName(codes[0])), ` and ${parts[1]} in `, B(spotName(codes[1]))]));
     const day = Math.round((Date.UTC(times[1].getUTCFullYear(), times[1].getUTCMonth(), times[1].getUTCDate()) - Date.UTC(times[0].getUTCFullYear(), times[0].getUTCMonth(), times[0].getUTCDate())) / 864e5);
     const start = (s) => s[0].toUpperCase() + s.slice(1);
     lead.textContent = `${apart === 0 ? 'Both clocks show the same time' : `${start(spotName(codes[1]))} is ${n(Math.abs(apart))} ${Math.abs(apart) === 1 ? 'hour' : 'hours'} ${apart > 0 ? 'ahead' : 'behind'}${day ? `, already on ${day > 0 ? 'the next day' : 'the day before'}`.replace('already on the day before', 'still on the day before') : ''}`}. The skies below are drawn from the weather reported ${data.at ? ago(data.at) : 'by the hour'} and from where the sun and moon stand.`;
