@@ -133,6 +133,10 @@ canvas { display: block; }
 .hero { position: relative; height: 100svh; min-height: 620px; background: radial-gradient(90% 85% at 64% 46%, var(--sea-1), var(--sea-2) 62%, color-mix(in oklch, var(--sea-2) 55%, var(--sea-3))); overflow: hidden; }
 #stage { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; opacity: 0; transition: opacity 0.9s; -webkit-user-select: none; user-select: none; }
 #stage.ready { opacity: 1; }
+/* Close up, the globe is larger than its half of the page: under the words it fades into a haze, so they stay easy to read.
+   --words is where they end: their right edge, or their lower one where they stand above the globe. */
+.hero { --beside: linear-gradient(to right, rgb(0 0 0 / 0.12) calc(var(--words, 0px) - 8rem), rgb(0 0 0 / 0.2) calc(var(--words, 0px) - 5rem), rgb(0 0 0 / 0.4) calc(var(--words, 0px) - 2.8rem), rgb(0 0 0 / 0.75) calc(var(--words, 0px) - 0.7rem), #000 calc(var(--words, 0px) + 1rem)); }
+.hero:not([data-view='map']) #stage { mask-image: var(--haze, var(--beside)); }
 #stage.holding { cursor: grabbing; }
 #stage.pointing { cursor: pointer; }
 #stage:focus-visible { outline-offset: -5px; border-radius: 12px; }
@@ -154,6 +158,26 @@ canvas { display: block; }
 .hero[data-view='map'] .say h1 { font-size: calc(clamp(2rem, 3.75vw, 4.1rem) * var(--fit, 1)); }
 .hero[data-view='map'] .switch { background: var(--soft); }
 .hero[data-view='map'] .button.plain { background: var(--soft); }
+
+/* Where the picture needs the room (main.js decides), the words close up: the headline runs on, the legend takes one
+   row, and the two buttons stand beside the view's own controls. */
+.tight .say { display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 0.6rem; }
+.tight :is(.say h1, .fact) { flex: 1 0 100%; }
+.hero.tight[data-view] .say h1 { font-size: calc(clamp(1.8rem, min(4vw, 8vh), 4rem) * max(var(--fit, 1), 0.7)); line-height: 1.04; }
+.tight .say h1 .link { display: inline; }
+.tight .fact .twice { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } /* the labels in the picture say it too */
+.tight .extra { flex: 0 1 auto; row-gap: 0; }
+.tight .extra .pickbox { width: 20rem; }
+.tight .extra select { width: 100%; text-overflow: ellipsis; }
+.tight .extra:not(:empty) + .quick { flex: none; flex-wrap: nowrap; }
+.tight .extra:not(:empty) + .quick .button { width: 46px; padding: 0; justify-content: center; }
+.tight .extra:not(:empty) + .quick .button span { display: none; }
+.tight .legend { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.6rem; }
+.tight .legend > span { display: contents; }
+.tight .legend .heat { order: 1; flex: 1; max-width: 18rem; }
+.tight .legend b:nth-child(2) { display: none; }
+.tight .legend b:last-child { order: 2; }
+.tight .legend em { order: 3; }
 
 .dock { position: absolute; z-index: 4; left: calc(var(--page) - 5px); bottom: clamp(0.9rem, 3vh, 1.9rem); display: flex; gap: 2px; padding: 5px; border-radius: 16px; background: var(--snow); box-shadow: var(--raise); }
 .dock button { display: flex; align-items: center; gap: 0.5rem; min-height: 46px; padding: 0 1rem 0 0.8rem; border-radius: 11px; font-weight: 600; font-size: 0.98rem; color: var(--ink-2); transition: background-color 0.18s, color 0.18s; white-space: nowrap; }
@@ -213,8 +237,7 @@ canvas { display: block; }
 @media (max-width: 1239px) { .jump { display: none; } .bar.on .tools { margin-left: auto; } }
 @media (max-width: 900px), (max-aspect-ratio: 1/1) {
   .hero { height: 100svh; min-height: 600px; }
-  /* A large globe rises out of a haze under the words, so they stay easy to read. */
-  .hero:not([data-view='map']) #stage { mask-image: linear-gradient(rgb(0 0 0 / 0.16) calc(var(--words, 0px) - 5.5rem), #000 calc(var(--words, 0px) + 1.5rem)); }
+  .hero { --haze: linear-gradient(rgb(0 0 0 / 0.16) calc(var(--words, 0px) - 5.5rem), #000 calc(var(--words, 0px) + 1.5rem)); }
   .say { top: 4.4rem; width: auto; right: var(--page); }
   .say h1 { font-size: calc(clamp(1.8rem, 9.6vw, 4.2rem) * var(--fit-s, 1)); }
   .hero[data-view='map'] .say { width: auto; margin: -0.5rem -0.6rem 0; padding: 0.8rem 0.9rem 0.9rem; }
@@ -232,51 +255,34 @@ canvas { display: block; }
 @media (max-width: 560px) { .bar { gap: 0.5rem; } .bar.on .mark span { display: none; }
   /* Down the page the two names need the room: units and theme wait at the top. */
   .bar.on .tools button:not(.pass) { display: none; } .quick .button { padding: 0 0.85rem; } .tools button { padding: 0 0.5rem; } .tools button span { display: none; } }
-/* A phone's browser leaves the page two thirds of the screen, and the picture needs most of that. Outside the globe
-   the headline runs on, the legend takes one row, and the two buttons stand beside the view's own controls. */
-@media (max-width: 560px), (max-height: 500px) and (min-aspect-ratio: 1/1) {
-  .hero:not([data-view='globe']) .say { display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 0.6rem; }
-  .hero:not([data-view='globe']) :is(.say h1, .fact) { flex: 1 0 100%; }
-  .hero:not([data-view='globe']) .say h1 { font-size: calc(clamp(1.55rem, 7.3vw, 2.4rem) * max(var(--fit-s, 1), 0.86)); line-height: 1.06; }
-  .hero:not([data-view='globe']) .say h1 .link { display: inline; }
-  .extra { flex: 1 1 12rem; row-gap: 0; }
-  .extra .pickbox { flex: 1; }
-  .extra select { width: 100%; text-overflow: ellipsis; }
+/* A phone's browser leaves the page two thirds of the screen, and the picture needs most of that. */
+@media (max-width: 560px) {
+  .hero.tight[data-view] .say h1 { font-size: calc(clamp(1.55rem, 7.3vw, 2.4rem) * max(var(--fit-s, 1), 0.86)); line-height: 1.06; }
   .switch button { padding: 0 0.6rem; font-size: 0.92rem; white-space: nowrap; }
-  .extra:not(:empty) + .quick { flex: none; flex-wrap: nowrap; }
-  .extra:not(:empty) + .quick .button { width: 46px; padding: 0; justify-content: center; }
-  .extra:not(:empty) + .quick .button span { display: none; }
-  .legend { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.6rem; }
-  .legend > span { display: contents; }
-  .legend .heat { order: 1; flex: 1; }
-  .legend b:nth-child(2) { display: none; }
-  .legend b:last-child { order: 2; }
-  .legend em { order: 3; }
+  .tight .extra { flex: 1 1 12rem; }
+  .tight .extra .pickbox { flex: 1; width: auto; }
 }
-/* The labels in the picture say these numbers too. */
-@media (max-width: 560px) and (max-height: 760px), (max-height: 500px) and (min-aspect-ratio: 1/1) { .fact .twice { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 560px) and (max-height: 620px) {
   .hero { min-height: 540px; }
   .fact { font-size: 0.95rem; line-height: 1.4; }
   .dock { bottom: 0.5rem; }
   .dock button { min-height: 48px; }
   .side { bottom: calc(0.5rem + 65px); }
-  .hero[data-view='globe'] .say h1 { font-size: calc(clamp(1.55rem, 7.6vw, 2.4rem) * max(var(--fit-s, 1), 0.86)); line-height: 1.06; }
-  .hero[data-view='globe'] .say h1 .link { display: inline; }
 }
 @media (max-width: 380px) { .quick { gap: 0.4rem; } .quick .button { padding: 0 0.7rem; font-size: 0.95rem; } .quick .button.plain { width: 46px; justify-content: center; padding: 0; } .quick .plain span { display: none; } .dock { width: calc(100vw - 1rem); } .dock button { min-width: 0; flex: 1 1 auto; padding-inline: 0.1rem; font-size: 0.72rem; } }
 /* A phone on its side: the words on the left, the picture on the right, all of it on one screen. */
 @media (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .bar { padding-block: 0.25rem; }
   .hero { min-height: 300px; }
-  .hero:not([data-view='map']) #stage { mask-image: none; }
+  .hero { --haze: var(--beside); }
   .hero[data-view] .say { top: 3.6rem; right: auto; width: 44vw; }
   .hero[data-view='map'] .say { margin: 0 0 0 -0.7rem; padding: 0.55rem 0.7rem 0.6rem; border-radius: 14px; width: 48vw; }
-  .hero[data-view] .say h1 { font-size: calc(clamp(1.35rem, 3.4vw, 1.9rem) * max(var(--fit-s, 1), 0.86)); line-height: 1.06; }
-  .hero[data-view] .say h1 .link { display: inline; }
+  .hero.tight[data-view] .say h1 { font-size: calc(clamp(1.35rem, 3.4vw, 1.9rem) * max(var(--fit-s, 1), 0.72)); line-height: 1.06; }
+  .switch button { padding: 0 0.6rem; font-size: 0.92rem; white-space: nowrap; }
   .hero[data-view] .fact { margin-top: 0.45rem; font-size: 0.9rem; line-height: 1.38; }
   .extra, .quick { margin-top: 0.4rem; }
-  .extra { flex-basis: 10rem; }
+  .tight .extra { flex: 1 1 10rem; }
+  .tight .extra .pickbox { flex: 1; width: auto; }
   .hero[data-view] .quick .button { width: 46px; padding: 0; justify-content: center; }
   .hero[data-view] .quick .button span { display: none; }
   .dock { left: calc(var(--page) - 5px); translate: none; }

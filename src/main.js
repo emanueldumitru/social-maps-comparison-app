@@ -38,6 +38,20 @@ function draw() {
   $('duo').replaceChildren(...['a', 'b'].map((s) => h('button', { type: 'button', class: s, 'data-pick': s, 'aria-haspopup': 'dialog', title: `Change ${named(state[s])}` }, flag(state[s]), h('span', {}, places[state[s]].name))));
   for (const b of $('dock').children) { const on = b.dataset.view === state.mode; b.setAttribute('aria-checked', String(on)); b.tabIndex = on ? 0 : -1; }
   extras();
+  tighten();
+}
+
+const phone = matchMedia('(max-width: 560px)'), short = matchMedia('(max-height: 620px)'), low = matchMedia('(max-height: 500px) and (min-aspect-ratio: 1/1)');
+/** Where the picture needs the room, the words close up (.tight in base.css): on a phone outside the globe,
+    on a low screen, and wherever they would run into the buttons. Two long names on a sideways phone, or
+    letters enlarged by the reader, can still be too much: then the first screen grows by what is missing. */
+function tighten() {
+  const hero = $('top'), box = (id) => $(id).getBoundingClientRect();
+  const over = (space) => { const say = box('say'); return Math.round(say.bottom - (say.width < innerWidth * 0.7 ? box('dock').top - 8 : box('side').top - space)); };
+  hero.style.minHeight = '';
+  hero.classList.toggle('tight', low.matches || (phone.matches && (state.mode !== 'globe' || short.matches)));
+  if (over(120) > 0) hero.classList.add('tight');
+  if (over(80) > 0) hero.style.minHeight = `${hero.offsetHeight + over(80)}px`;
 }
 
 /** Controls that belong to one view only. */
@@ -61,10 +75,11 @@ function extras() {
 }
 
 function region() {
+  tighten();
   const [s, say, dock, bar, side] = ['stage', 'say', 'dock', 'bar', 'side'].map((id) => $(id).getBoundingClientRect());
   const wide = say.width < s.width * 0.7, flat = state.mode === 'table' || state.mode === 'fill';
   const x = wide ? Math.max(say.right - s.left + 12, s.width * 0.36) : 8, y = wide ? (s.height < 500 ? bar.height : Math.max(12, bar.height * 0.35)) : say.bottom - s.top + (flat ? 12 : 4);
-  $('stage').style.setProperty('--words', wide ? null : `${say.bottom - s.top}px`);
+  $('top').style.setProperty('--words', `${wide ? say.right - s.left : say.bottom - s.top}px`);
   // Pieces on the table keep clear of the buttons on the right; a globe may pass behind them.
   return { x, y, w: s.width - x - (!wide ? 8 : flat ? s.right - side.left + 12 : s.width * 0.02), h: Math.max(120, (wide ? dock : side).top - s.top - y - 10) };
 }
@@ -216,6 +231,7 @@ watch((s, changed) => {
   if (changed.has('units')) stage?.invalidate();
 });
 
+addEventListener('resize', tighten);
 toolbar();
 draw();
 start().finally(() => mountSections($('sections'), $('jump'), { stage, reduced }));
